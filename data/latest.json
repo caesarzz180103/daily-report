@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T04:56:54.730Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33；【FINANCE】Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs；【FINANCE】Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals。",
+  "generated_at": "2026-11-30T16:24:19.947Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November；【FINANCE】Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs；【FINANCE】Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
@@ -20,24 +20,24 @@
   },
   "items": [
     {
-      "id": "3fcb4c536bfcc449",
-      "title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-      "summary": "K33 said recent mathematical advances had not demonstrated a compromise of Bitcoin's cryptography, while urging closer attention to AI.",
+      "id": "d33fb8bc40926504",
+      "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
+      "summary": "Stocks are in recovery mode, but interest rates are back on the rise, and the dollar continues its surge, pressuring crypto.",
       "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
       "image_url": null,
-      "published_at": "2026-11-27T14:24:21.000Z",
-      "importance_score": 74,
+      "published_at": "2026-11-30T12:10:44.000Z",
+      "importance_score": 80,
       "sentiment": 0,
       "tags": [
-        "ai",
         "crypto",
-        "bitcoin"
+        "bitcoin",
+        "stocks"
       ],
       "region": "global",
-      "title_zh": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-      "summary_zh": "K33 said recent mathematical advances had not demonstrated a compromise of Bitcoin's cryptography, while urging closer attention to AI."
+      "title_zh": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
+      "summary_zh": "Stocks are in recovery mode, but interest rates are back on the rise, and the dollar continues its surge, pressuring crypto."
     },
     {
       "id": "6dd96b196fd344d5",
@@ -79,99 +79,81 @@
       "summary_zh": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh."
     },
     {
-      "id": "4fe9f333bdca53af",
-      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-      "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+      "id": "07f0a49dced93abe",
+      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "summary": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "source_url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
       "image_url": null,
-      "published_at": "2026-11-29T12:43:57.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "etf"
-      ],
-      "region": "global",
-      "title_zh": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-      "summary_zh": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X."
-    },
-    {
-      "id": "beb86b683a3c36c8",
-      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
-      "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
-      "image_url": null,
-      "published_at": "2026-11-28T15:16:48.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "etf"
-      ],
-      "region": "global",
-      "title_zh": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
-      "summary_zh": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried."
-    },
-    {
-      "id": "54e56d0fd55d710a",
-      "title": "Bank of Japan official says stablecoins need reserve rules to preserve ‘singleness of money’",
-      "summary": "Japan’s central bank warned that stablecoins and tokenized deposits need safeguards to prevent fragmentation across the financial system.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-      "image_url": null,
-      "published_at": "2026-11-27T10:45:02.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Bank of Japan official says stablecoins need reserve rules to preserve ‘singleness of money’",
-      "summary_zh": "Japan’s central bank warned that stablecoins and tokenized deposits need safeguards to prevent fragmentation across the financial system."
-    },
-    {
-      "id": "2d36dcf26236d047",
-      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-      "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-      "image_url": null,
-      "published_at": "2026-11-29T18:27:05.000Z",
+      "published_at": "2026-11-30T15:25:16.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
         "ai",
-        "crypto"
+        "bitcoin",
+        "etf"
       ],
       "region": "global",
-      "title_zh": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-      "summary_zh": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security."
+      "title_zh": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "summary_zh": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors."
     },
     {
-      "id": "24a82b2b93f62ce6",
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+      "id": "e9416577bca6cda6",
+      "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+      "summary": "Your day-ahead look for Nov. 30, 2026",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "source_url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
       "image_url": null,
-      "published_at": "2026-11-28T19:06:11.000Z",
+      "published_at": "2026-11-30T12:37:47.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
-        "ai",
-        "crypto",
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "summary_zh": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
+      "title_zh": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+      "summary_zh": "Your day-ahead look for Nov. 30, 2026"
+    },
+    {
+      "id": "626697106b3e76fc",
+      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+      "summary": "Bitmine now holds 4.98% of Ethereum's supply after adding 7,640 ETH, bringing combined treasury assets to $10.9 billion.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+      "image_url": null,
+      "published_at": "2026-11-30T14:47:51.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "ethereum",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+      "summary_zh": "Bitmine now holds 4.98% of Ethereum's supply after adding 7,640 ETH, bringing combined treasury assets to $10.9 billion."
+    },
+    {
+      "id": "dc8a7845e74346a3",
+      "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+      "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+      "image_url": null,
+      "published_at": "2026-11-30T13:09:38.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+      "summary_zh": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses."
     },
     {
       "id": "caa9aed9cbd405f9",
@@ -204,24 +186,6 @@
       "region": "global",
       "title_zh": "Gemini Decisions API: Fast, calibrated multimodal decisions",
       "summary_zh": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
-    },
-    {
-      "id": "1819d2e893865831",
-      "title": "Helping AI text detectors keep up with changing conditions",
-      "summary": "A more flexible training method can make AI text detectors more robust when new models emerge or AI-generated text is disguised to appear human.",
-      "category": "AI",
-      "source_name": "MIT News AI",
-      "source_url": "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118",
-      "image_url": null,
-      "published_at": "2026-11-18T05:00:00.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Helping AI text detectors keep up with changing conditions",
-      "summary_zh": "A more flexible training method can make AI text detectors more robust when new models emerge or AI-generated text is disguised to appear human."
     },
     {
       "id": "2cd7b7cbd1912ed0",
@@ -261,84 +225,82 @@
       "summary_zh": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too."
     },
     {
-      "id": "776e6d5054240c4f",
-      "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
-      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "id": "5a99f44a7042eac6",
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-11-30T02:40:09.000Z",
+      "published_at": "2026-11-30T12:09:09.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Russian tourist killed in South Africa hippo attack",
+      "summary_zh": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC."
+    },
+    {
+      "id": "20d756dd142beaa2",
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-11-30T12:45:13.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "summary_zh": "The move follows days of disruption to digital payments through banks and payment platforms."
+    },
+    {
+      "id": "d3523bf62bdefe32",
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-11-30T14:28:39.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
-      "summary_zh": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+      "title_zh": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "summary_zh": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say."
     },
     {
-      "id": "dca45bfec08f8e21",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-11-29T23:19:35.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "summary_zh": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class."
-    },
-    {
-      "id": "78f7f460c9fb89d5",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-11-29T14:09:46.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Switzerland votes to ease strict arms export rules",
-      "summary_zh": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
-    },
-    {
-      "id": "a20a94d1f1d0b53c",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-11-29T10:50:34.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "The Beach Boys co-founder Mike Love dies aged 85",
-      "summary_zh": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
-    },
-    {
-      "id": "7ce994ac001ddcda",
-      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-      "summary": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
+      "id": "5ef17f1fc477a2f1",
+      "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+      "summary": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
       "image_url": null,
-      "published_at": "2026-11-29T13:00:55.000Z",
+      "published_at": "2026-11-30T11:12:41.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+      "summary_zh": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict."
+    },
+    {
+      "id": "36a493f270c6ccb1",
+      "title": "Are We Closer Than We Think to World War III?",
+      "summary": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+      "image_url": null,
+      "published_at": "2026-11-30T10:00:32.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
@@ -346,44 +308,68 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-      "summary_zh": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure."
+      "title_zh": "Are We Closer Than We Think to World War III?",
+      "summary_zh": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another."
     },
     {
-      "id": "c6d8a9e675b2b52c",
-      "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-      "summary": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-      "image_url": null,
-      "published_at": "2026-11-29T12:02:04.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-      "summary_zh": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs."
-    },
-    {
-      "id": "33501330a77f0df7",
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+      "id": "00810cd2342fef4d",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "source_url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
       "image_url": null,
-      "published_at": "2026-11-28T14:00:00.000Z",
+      "published_at": "2026-11-30T15:08:11.000Z",
       "importance_score": 56,
       "sentiment": 0,
       "tags": [
-        "ai"
+        "ai",
+        "crypto",
+        "inflation"
       ],
       "region": "global",
-      "title_zh": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "summary_zh": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance."
+      "title_zh": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "summary_zh": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America."
+    },
+    {
+      "id": "5d352ad97cc025ba",
+      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "summary": "Your look at what’s coming in the week starting Nov. 30.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "image_url": null,
+      "published_at": "2026-11-30T09:59:46.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "summary_zh": "Your look at what’s coming in the week starting Nov. 30."
+    },
+    {
+      "id": "6d6b155f95f9f6c2",
+      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+      "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+      "image_url": null,
+      "published_at": "2026-11-30T14:18:05.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "anthropic",
+        "crypto",
+        "bitcoin",
+        "ethereum"
+      ],
+      "region": "global",
+      "title_zh": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+      "summary_zh": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today."
     },
     {
       "id": "2927003ef5afe1b0",
@@ -406,14 +392,34 @@
       "summary_zh": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab."
     },
     {
-      "id": "1b89aca4031dbdf1",
+      "id": "05b31caccf792f10",
+      "title": "Trending Crypto: Extended (XTEN)",
+      "summary": "CoinGecko trending rank #413.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/extended-2",
+      "image_url": "https://coin-images.coingecko.com/coins/images/102179927/large/extended.png?1793359432",
+      "published_at": "2026-11-30T16:23:06.795Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "xten"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Extended (XTEN)",
+      "summary_zh": "CoinGecko trending rank #413."
+    },
+    {
+      "id": "0ef4f8dccde4433d",
       "title": "Trending Crypto: EVAA Protocol (EVAA)",
-      "summary": "CoinGecko trending rank #293.",
+      "summary": "CoinGecko trending rank #214.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/evaa-protocol",
       "image_url": "https://coin-images.coingecko.com/coins/images/69601/large/evaa.png?1759214696",
-      "published_at": "2026-11-30T04:55:43.968Z",
+      "published_at": "2026-11-30T16:23:06.795Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -423,17 +429,17 @@
       ],
       "region": "global",
       "title_zh": "Trending Crypto: EVAA Protocol (EVAA)",
-      "summary_zh": "CoinGecko trending rank #293."
+      "summary_zh": "CoinGecko trending rank #214."
     },
     {
-      "id": "b8fc7f34a6052661",
+      "id": "e9c37be4c1788953",
       "title": "Trending Crypto: World Liberty Financial (WLFI)",
       "summary": "CoinGecko trending rank #106.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/world-liberty-financial",
       "image_url": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
-      "published_at": "2026-11-30T04:55:43.968Z",
+      "published_at": "2026-11-30T16:23:06.795Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -446,64 +452,44 @@
       "summary_zh": "CoinGecko trending rank #106."
     },
     {
-      "id": "32b957fd70d080ca",
-      "title": "Trending Crypto: Pudgy Penguins (PENGU)",
-      "summary": "CoinGecko trending rank #130.",
+      "id": "a82f8c8a2f86bf70",
+      "title": "Trending Crypto: PumpChan (PUMPCHAN)",
+      "summary": "CoinGecko trending rank #638.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/pudgy-penguins",
-      "image_url": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-      "published_at": "2026-11-30T04:55:43.968Z",
+      "source_url": "https://www.coingecko.com/en/coins/pumpchan",
+      "image_url": "https://coin-images.coingecko.com/coins/images/102180463/large/cgpgdu48gvw5h9qsqvyvrw4ut0vs.?1795768569",
+      "published_at": "2026-11-30T16:23:06.795Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "pengu"
+        "pumpchan"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Pudgy Penguins (PENGU)",
-      "summary_zh": "CoinGecko trending rank #130."
+      "title_zh": "Trending Crypto: PumpChan (PUMPCHAN)",
+      "summary_zh": "CoinGecko trending rank #638."
     },
     {
-      "id": "4d55e11fabd61f80",
-      "title": "Trending Crypto: Lighter (LIT)",
-      "summary": "CoinGecko trending rank #81.",
+      "id": "980bec22d92f9861",
+      "title": "Trending Crypto: FIGHT (FIGHT)",
+      "summary": "CoinGecko trending rank #409.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/lighter",
-      "image_url": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
-      "published_at": "2026-11-30T04:55:43.968Z",
+      "source_url": "https://www.coingecko.com/en/coins/fight-2",
+      "image_url": "https://coin-images.coingecko.com/coins/images/70650/large/FIGHT_Token_Icon_200x200.png?1762972217",
+      "published_at": "2026-11-30T16:23:06.795Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "lit"
+        "fight"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Lighter (LIT)",
-      "summary_zh": "CoinGecko trending rank #81."
-    },
-    {
-      "id": "f00562c6e3dbf178",
-      "title": "Trending Crypto: Pearl (PEARL)",
-      "summary": "CoinGecko trending rank #85.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/pearl-2",
-      "image_url": "https://coin-images.coingecko.com/coins/images/102173580/large/pearl.png?1780324634",
-      "published_at": "2026-11-30T04:55:43.968Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "pearl"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Pearl (PEARL)",
-      "summary_zh": "CoinGecko trending rank #85."
+      "title_zh": "Trending Crypto: FIGHT (FIGHT)",
+      "summary_zh": "CoinGecko trending rank #409."
     },
     {
       "id": "da9835bb4457887d",
@@ -520,6 +506,25 @@
       "region": "global",
       "title_zh": "Clay helps sales teams win with Codex and ChatGPT",
       "summary_zh": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+    },
+    {
+      "id": "73450ca85b4cf6d4",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "",
+      "category": "AI",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/nvidia/autofa",
+      "image_url": null,
+      "published_at": "2026-11-30T13:56:10.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "AutoFA: Towards Targeted AI Improvement",
+      "summary_zh": ""
     },
     {
       "id": "d0cea9adaa836f4c",
@@ -541,6 +546,25 @@
       "summary_zh": ""
     },
     {
+      "id": "55c42594e3282d3f",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "category": "AI",
+      "source_name": "Google AI Blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+      "published_at": "2026-11-30T15:00:00.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "google"
+      ],
+      "region": "global",
+      "title_zh": "We're rolling out a new model training control for Search Services History.",
+      "summary_zh": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+    },
+    {
       "id": "fb1b585b811c6067",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
@@ -558,6 +582,24 @@
       "region": "global",
       "title_zh": "How Gemini is changing the game for Golden State's organization and fans.",
       "summary_zh": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+    },
+    {
+      "id": "278a5cde43337ac9",
+      "title": "A new model helps AI and humans team up effectively",
+      "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "category": "AI",
+      "source_name": "MIT News AI",
+      "source_url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "image_url": null,
+      "published_at": "2026-11-30T05:00:00.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "A new model helps AI and humans team up effectively",
+      "summary_zh": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration."
     },
     {
       "id": "a04548671267019c",
@@ -660,9 +702,66 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Sunday, 11/01/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Strategy of the Week #3: The Pre-FOMC Drift in S&P 500 Futures [Delphic Alpha] Buy S&P 500 futures at the 16:00 New York cl"
     },
     {
-      "id": "b9377470ad6a506c",
-      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-      "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+      "id": "fdd99f37360d0344",
+      "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+      "image_url": null,
+      "published_at": "2026-11-30T13:11:34.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "summary_zh": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set."
+    },
+    {
+      "id": "2dd36786ab97ca4c",
+      "title": "Bitcoin on course to close worst month since June 2022",
+      "summary": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+      "image_url": null,
+      "published_at": "2026-11-30T11:30:00.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "bitcoin",
+        "stocks"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin on course to close worst month since June 2022",
+      "summary_zh": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows."
+    },
+    {
+      "id": "b04a05fecacb638f",
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "image_url": null,
+      "published_at": "2026-11-30T05:13:26.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "summary_zh": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up."
+    },
+    {
+      "id": "943523b915088069",
+      "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+      "summary": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
       "source_url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
@@ -676,66 +775,8 @@
         "stocks"
       ],
       "region": "global",
-      "title_zh": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-      "summary_zh": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund."
-    },
-    {
-      "id": "25570d8cfa99b8b6",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "image_url": null,
-      "published_at": "2026-11-28T13:02:18.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "summary_zh": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now."
-    },
-    {
-      "id": "c2a8ed10db1fc958",
-      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
-      "summary": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
-      "image_url": null,
-      "published_at": "2026-11-28T04:11:00.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
-      "summary_zh": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more."
-    },
-    {
-      "id": "aca924fed29a51c7",
-      "title": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-      "summary": "Bitcoin needs USDT supply to start growing again for a sustained price recovery, according to CryptoQuant.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-      "image_url": null,
-      "published_at": "2026-11-27T18:13:45.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-      "summary_zh": "Bitcoin needs USDT supply to start growing again for a sustained price recovery, according to CryptoQuant."
+      "title_zh": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+      "summary_zh": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support."
     },
     {
       "id": "03b0ae23aba968c9",
@@ -791,19 +832,35 @@
       "summary_zh": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
     },
     {
-      "id": "07c0891f70b43dba",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "id": "8ad199d41d1b3490",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "summary": "",
       "category": "AI",
       "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro",
       "image_url": null,
-      "published_at": "2026-11-20T00:00:00.000Z",
+      "published_at": "2026-11-30T16:17:39.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "title_zh": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary_zh": ""
+    },
+    {
+      "id": "558a827fb329f2f5",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "category": "AI",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "image_url": null,
+      "published_at": "2026-11-30T15:10:01.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "summary_zh": ""
     },
     {
@@ -878,6 +935,22 @@
       "region": "global",
       "title_zh": "Study reveals data centers’ long-distance damage to air quality",
       "summary_zh": "Researchers find air pollution from data center electricity use can affect communities far from the facilities, with some of the highest impacts in the Midwest."
+    },
+    {
+      "id": "3152a52d4eaefcb4",
+      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+      "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+      "category": "FINANCE",
+      "source_name": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+      "image_url": null,
+      "published_at": "2026-11-30T13:39:19.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Bill Ackman sees a ‘bull run’ to end 2026",
+      "summary_zh": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year"
     },
     {
       "id": "ba72e37570d8ce7c",
@@ -968,22 +1041,56 @@
       "summary_zh": "The product, the first one beyond event contracts, was introduced in May."
     },
     {
-      "id": "780375c58d441a0d",
-      "title": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
-      "summary": "Co-founders of the prediction market platform were slated to appear in a state district court in December.",
-      "category": "FINANCE",
-      "source_name": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
+      "id": "58ec2d1dfb075e1c",
+      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-11-24T20:45:57.000Z",
+      "published_at": "2026-11-30T15:46:43.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
-      "summary_zh": "Co-founders of the prediction market platform were slated to appear in a state district court in December."
+      "title_zh": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "summary_zh": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+    },
+    {
+      "id": "647d69c3838a46f6",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-11-30T15:42:06.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "summary_zh": "The former French president was convicted of attempting to secure money from Libya for an election campaign."
+    },
+    {
+      "id": "e2ea7a82aee64dd9",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-11-30T12:15:33.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "summary_zh": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment."
     },
     {
       "id": "c007466820e56bd3",
@@ -993,7 +1100,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-11-30T03:37:32.000Z",
+      "published_at": "2026-11-30T09:53:36.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
@@ -1002,226 +1109,192 @@
       "summary_zh": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
     },
     {
-      "id": "495db406e9633227",
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "id": "33daf69d4b4f96c1",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-11-30T02:00:50.000Z",
+      "published_at": "2026-11-30T10:07:27.000Z",
       "importance_score": 46,
       "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
+      "tags": [],
       "region": "global",
-      "title_zh": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "summary_zh": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
+      "title_zh": "Modi revives bill to dramatically redraw India's political map",
+      "summary_zh": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map."
     },
     {
-      "id": "b15bc3e0df67e5e3",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "id": "78e64eb4317b1b28",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-11-29T17:36:28.000Z",
+      "published_at": "2026-11-30T10:37:42.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "summary_zh": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
+      "title_zh": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "summary_zh": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time."
     },
     {
-      "id": "a06adb236b9b1796",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "id": "d37d86cee1eff8da",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-11-29T21:00:57.000Z",
+      "published_at": "2026-11-30T06:29:34.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Harry Styles fan injured after falling from balcony at concert",
-      "summary_zh": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne."
+      "title_zh": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "summary_zh": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old."
     },
     {
-      "id": "1b9a139c6ae5f20f",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "id": "a5f89d2e26069784",
+      "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+      "summary": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
       "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
       "image_url": null,
-      "published_at": "2026-11-29T14:47:03.000Z",
+      "published_at": "2026-11-30T16:05:33.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+      "summary_zh": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump."
+    },
+    {
+      "id": "a4a8a1066bace749",
+      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+      "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+      "image_url": null,
+      "published_at": "2026-11-30T14:29:09.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+      "summary_zh": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party."
+    },
+    {
+      "id": "0513e01f9eb23e6e",
+      "title": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
+      "summary": "Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
+      "image_url": null,
+      "published_at": "2026-11-30T10:04:01.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
+      "summary_zh": "Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out."
+    },
+    {
+      "id": "8ec5927cbfb84dd0",
+      "title": "Former President of France Loses Appeal in Graft Case",
+      "summary": "Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+      "image_url": null,
+      "published_at": "2026-11-30T15:08:31.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Former President of France Loses Appeal in Graft Case",
+      "summary_zh": "Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya."
+    },
+    {
+      "id": "427be9972ee91be0",
+      "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
+      "summary": "Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
+      "image_url": null,
+      "published_at": "2026-11-30T15:52:35.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "summary_zh": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
+      "title_zh": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
+      "summary_zh": "Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel."
     },
     {
-      "id": "e605d95954e07bf8",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "id": "de0145058554226d",
+      "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+      "summary": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
       "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
       "image_url": null,
-      "published_at": "2026-11-29T21:25:49.000Z",
+      "published_at": "2026-11-30T14:17:37.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+      "summary_zh": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce."
+    },
+    {
+      "id": "5688a49dbc82ddfb",
+      "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+      "summary": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+      "image_url": null,
+      "published_at": "2026-11-30T13:55:29.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+      "summary_zh": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex."
+    },
+    {
+      "id": "6c3625c390e048bb",
+      "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
+      "summary": "India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
+      "image_url": null,
+      "published_at": "2026-11-30T05:07:24.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "summary_zh": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis."
-    },
-    {
-      "id": "f419f74778328709",
-      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-      "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-      "image_url": null,
-      "published_at": "2026-11-30T00:35:26.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-      "summary_zh": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades."
-    },
-    {
-      "id": "22252a45ebc86fc4",
-      "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
-      "summary": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-      "image_url": null,
-      "published_at": "2026-11-29T20:30:06.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
-      "summary_zh": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home."
-    },
-    {
-      "id": "42909b5c130202bd",
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-      "summary": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-      "image_url": null,
-      "published_at": "2026-11-29T19:23:39.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-      "summary_zh": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases."
-    },
-    {
-      "id": "9dbd2aa32cb8cb44",
-      "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-      "summary": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "image_url": null,
-      "published_at": "2026-11-29T18:03:32.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-      "summary_zh": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced."
-    },
-    {
-      "id": "195c6aa1d4b4f260",
-      "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
-      "summary": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "image_url": null,
-      "published_at": "2026-11-30T01:53:33.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
-      "summary_zh": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government."
-    },
-    {
-      "id": "f1427a51656de9c9",
-      "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
-      "summary": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-      "image_url": null,
-      "published_at": "2026-11-29T17:40:33.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
-      "summary_zh": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists."
-    },
-    {
-      "id": "371494bd335546c5",
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "summary": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
-      "image_url": null,
-      "published_at": "2026-11-29T06:06:17.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "summary_zh": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants."
-    },
-    {
-      "id": "c83be9c50e26db30",
-      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-      "summary": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-      "image_url": null,
-      "published_at": "2026-11-28T22:56:52.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-      "summary_zh": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts."
+      "title_zh": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
+      "summary_zh": "India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring."
     },
     {
       "id": "1ab783650e2d74ea",
@@ -1242,67 +1315,64 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/09/2026. To see our most recent links, visit the Quant Mashup. Read on readers! RSI(2) Pullback From 2007, Tested on the 20 Years After: 84% Claimed, 80.7% Measured [Nullius Research] In February 2007 a"
     },
     {
-      "id": "5c9812509fbd3869",
-      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+      "id": "1d58c2a6374bd2a9",
+      "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
+      "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "source_url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
       "image_url": null,
-      "published_at": "2026-11-29T22:37:00.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "summary_zh": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain."
-    },
-    {
-      "id": "1f1982e604de38a3",
-      "title": "Prediction market court moves will take some time: State of Crypto",
-      "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-      "image_url": null,
-      "published_at": "2026-11-29T22:22:44.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Prediction market court moves will take some time: State of Crypto",
-      "summary_zh": "Two states sought to bar Kalshi from their borders, and one succeeded last week."
-    },
-    {
-      "id": "eac9a6f3838d507d",
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "image_url": null,
-      "published_at": "2026-11-28T16:01:54.000Z",
+      "published_at": "2026-11-30T15:53:47.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "summary_zh": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution."
+      "title_zh": "DATs are attracting activist investors. Here’s what shareholders can expect",
+      "summary_zh": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood."
     },
     {
-      "id": "5c220ac7b53713d0",
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
+      "id": "16700ccc45d9d0fc",
+      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "summary": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
       "image_url": null,
-      "published_at": "2026-11-28T09:32:51.000Z",
+      "published_at": "2026-11-30T15:50:02.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "summary_zh": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par."
+    },
+    {
+      "id": "e90652703eedaa92",
+      "title": "DeFi Basics",
+      "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and the key risks for beginners.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/learn/defi/defi-basics-444901",
+      "image_url": null,
+      "published_at": "2026-11-30T12:48:17.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "DeFi Basics",
+      "summary_zh": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and the key risks for beginners."
+    },
+    {
+      "id": "1ad580b77e4102ba",
+      "title": "LayerZero developing hash-based prover to add second post-quantum path",
+      "summary": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+      "image_url": null,
+      "published_at": "2026-11-30T09:28:48.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
@@ -1310,8 +1380,8 @@
         "crypto"
       ],
       "region": "global",
-      "title_zh": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "summary_zh": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial."
+      "title_zh": "LayerZero developing hash-based prover to add second post-quantum path",
+      "summary_zh": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions."
     },
     {
       "id": "9abaa28184c754a9",
@@ -1363,22 +1433,6 @@
       "region": "global",
       "title_zh": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
       "summary_zh": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged."
-    },
-    {
-      "id": "5e995f0b6d641194",
-      "title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
-      "summary": "USDT issuer Tether spent about $10 million earlier this week to acquire 3.72 million Bitdeer Class A ordinary shares.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554",
-      "image_url": null,
-      "published_at": "2026-11-27T15:00:21.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
-      "summary_zh": "USDT issuer Tether spent about $10 million earlier this week to acquire 3.72 million Bitdeer Class A ordinary shares."
     },
     {
       "id": "a39c1b6ed7dcee7c",
@@ -1469,6 +1523,24 @@
       "summary_zh": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
     },
     {
+      "id": "4baf8354b32f7570",
+      "title": "Edge AI in wonderland",
+      "summary": "",
+      "category": "AI",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "image_url": null,
+      "published_at": "2026-11-30T11:16:32.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Edge AI in wonderland",
+      "summary_zh": ""
+    },
+    {
       "id": "e460b9e8f37eff23",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "summary": "",
@@ -1500,40 +1572,6 @@
       "tags": [],
       "region": "global",
       "title_zh": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary_zh": ""
-    },
-    {
-      "id": "fd2bb72f6d6a031f",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "",
-      "category": "AI",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "image_url": null,
-      "published_at": "2026-11-26T05:05:36.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary_zh": ""
-    },
-    {
-      "id": "ee872ab63dbd8a46",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "",
-      "category": "AI",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "image_url": null,
-      "published_at": "2026-11-25T18:52:55.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Where scientists draw the line on AI agents",
       "summary_zh": ""
     },
     {
@@ -1584,22 +1622,6 @@
       ],
       "region": "global",
       "title_zh": "How to build and maintain an agentic evaluation",
-      "summary_zh": ""
-    },
-    {
-      "id": "e40e397e00a915e8",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "summary": "",
-      "category": "AI",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/inkling2mini",
-      "image_url": null,
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
       "summary_zh": ""
     },
     {
@@ -1708,25 +1730,6 @@
       "region": "global",
       "title_zh": "New Ask Maps features to help with holiday travel and prep",
       "summary_zh": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features."
-    },
-    {
-      "id": "72192eb36bbf6a2d",
-      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-      "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
-      "category": "AI",
-      "source_name": "Google AI Blog",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp",
-      "published_at": "2026-11-11T16:00:00.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "google"
-      ],
-      "region": "global",
-      "title_zh": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-      "summary_zh": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist."
     },
     {
       "id": "ff3f34752f66d437",
