@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T15:30:19.249Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【WORLD】Carney abandons 2030 climate target as his major projects bill advances；【WORLD】Surprise 6,000 fall in US jobs in November ahead of Fed rate decision；【CRYPTO】Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade。",
+  "generated_at": "2026-12-04T22:52:22.164Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【WORLD】Surprise 6,000 fall in US jobs in November ahead of Fed rate decision；【CRYPTO】U.S. CFTC issues prediction markets rule to ensure trades are in public interest；【CRYPTO】Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
@@ -20,22 +20,6 @@
   },
   "items": [
     {
-      "id": "0149dbf1b5763a89",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T01:41:18.000Z",
-      "importance_score": 70,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Carney abandons 2030 climate target as his major projects bill advances",
-      "summary_zh": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-    },
-    {
       "id": "a068c41ba1c72e84",
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
       "summary": "Economists had expected the economy to add 90,000 in the month.",
@@ -52,6 +36,25 @@
       "region": "global",
       "title_zh": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
       "summary_zh": "Economists had expected the economy to add 90,000 in the month."
+    },
+    {
+      "id": "1b2b648b025fe14c",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "image_url": null,
+      "published_at": "2026-12-04T17:11:04.000Z",
+      "importance_score": 68,
+      "sentiment": 0,
+      "tags": [
+        "war",
+        "regulation"
+      ],
+      "region": "global",
+      "title_zh": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "summary_zh": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned."
     },
     {
       "id": "f8d7a54ed2d8cc0f",
@@ -92,8 +95,8 @@
       "summary_zh": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027."
     },
     {
-      "id": "98ee15635a78b959",
-      "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+      "id": "b83e5b2a6b032b0b",
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
       "summary": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
@@ -108,8 +111,49 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+      "title_zh": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
       "summary_zh": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September."
+    },
+    {
+      "id": "a0e2117631bed25d",
+      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "summary": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+      "image_url": null,
+      "published_at": "2026-12-04T16:28:51.000Z",
+      "importance_score": 68,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "bitcoin",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "summary_zh": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers."
+    },
+    {
+      "id": "cf13f0fa1d138e59",
+      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+      "summary": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+      "image_url": null,
+      "published_at": "2026-12-04T16:16:47.000Z",
+      "importance_score": 68,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "ethereum",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+      "summary_zh": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment."
     },
     {
       "id": "c6721f54c4ceb82b",
@@ -131,63 +175,22 @@
       "summary_zh": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems."
     },
     {
-      "id": "804ca83c6f5c605f",
-      "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-      "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
+      "id": "4c6257eabfc36781",
+      "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
       "image_url": null,
-      "published_at": "2026-12-04T13:59:19.000Z",
+      "published_at": "2026-12-04T22:13:31.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
-        "ai",
-        "crypto",
-        "war"
+        "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-      "summary_zh": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems."
-    },
-    {
-      "id": "3d620856a91e5211",
-      "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-      "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-      "image_url": null,
-      "published_at": "2026-12-04T11:31:59.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [
-        "bitcoin",
-        "etf"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-      "summary_zh": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume."
-    },
-    {
-      "id": "1316896f706e6c17",
-      "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
-      "summary": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
-      "image_url": null,
-      "published_at": "2026-12-03T20:46:17.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin",
-        "etf"
-      ],
-      "region": "global",
-      "title_zh": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
-      "summary_zh": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term."
+      "title_zh": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "summary_zh": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000."
     },
     {
       "id": "eaba45d4e3c5d1d3",
@@ -209,75 +212,36 @@
       "summary_zh": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors."
     },
     {
-      "id": "ae409b206951b501",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+      "id": "ffd5555a22e97861",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T04:38:48.000Z",
+      "published_at": "2026-12-04T19:02:19.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "summary_zh": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death."
+      "title_zh": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "summary_zh": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
     },
     {
-      "id": "1add5ff7394d8389",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T12:00:42.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "summary_zh": "There has been a backlash against extending the TV licence to cover streaming services."
-    },
-    {
-      "id": "3c042479b0156908",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T01:51:56.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Number of billionaires hits record high, banking giant says",
-      "summary_zh": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
-    },
-    {
-      "id": "6be579db2770295c",
-      "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-      "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+      "id": "84e5c51d7a7b43de",
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "summary": "A small plane dropped papers over the Cuban capital, calling for the government to fall. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+      "source_url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
       "image_url": null,
-      "published_at": "2026-12-03T20:21:11.000Z",
+      "published_at": "2026-12-04T22:41:13.000Z",
       "importance_score": 58,
       "sentiment": 0,
-      "tags": [
-        "war"
-      ],
+      "tags": [],
       "region": "global",
-      "title_zh": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-      "summary_zh": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors."
+      "title_zh": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "summary_zh": "A small plane dropped papers over the Cuban capital, calling for the government to fall. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans."
     },
     {
       "id": "457f1f1b4ced80c9",
@@ -299,52 +263,69 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formula"
     },
     {
-      "id": "556d2bc4784e3891",
-      "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-      "summary": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.",
+      "id": "4b7a52911981aa99",
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
       "image_url": null,
-      "published_at": "2026-12-04T10:52:21.000Z",
+      "published_at": "2026-12-04T21:46:45.000Z",
       "importance_score": 56,
       "sentiment": 0,
       "tags": [
-        "crypto",
-        "war"
+        "etf"
       ],
       "region": "global",
-      "title_zh": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-      "summary_zh": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets."
+      "title_zh": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "summary_zh": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid."
     },
     {
-      "id": "b6097df74dbb9484",
-      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
-      "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+      "id": "45077f63b0918507",
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
       "image_url": null,
-      "published_at": "2026-12-03T22:13:44.000Z",
+      "published_at": "2026-12-04T20:37:43.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "summary_zh": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter."
+    },
+    {
+      "id": "7ae4c5be485a02d2",
+      "title": "CFTC moves to cement sports betting oversight with public interest rule",
+      "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+      "image_url": null,
+      "published_at": "2026-12-04T16:49:11.000Z",
       "importance_score": 56,
       "sentiment": 0,
       "tags": [
         "ai",
-        "crypto"
+        "war"
       ],
       "region": "global",
-      "title_zh": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
-      "summary_zh": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins."
+      "title_zh": "CFTC moves to cement sports betting oversight with public interest rule",
+      "summary_zh": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming."
     },
     {
-      "id": "70c61f9a9e55a461",
+      "id": "1dbcf7da52b16b2f",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-04T15:29:07.463Z",
+      "published_at": "2026-12-04T22:51:07.180Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -357,14 +338,34 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "d50a2406c4d7ecd9",
+      "id": "1fe6243b15e5f70a",
+      "title": "Trending Crypto: Solana (SOL)",
+      "summary": "CoinGecko trending rank #7.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/solana",
+      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+      "published_at": "2026-12-04T22:51:07.180Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "sol"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Solana (SOL)",
+      "summary_zh": "CoinGecko trending rank #7."
+    },
+    {
+      "id": "0789621966473d4f",
       "title": "Trending Crypto: Zcash (ZEC)",
       "summary": "CoinGecko trending rank #10.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/zcash",
       "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-      "published_at": "2026-12-04T15:29:07.463Z",
+      "published_at": "2026-12-04T22:51:07.180Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -377,34 +378,14 @@
       "summary_zh": "CoinGecko trending rank #10."
     },
     {
-      "id": "a4a669f1041ec71e",
-      "title": "Trending Crypto: NEAR Protocol (NEAR)",
-      "summary": "CoinGecko trending rank #21.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/near",
-      "image_url": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
-      "published_at": "2026-12-04T15:29:07.463Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "near"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: NEAR Protocol (NEAR)",
-      "summary_zh": "CoinGecko trending rank #21."
-    },
-    {
-      "id": "5baa722ebd38bce5",
+      "id": "bf883561d56033f2",
       "title": "Trending Crypto: Algorand (ALGO)",
       "summary": "CoinGecko trending rank #69.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/algorand",
       "image_url": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
-      "published_at": "2026-12-04T15:29:07.463Z",
+      "published_at": "2026-12-04T22:51:07.180Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -417,24 +398,24 @@
       "summary_zh": "CoinGecko trending rank #69."
     },
     {
-      "id": "75439c0994d7bb22",
-      "title": "Trending Crypto: Starknet (STRK)",
-      "summary": "CoinGecko trending rank #122.",
+      "id": "f68559eab04793b5",
+      "title": "Trending Crypto: World Liberty Financial (WLFI)",
+      "summary": "CoinGecko trending rank #129.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/starknet",
-      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "published_at": "2026-12-04T15:29:07.463Z",
+      "source_url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+      "image_url": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
+      "published_at": "2026-12-04T22:51:07.180Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "strk"
+        "wlfi"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Starknet (STRK)",
-      "summary_zh": "CoinGecko trending rank #122."
+      "title_zh": "Trending Crypto: World Liberty Financial (WLFI)",
+      "summary_zh": "CoinGecko trending rank #129."
     },
     {
       "id": "bb9f695e264b4061",
@@ -662,20 +643,20 @@
       "summary_zh": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street."
     },
     {
-      "id": "ddaf9f72b65e5d17",
-      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
+      "id": "fd50d8eaff0561b7",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "category": "WORLD",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T13:27:11.000Z",
+      "published_at": "2026-12-04T18:19:52.000Z",
       "importance_score": 52,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "summary_zh": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov."
+      "title_zh": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary_zh": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
     },
     {
       "id": "b27b780c18858f5d",
@@ -726,6 +707,43 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 11/15/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Sunday, 11/15/2026. To see our most recent links, visit the Quant Mashup. Read on readers! The Capacity of Equity Anomalies [Quantpedia] Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a"
+    },
+    {
+      "id": "ff4e9aaf0e8f73b3",
+      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "image_url": null,
+      "published_at": "2026-12-04T20:22:40.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "summary_zh": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights."
+    },
+    {
+      "id": "f8d57821afa413bc",
+      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "image_url": null,
+      "published_at": "2026-12-04T16:40:07.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "summary_zh": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday."
     },
     {
       "id": "c4d3e1501f6d7700",
@@ -785,81 +803,96 @@
       "summary_zh": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it."
     },
     {
-      "id": "509c5da16313bcfb",
-      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-      "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
+      "id": "a59229eeea05cd9a",
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+      "source_url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
       "image_url": null,
-      "published_at": "2026-12-04T12:39:57.000Z",
+      "published_at": "2026-12-04T22:50:41.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "summary_zh": "Twenty One has acquired 521.14 BTC across four purchases since mid-November."
+    },
+    {
+      "id": "b37d863b94882851",
+      "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+      "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+      "image_url": null,
+      "published_at": "2026-12-04T19:40:40.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
         "ai",
-        "crypto",
-        "bitcoin"
+        "crypto"
       ],
       "region": "global",
-      "title_zh": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-      "summary_zh": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\""
+      "title_zh": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+      "summary_zh": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades."
     },
     {
-      "id": "90567fbad11909be",
-      "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-      "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+      "id": "c42ce7cfbae3481e",
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
       "image_url": null,
-      "published_at": "2026-12-04T07:25:25.000Z",
+      "published_at": "2026-12-04T19:15:59.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-      "summary_zh": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC."
+      "title_zh": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "summary_zh": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations."
     },
     {
-      "id": "6b8d6e2d41d9d04f",
-      "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-      "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+      "id": "6bd47f1cac993e05",
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
       "image_url": null,
-      "published_at": "2026-12-04T06:00:00.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-      "summary_zh": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more."
-    },
-    {
-      "id": "dce008cc1bc3b768",
-      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-      "summary": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-      "image_url": null,
-      "published_at": "2026-12-03T20:25:42.000Z",
+      "published_at": "2026-12-04T18:22:11.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
         "ai",
-        "crypto",
-        "ethereum"
+        "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-      "summary_zh": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats."
+      "title_zh": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "summary_zh": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing."
+    },
+    {
+      "id": "fe0d41d3bbcafdb7",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "category": "AI",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "image_url": null,
+      "published_at": "2026-12-04T15:30:06.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Ash: a leading Physical AI model built for the edge",
+      "summary_zh": ""
     },
     {
       "id": "7b67297bd11a1a16",
@@ -984,6 +1017,24 @@
       "summary_zh": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks."
     },
     {
+      "id": "b7771d6ff528bc02",
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+      "category": "FINANCE",
+      "source_name": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "image_url": null,
+      "published_at": "2026-12-04T22:49:18.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "summary_zh": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
+    },
+    {
       "id": "45b97257e75b1c4c",
       "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
       "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
@@ -1066,22 +1117,6 @@
       "summary_zh": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas."
     },
     {
-      "id": "3152a52d4eaefcb4",
-      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-      "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-      "category": "FINANCE",
-      "source_name": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-      "image_url": null,
-      "published_at": "2026-11-30T13:39:19.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Bill Ackman sees a ‘bull run’ to end 2026",
-      "summary_zh": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year"
-    },
-    {
       "id": "fe67e8ca2bfbb540",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
@@ -1089,7 +1124,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T15:08:12.000Z",
+      "published_at": "2026-12-04T21:13:36.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1100,22 +1135,58 @@
       "summary_zh": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
     },
     {
-      "id": "dab809a0dd2109d0",
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "id": "da39eaf5fbb48de2",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T04:22:31.000Z",
+      "published_at": "2026-12-04T22:26:29.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "summary_zh": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+      "title_zh": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary_zh": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+    },
+    {
+      "id": "f85b9c444767ddf8",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-04T18:34:47.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary_zh": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+    },
+    {
+      "id": "29ef6122d85064ca",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-04T21:14:42.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary_zh": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
     },
     {
       "id": "7ebd68ba3d74647e",
@@ -1134,26 +1205,58 @@
       "summary_zh": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest."
     },
     {
-      "id": "c49c34c59c586571",
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "id": "bf1bbe1ea7cad35f",
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T09:59:28.000Z",
+      "published_at": "2026-12-04T20:54:46.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Young Africans increasingly keen to study and work in China, report shows",
-      "summary_zh": "Economic and educational opportunities remain key drivers of migration in several African countries."
+      "title_zh": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "summary_zh": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
     },
     {
-      "id": "f81c37ccc6f76460",
-      "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+      "id": "333fce34c0e2a315",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-04T21:55:57.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Trump posthumously pardons jazz legend Billie Holiday",
+      "summary_zh": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
+    },
+    {
+      "id": "a1ab399f63759cda",
+      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "summary": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "image_url": null,
+      "published_at": "2026-12-04T17:47:34.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "summary_zh": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party."
+    },
+    {
+      "id": "44fa8e655100186d",
+      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
       "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
       "category": "WORLD",
       "source_name": "NYT World",
@@ -1166,8 +1269,42 @@
         "ai"
       ],
       "region": "global",
-      "title_zh": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+      "title_zh": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
       "summary_zh": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway."
+    },
+    {
+      "id": "e6e20bc6883a2f93",
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "image_url": null,
+      "published_at": "2026-12-04T16:33:03.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "summary_zh": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming."
+    },
+    {
+      "id": "408116c1e5deefb9",
+      "title": "Israel Says It Killed Armed Militants in Southern Syria",
+      "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "image_url": null,
+      "published_at": "2026-12-04T17:28:55.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Israel Says It Killed Armed Militants in Southern Syria",
+      "summary_zh": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed."
     },
     {
       "id": "622d103f87ebe821",
@@ -1188,22 +1325,23 @@
       "summary_zh": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government."
     },
     {
-      "id": "e6e20bc6883a2f93",
-      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-      "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+      "id": "9181913e467f0182",
+      "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+      "summary": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "source_url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
       "image_url": null,
-      "published_at": "2026-12-04T15:14:39.000Z",
+      "published_at": "2026-12-04T17:18:53.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
-        "ai"
+        "ai",
+        "regulation"
       ],
       "region": "global",
-      "title_zh": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-      "summary_zh": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming."
+      "title_zh": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+      "summary_zh": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry."
     },
     {
       "id": "6dc1dff1aa39e9a2",
@@ -1229,7 +1367,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
       "image_url": null,
-      "published_at": "2026-12-04T13:53:15.000Z",
+      "published_at": "2026-12-04T18:14:41.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1254,58 +1392,6 @@
       "region": "global",
       "title_zh": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
       "summary_zh": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know."
-    },
-    {
-      "id": "9c4b8b6440bbdd7c",
-      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-      "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-      "image_url": null,
-      "published_at": "2026-12-03T13:48:13.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-      "summary_zh": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses."
-    },
-    {
-      "id": "babfdae44414bad2",
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-      "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-      "image_url": null,
-      "published_at": "2026-12-04T07:45:53.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-      "summary_zh": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader."
-    },
-    {
-      "id": "b90f647c95092a07",
-      "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-      "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-      "image_url": null,
-      "published_at": "2026-12-03T21:02:45.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-      "summary_zh": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track."
     },
     {
       "id": "1ab783650e2d74ea",
@@ -1342,78 +1428,22 @@
       "summary_zh": "Your day-ahead look for Dec. 4, 2026"
     },
     {
-      "id": "500923867cd5e378",
-      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "summary": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+      "id": "d57d0ec43a48a163",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
       "image_url": null,
-      "published_at": "2026-12-04T10:45:01.000Z",
-      "importance_score": 44,
+      "published_at": "2026-12-04T16:00:00.000Z",
+      "importance_score": 40,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "summary_zh": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself."
-    },
-    {
-      "id": "a1377d5c403bab9d",
-      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-      "summary": "The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry’s spending on chips and data centers.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-      "image_url": null,
-      "published_at": "2026-12-04T10:27:10.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "region": "global",
-      "title_zh": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-      "summary_zh": "The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry’s spending on chips and data centers."
-    },
-    {
-      "id": "f2032eed617e3cc2",
-      "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-      "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-      "image_url": null,
-      "published_at": "2026-12-04T09:41:21.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-      "summary_zh": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority."
-    },
-    {
-      "id": "2aa080ec2a82d6fd",
-      "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
-      "summary": "The CFTC is stepping in to regulate prediction markets, once again, to protect bettors from dishonest marketing.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
-      "image_url": null,
-      "published_at": "2026-12-03T20:12:56.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
-      "summary_zh": "The CFTC is stepping in to regulate prediction markets, once again, to protect bettors from dishonest marketing."
+      "title_zh": "Expanding AI access for California’s public servants",
+      "summary_zh": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
     },
     {
       "id": "c6886ad8de725a6d",
@@ -1509,24 +1539,6 @@
       "summary_zh": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     },
     {
-      "id": "5e24387555766643",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "image_url": null,
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Bringing dots to more people in ChatGPT",
-      "summary_zh": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
-    },
-    {
       "id": "20f5db2b904dad2d",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "summary": "",
@@ -1620,24 +1632,6 @@
       "tags": [],
       "region": "global",
       "title_zh": "State of Open Source on Hugging Face: Fall 2026",
-      "summary_zh": ""
-    },
-    {
-      "id": "4baf8354b32f7570",
-      "title": "Edge AI in wonderland",
-      "summary": "",
-      "category": "AI",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "image_url": null,
-      "published_at": "2026-11-30T11:16:32.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Edge AI in wonderland",
       "summary_zh": ""
     },
     {
