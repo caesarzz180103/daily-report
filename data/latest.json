@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T12:50:26.458Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Kraken parent Payward clears key hurdle to become U.S. crypto trust bank；【CRYPTO】U.S. CFTC issues prediction markets rule to ensure trades are in public interest；【CRYPTO】Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade。",
+  "generated_at": "2026-12-05T21:00:46.784Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Kraken parent Payward wins conditional OCC approval for national trust bank；【CRYPTO】Kraken parent Payward clears key hurdle to become U.S. crypto trust bank；【CRYPTO】Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
@@ -19,6 +19,25 @@
     "FINANCE": 10
   },
   "items": [
+    {
+      "id": "ddc4600cc1f1bc1e",
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "image_url": null,
+      "published_at": "2026-12-05T16:46:36.000Z",
+      "importance_score": 86,
+      "sentiment": 0,
+      "tags": [
+        "war",
+        "policy"
+      ],
+      "region": "global",
+      "title_zh": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "summary_zh": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter."
+    },
     {
       "id": "ebb2fd17d051a133",
       "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
@@ -40,43 +59,24 @@
       "summary_zh": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
     },
     {
-      "id": "1b2b648b025fe14c",
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
+      "id": "43cf106e4489fbb3",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "source_url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
       "image_url": null,
-      "published_at": "2026-12-04T17:11:04.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "war",
-        "regulation"
-      ],
-      "region": "global",
-      "title_zh": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "summary_zh": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned."
-    },
-    {
-      "id": "f8d7a54ed2d8cc0f",
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "image_url": null,
-      "published_at": "2026-12-04T15:10:31.000Z",
+      "published_at": "2026-12-05T16:10:48.000Z",
       "importance_score": 68,
       "sentiment": 0,
       "tags": [
         "ai",
         "crypto",
-        "ethereum"
+        "inflation"
       ],
       "region": "global",
-      "title_zh": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "summary_zh": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March."
+      "title_zh": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "summary_zh": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar."
     },
     {
       "id": "c6721f54c4ceb82b",
@@ -96,6 +96,22 @@
       "region": "global",
       "title_zh": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "summary_zh": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems."
+    },
+    {
+      "id": "e8e13398c45aaea9",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T18:55:01.000Z",
+      "importance_score": 64,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Hezbollah says it is launching political movement to defend its existence",
+      "summary_zh": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
     },
     {
       "id": "3272569d6cd66bb1",
@@ -151,6 +167,24 @@
       "summary_zh": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000."
     },
     {
+      "id": "7ed78a120282f46e",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "category": "FINANCE",
+      "source_name": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "image_url": null,
+      "published_at": "2026-12-05T16:58:33.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "fed"
+      ],
+      "region": "global",
+      "title_zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "summary_zh": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it."
+    },
+    {
       "id": "eaba45d4e3c5d1d3",
       "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
       "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
@@ -170,24 +204,92 @@
       "summary_zh": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors."
     },
     {
-      "id": "9e1524981176ac26",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "id": "320f91235339a9f6",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as friends and family attest to his character",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-05T10:59:40.000Z",
+      "published_at": "2026-12-05T20:46:13.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "fed"
+      ],
+      "region": "global",
+      "title_zh": "Luigi Mangione's lawyers ask for 25-year maximum sentence as friends and family attest to his character",
+      "summary_zh": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
+      "id": "0e2831920beb3791",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T20:16:36.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Greece tax site temporarily taken offline over cyber-attack",
+      "summary_zh": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
+    },
+    {
+      "id": "e2c0a025f6655307",
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "image_url": null,
+      "published_at": "2026-12-05T17:13:38.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
         "ai",
-        "anthropic",
         "war"
       ],
       "region": "global",
-      "title_zh": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary_zh": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+      "title_zh": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "summary_zh": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace."
+    },
+    {
+      "id": "881cad3aa6509fed",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "image_url": null,
+      "published_at": "2026-12-05T20:38:32.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "summary_zh": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed."
+    },
+    {
+      "id": "b0ed3b45c614b9f4",
+      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+      "image_url": null,
+      "published_at": "2026-12-05T05:01:19.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "summary_zh": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally."
     },
     {
       "id": "45267372075b24c5",
@@ -227,6 +329,45 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formula"
     },
     {
+      "id": "6c566bc22a46f4de",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "image_url": null,
+      "published_at": "2026-12-05T17:56:00.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "openai",
+        "anthropic",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "summary_zh": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new."
+    },
+    {
+      "id": "9a07d48788c16b29",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "image_url": null,
+      "published_at": "2026-12-05T14:28:51.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "summary_zh": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years."
+    },
+    {
       "id": "4b7a52911981aa99",
       "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
       "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
@@ -263,33 +404,14 @@
       "summary_zh": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter."
     },
     {
-      "id": "7ae4c5be485a02d2",
-      "title": "CFTC moves to cement sports betting oversight with public interest rule",
-      "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
-      "image_url": null,
-      "published_at": "2026-12-04T16:49:11.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "CFTC moves to cement sports betting oversight with public interest rule",
-      "summary_zh": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming."
-    },
-    {
-      "id": "044f9b9fca7922ee",
+      "id": "2fb2050c94276933",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-05T12:49:14.091Z",
+      "published_at": "2026-12-05T20:59:35.703Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -302,84 +424,84 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "8016561b7f1b5cb0",
-      "title": "Trending Crypto: Solana (SOL)",
-      "summary": "CoinGecko trending rank #7.",
+      "id": "9c9a53c9eb8ad985",
+      "title": "Trending Crypto: Algorand (ALGO)",
+      "summary": "CoinGecko trending rank #53.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/solana",
-      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "published_at": "2026-12-05T12:49:14.091Z",
+      "source_url": "https://www.coingecko.com/en/coins/algorand",
+      "image_url": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
+      "published_at": "2026-12-05T20:59:35.703Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "sol"
+        "algo"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Solana (SOL)",
-      "summary_zh": "CoinGecko trending rank #7."
+      "title_zh": "Trending Crypto: Algorand (ALGO)",
+      "summary_zh": "CoinGecko trending rank #53."
     },
     {
-      "id": "a06a06e8bc53716b",
-      "title": "Trending Crypto: Ethereum (ETH)",
-      "summary": "CoinGecko trending rank #3.",
+      "id": "38f6d08168f0fe7d",
+      "title": "Trending Crypto: USDC (USDC)",
+      "summary": "CoinGecko trending rank #4.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/ethereum",
-      "image_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "published_at": "2026-12-05T12:49:14.091Z",
+      "source_url": "https://www.coingecko.com/en/coins/usd-coin",
+      "image_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+      "published_at": "2026-12-05T20:59:35.703Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "eth"
+        "usdc"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Ethereum (ETH)",
-      "summary_zh": "CoinGecko trending rank #3."
+      "title_zh": "Trending Crypto: USDC (USDC)",
+      "summary_zh": "CoinGecko trending rank #4."
     },
     {
-      "id": "06474123bccb29e5",
-      "title": "Trending Crypto: Zcash (ZEC)",
-      "summary": "CoinGecko trending rank #11.",
+      "id": "92d241372018cca1",
+      "title": "Trending Crypto: Quantus (QTC)",
+      "summary": "CoinGecko trending rank #581.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/zcash",
-      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-      "published_at": "2026-12-05T12:49:14.091Z",
+      "source_url": "https://www.coingecko.com/en/coins/quantus",
+      "image_url": "https://coin-images.coingecko.com/coins/images/102171910/large/Token_Icon.png?1791345433",
+      "published_at": "2026-12-05T20:59:35.703Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "zec"
+        "qtc"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Zcash (ZEC)",
-      "summary_zh": "CoinGecko trending rank #11."
+      "title_zh": "Trending Crypto: Quantus (QTC)",
+      "summary_zh": "CoinGecko trending rank #581."
     },
     {
-      "id": "954be9a47e17f257",
-      "title": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary": "CoinGecko trending rank #10.",
+      "id": "c9ce23fc80fab22c",
+      "title": "Trending Crypto: Starknet (STRK)",
+      "summary": "CoinGecko trending rank #100.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
-      "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "published_at": "2026-12-05T12:49:14.091Z",
+      "source_url": "https://www.coingecko.com/en/coins/starknet",
+      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+      "published_at": "2026-12-05T20:59:35.703Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "hype"
+        "strk"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary_zh": "CoinGecko trending rank #10."
+      "title_zh": "Trending Crypto: Starknet (STRK)",
+      "summary_zh": "CoinGecko trending rank #100."
     },
     {
       "id": "bb9f695e264b4061",
@@ -418,25 +540,6 @@
       "region": "global",
       "title_zh": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "summary_zh": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
-    },
-    {
-      "id": "91dfb9b9f4555175",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/godaddy",
-      "image_url": null,
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "importance_score": 52,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "region": "global",
-      "title_zh": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary_zh": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
     },
     {
       "id": "73450ca85b4cf6d4",
@@ -696,41 +799,22 @@
       "summary_zh": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported."
     },
     {
-      "id": "ff4e9aaf0e8f73b3",
-      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
+      "id": "2f93a2e1e13da605",
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
       "image_url": null,
-      "published_at": "2026-12-04T20:22:40.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "summary_zh": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights."
-    },
-    {
-      "id": "247597d4c99b23e9",
-      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-      "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-      "image_url": null,
-      "published_at": "2026-12-04T16:40:07.000Z",
+      "published_at": "2026-12-05T19:26:21.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-      "summary_zh": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday."
+      "title_zh": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "summary_zh": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto."
     },
     {
       "id": "618d69942dc49194",
@@ -823,25 +907,6 @@
       "region": "global",
       "title_zh": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
       "summary_zh": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations."
-    },
-    {
-      "id": "6bd47f1cac993e05",
-      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-      "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-      "image_url": null,
-      "published_at": "2026-12-04T18:22:11.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-      "summary_zh": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing."
     },
     {
       "id": "fe0d41d3bbcafdb7",
@@ -1066,56 +1131,36 @@
       "summary_zh": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested."
     },
     {
-      "id": "f32bea6e1fe67327",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "category": "FINANCE",
-      "source_name": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "image_url": null,
-      "published_at": "2026-12-02T13:11:42.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "China restricts exports of humanoid robots — and underlying tech",
-      "summary_zh": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas."
-    },
-    {
-      "id": "edc05389a20589fd",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "id": "70a51787583b6e63",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-05T12:28:39.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary_zh": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
-    },
-    {
-      "id": "24efd791099a50d7",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-05T11:46:11.000Z",
+      "published_at": "2026-12-05T20:56:05.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "summary_zh": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+      "title_zh": "US military executes Fort Hood attacker by firing squad",
+      "summary_zh": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+    },
+    {
+      "id": "ff97c7e5d655ddbe",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T20:30:55.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary_zh": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
       "id": "78113292b1e71014",
@@ -1134,6 +1179,42 @@
       "summary_zh": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
+      "id": "edc05389a20589fd",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T19:04:15.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary_zh": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+    },
+    {
+      "id": "2c268165336b3d94",
+      "title": "Trump renames California forest after film star John Wayne",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T16:59:38.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Trump renames California forest after film star John Wayne",
+      "summary_zh": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
+    },
+    {
       "id": "309d66851f436e8c",
       "title": "Highway tunnel fire in China kills 26, state media reports",
       "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
@@ -1150,106 +1231,90 @@
       "summary_zh": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
     },
     {
-      "id": "da39eaf5fbb48de2",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-05T03:48:08.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary_zh": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
-    },
-    {
-      "id": "c6a426dedf3717c1",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-05T08:54:40.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary_zh": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
-    },
-    {
-      "id": "1109087088a47a0f",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-05T03:44:06.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "summary_zh": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
-    },
-    {
-      "id": "388eeebb9a70dd81",
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-05T12:07:15.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "summary_zh": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
-    },
-    {
-      "id": "bf1bbe1ea7cad35f",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "id": "2c430b9a77f93317",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
       "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
       "category": "WORLD",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T20:54:46.000Z",
+      "published_at": "2026-12-05T15:55:50.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "title_zh": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
       "summary_zh": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
     },
     {
-      "id": "a1ab399f63759cda",
-      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-      "summary": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+      "id": "f20dc6ffa8f26e27",
+      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+      "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "source_url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
       "image_url": null,
-      "published_at": "2026-12-04T17:47:35.000Z",
+      "published_at": "2026-12-05T13:23:06.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+      "summary_zh": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it."
+    },
+    {
+      "id": "1603de82e9081f1f",
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "image_url": null,
+      "published_at": "2026-12-05T05:01:08.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-      "summary_zh": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party."
+      "title_zh": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "summary_zh": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps."
+    },
+    {
+      "id": "7a04573188f8f87f",
+      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "image_url": null,
+      "published_at": "2026-12-05T09:55:43.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "summary_zh": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports."
+    },
+    {
+      "id": "4df2828d058e5ce3",
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "summary": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "image_url": null,
+      "published_at": "2026-12-04T20:17:51.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "summary_zh": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh."
     },
     {
       "id": "44fa8e655100186d",
@@ -1288,107 +1353,22 @@
       "summary_zh": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming."
     },
     {
-      "id": "e41de6bfc11cd133",
-      "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
-      "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "id": "d4d4a5f6e7f98b9a",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
       "image_url": null,
-      "published_at": "2026-12-05T09:51:11.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Israel Says It Killed 6 Armed Militants in Southern Syria",
-      "summary_zh": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed."
-    },
-    {
-      "id": "622d103f87ebe821",
-      "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-      "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
-      "image_url": null,
-      "published_at": "2026-12-04T05:01:15.000Z",
-      "importance_score": 46,
+      "published_at": "2026-12-05T13:00:00.000Z",
+      "importance_score": 44,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-      "summary_zh": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government."
-    },
-    {
-      "id": "9181913e467f0182",
-      "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
-      "summary": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
-      "image_url": null,
-      "published_at": "2026-12-04T17:18:53.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "regulation"
-      ],
-      "region": "global",
-      "title_zh": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
-      "summary_zh": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry."
-    },
-    {
-      "id": "6dc1dff1aa39e9a2",
-      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
-      "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-      "image_url": null,
-      "published_at": "2026-12-04T12:50:15.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
-      "summary_zh": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors."
-    },
-    {
-      "id": "99a461441779a794",
-      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-      "summary": "The authorities said that the situation was under control.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "image_url": null,
-      "published_at": "2026-12-04T18:14:42.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-      "summary_zh": "The authorities said that the situation was under control."
-    },
-    {
-      "id": "10de423357127672",
-      "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-      "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-      "image_url": null,
-      "published_at": "2026-12-04T12:38:52.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-      "summary_zh": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know."
+      "title_zh": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "summary_zh": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets."
     },
     {
       "id": "380fc9b4713aae91",
@@ -1408,6 +1388,27 @@
       "region": "global",
       "title_zh": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
       "summary_zh": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF)."
+    },
+    {
+      "id": "1b5599e5cb49c73c",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image_url": null,
+      "published_at": "2026-12-05T09:00:00.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "openai",
+        "anthropic",
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary_zh": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
     },
     {
       "id": "d57d0ec43a48a163",
@@ -1519,7 +1520,7 @@
     {
       "id": "867c777edd2e6f0a",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "category": "AI",
       "source_name": "OpenAI News",
       "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -1536,7 +1537,7 @@
       ],
       "region": "global",
       "title_zh": "Joint statement on transition to post-quantum cryptography",
-      "summary_zh": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      "summary_zh": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     },
     {
       "id": "20f5db2b904dad2d",
