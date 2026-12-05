@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T22:52:22.164Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【WORLD】Surprise 6,000 fall in US jobs in November ahead of Fed rate decision；【CRYPTO】U.S. CFTC issues prediction markets rule to ensure trades are in public interest；【CRYPTO】Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade。",
+  "generated_at": "2026-12-05T03:57:42.363Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Kraken parent Payward clears key hurdle to become U.S. crypto trust bank；【WORLD】Surprise 6,000 fall in US jobs in November ahead of Fed rate decision；【CRYPTO】U.S. CFTC issues prediction markets rule to ensure trades are in public interest。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
@@ -19,6 +19,26 @@
     "FINANCE": 10
   },
   "items": [
+    {
+      "id": "ebb2fd17d051a133",
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "image_url": null,
+      "published_at": "2026-12-04T23:08:22.000Z",
+      "importance_score": 80,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "fed",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "summary_zh": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
+    },
     {
       "id": "a068c41ba1c72e84",
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -95,26 +115,6 @@
       "summary_zh": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027."
     },
     {
-      "id": "b83e5b2a6b032b0b",
-      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "summary": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "image_url": null,
-      "published_at": "2026-12-04T11:00:12.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "summary_zh": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September."
-    },
-    {
       "id": "a0e2117631bed25d",
       "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
       "summary": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
@@ -136,26 +136,6 @@
       "summary_zh": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers."
     },
     {
-      "id": "cf13f0fa1d138e59",
-      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-      "summary": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-      "image_url": null,
-      "published_at": "2026-12-04T16:16:47.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "ethereum",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-      "summary_zh": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment."
-    },
-    {
       "id": "c6721f54c4ceb82b",
       "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
@@ -173,6 +153,25 @@
       "region": "global",
       "title_zh": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "summary_zh": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems."
+    },
+    {
+      "id": "423353631cb71b09",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "image_url": null,
+      "published_at": "2026-12-04T23:59:34.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "summary_zh": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company."
     },
     {
       "id": "4c6257eabfc36781",
@@ -228,20 +227,22 @@
       "summary_zh": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
     },
     {
-      "id": "84e5c51d7a7b43de",
-      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
-      "summary": "A small plane dropped papers over the Cuban capital, calling for the government to fall. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans.",
+      "id": "45267372075b24c5",
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
       "category": "WORLD",
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
       "image_url": null,
-      "published_at": "2026-12-04T22:41:13.000Z",
+      "published_at": "2026-12-05T00:49:20.000Z",
       "importance_score": 58,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "ai"
+      ],
       "region": "global",
-      "title_zh": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
-      "summary_zh": "A small plane dropped papers over the Cuban capital, calling for the government to fall. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans."
+      "title_zh": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "summary_zh": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island."
     },
     {
       "id": "457f1f1b4ced80c9",
@@ -318,14 +319,14 @@
       "summary_zh": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming."
     },
     {
-      "id": "1dbcf7da52b16b2f",
+      "id": "611a778640c84a44",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-04T22:51:07.180Z",
+      "published_at": "2026-12-05T03:56:32.431Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -338,34 +339,14 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "1fe6243b15e5f70a",
-      "title": "Trending Crypto: Solana (SOL)",
-      "summary": "CoinGecko trending rank #7.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/solana",
-      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "published_at": "2026-12-04T22:51:07.180Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "sol"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Solana (SOL)",
-      "summary_zh": "CoinGecko trending rank #7."
-    },
-    {
-      "id": "0789621966473d4f",
+      "id": "ccc438686b984a8d",
       "title": "Trending Crypto: Zcash (ZEC)",
       "summary": "CoinGecko trending rank #10.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/zcash",
       "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-      "published_at": "2026-12-04T22:51:07.180Z",
+      "published_at": "2026-12-05T03:56:32.431Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -378,14 +359,34 @@
       "summary_zh": "CoinGecko trending rank #10."
     },
     {
-      "id": "bf883561d56033f2",
+      "id": "3e0183a899f9179e",
+      "title": "Trending Crypto: Solana (SOL)",
+      "summary": "CoinGecko trending rank #7.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/solana",
+      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+      "published_at": "2026-12-05T03:56:32.431Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "sol"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Solana (SOL)",
+      "summary_zh": "CoinGecko trending rank #7."
+    },
+    {
+      "id": "6d3ade9583322bbb",
       "title": "Trending Crypto: Algorand (ALGO)",
-      "summary": "CoinGecko trending rank #69.",
+      "summary": "CoinGecko trending rank #64.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/algorand",
       "image_url": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
-      "published_at": "2026-12-04T22:51:07.180Z",
+      "published_at": "2026-12-05T03:56:32.431Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -395,27 +396,27 @@
       ],
       "region": "global",
       "title_zh": "Trending Crypto: Algorand (ALGO)",
-      "summary_zh": "CoinGecko trending rank #69."
+      "summary_zh": "CoinGecko trending rank #64."
     },
     {
-      "id": "f68559eab04793b5",
-      "title": "Trending Crypto: World Liberty Financial (WLFI)",
-      "summary": "CoinGecko trending rank #129.",
+      "id": "9a3fafb159c76e15",
+      "title": "Trending Crypto: Quantus (QTC)",
+      "summary": "CoinGecko trending rank #702.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/world-liberty-financial",
-      "image_url": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
-      "published_at": "2026-12-04T22:51:07.180Z",
+      "source_url": "https://www.coingecko.com/en/coins/quantus",
+      "image_url": "https://coin-images.coingecko.com/coins/images/102171910/large/Token_Icon.png?1791345433",
+      "published_at": "2026-12-05T03:56:32.431Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "wlfi"
+        "qtc"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: World Liberty Financial (WLFI)",
-      "summary_zh": "CoinGecko trending rank #129."
+      "title_zh": "Trending Crypto: Quantus (QTC)",
+      "summary_zh": "CoinGecko trending rank #702."
     },
     {
       "id": "bb9f695e264b4061",
@@ -473,25 +474,6 @@
       "region": "global",
       "title_zh": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "summary_zh": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
-    },
-    {
-      "id": "e234eb8124075cd7",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/momentic",
-      "image_url": null,
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "importance_score": 52,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Momentic builds software tests that adapt as products change",
-      "summary_zh": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
     },
     {
       "id": "73450ca85b4cf6d4",
@@ -709,6 +691,64 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Sunday, 11/15/2026. To see our most recent links, visit the Quant Mashup. Read on readers! The Capacity of Equity Anomalies [Quantpedia] Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a"
     },
     {
+      "id": "2c1a0b897419c2bd",
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "image_url": null,
+      "published_at": "2026-12-05T02:11:09.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "bitcoin",
+        "stocks"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "summary_zh": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices."
+    },
+    {
+      "id": "3398b98dc779ef4e",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "image_url": null,
+      "published_at": "2026-12-05T01:33:03.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "summary_zh": "The crypto asset manager says its institutional borrowers have all been responsive so far."
+    },
+    {
+      "id": "539ec5a89d5dba1a",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "image_url": null,
+      "published_at": "2026-12-04T23:51:40.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "summary_zh": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported."
+    },
+    {
       "id": "ff4e9aaf0e8f73b3",
       "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
       "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
@@ -728,8 +768,8 @@
       "summary_zh": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights."
     },
     {
-      "id": "f8d57821afa413bc",
-      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "id": "247597d4c99b23e9",
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
       "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
@@ -742,18 +782,18 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "title_zh": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
       "summary_zh": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday."
     },
     {
-      "id": "c4d3e1501f6d7700",
-      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-      "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
+      "id": "d86fba16e8104925",
+      "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
       "image_url": null,
-      "published_at": "2026-12-04T11:55:07.000Z",
+      "published_at": "2026-12-05T01:48:30.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
@@ -761,46 +801,8 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-      "summary_zh": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure."
-    },
-    {
-      "id": "d28a331f19e4fa2d",
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-      "image_url": null,
-      "published_at": "2026-12-04T11:20:46.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "summary_zh": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats."
-    },
-    {
-      "id": "078ffce3a47672ac",
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "summary": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "image_url": null,
-      "published_at": "2026-12-04T11:01:10.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "summary_zh": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it."
+      "title_zh": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "summary_zh": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported."
     },
     {
       "id": "a59229eeea05cd9a",
@@ -1124,7 +1126,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T21:13:36.000Z",
+      "published_at": "2026-12-05T02:34:15.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1142,7 +1144,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T22:26:29.000Z",
+      "published_at": "2026-12-05T03:48:08.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1246,7 +1248,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
       "image_url": null,
-      "published_at": "2026-12-04T17:47:34.000Z",
+      "published_at": "2026-12-04T17:47:35.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
@@ -1367,7 +1369,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
       "image_url": null,
-      "published_at": "2026-12-04T18:14:41.000Z",
+      "published_at": "2026-12-04T18:14:42.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1412,22 +1414,6 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/09/2026. To see our most recent links, visit the Quant Mashup. Read on readers! RSI(2) Pullback From 2007, Tested on the 20 Years After: 84% Claimed, 80.7% Measured [Nullius Research] In February 2007 a"
     },
     {
-      "id": "32dcf085e8937ce3",
-      "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-      "summary": "Your day-ahead look for Dec. 4, 2026",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-      "image_url": null,
-      "published_at": "2026-12-04T12:17:26.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-      "summary_zh": "Your day-ahead look for Dec. 4, 2026"
-    },
-    {
       "id": "d57d0ec43a48a163",
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -1444,6 +1430,24 @@
       "region": "global",
       "title_zh": "Expanding AI access for California’s public servants",
       "summary_zh": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "id": "ba34f9cdf2392de2",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "image_url": null,
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary_zh": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     },
     {
       "id": "c6886ad8de725a6d",
