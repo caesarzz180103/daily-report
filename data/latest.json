@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T03:57:42.363Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Kraken parent Payward clears key hurdle to become U.S. crypto trust bank；【WORLD】Surprise 6,000 fall in US jobs in November ahead of Fed rate decision；【CRYPTO】U.S. CFTC issues prediction markets rule to ensure trades are in public interest。",
+  "generated_at": "2026-12-05T12:50:26.458Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Kraken parent Payward clears key hurdle to become U.S. crypto trust bank；【CRYPTO】U.S. CFTC issues prediction markets rule to ensure trades are in public interest；【CRYPTO】Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
     "feed_failed": 0,
     "failed_sources": [],
-    "translated_items": 2,
+    "translated_items": 1,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
@@ -38,24 +38,6 @@
       "region": "global",
       "title_zh": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
       "summary_zh": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
-    },
-    {
-      "id": "a068c41ba1c72e84",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "summary": "Economists had expected the economy to add 90,000 in the month.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T14:59:42.000Z",
-      "importance_score": 70,
-      "sentiment": 0,
-      "tags": [
-        "fed"
-      ],
-      "region": "global",
-      "title_zh": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "summary_zh": "Economists had expected the economy to add 90,000 in the month."
     },
     {
       "id": "1b2b648b025fe14c",
@@ -97,45 +79,6 @@
       "summary_zh": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March."
     },
     {
-      "id": "9bb5251edc0832b8",
-      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-      "image_url": null,
-      "published_at": "2026-12-04T13:32:32.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "fed"
-      ],
-      "region": "global",
-      "title_zh": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "summary_zh": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027."
-    },
-    {
-      "id": "a0e2117631bed25d",
-      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
-      "summary": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-      "image_url": null,
-      "published_at": "2026-12-04T16:28:51.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto",
-        "bitcoin",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
-      "summary_zh": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers."
-    },
-    {
       "id": "c6721f54c4ceb82b",
       "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
@@ -153,6 +96,22 @@
       "region": "global",
       "title_zh": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "summary_zh": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems."
+    },
+    {
+      "id": "3272569d6cd66bb1",
+      "title": "Recent Quant Links from Quantocracy as of 12/04/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12042026/",
+      "image_url": null,
+      "published_at": "2026-12-05T06:15:06.000Z",
+      "importance_score": 64,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/04/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
     },
     {
       "id": "423353631cb71b09",
@@ -211,20 +170,24 @@
       "summary_zh": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors."
     },
     {
-      "id": "ffd5555a22e97861",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "id": "9e1524981176ac26",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T19:02:19.000Z",
+      "published_at": "2026-12-05T10:59:40.000Z",
       "importance_score": 58,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "ai",
+        "anthropic",
+        "war"
+      ],
       "region": "global",
-      "title_zh": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "summary_zh": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+      "title_zh": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary_zh": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
     },
     {
       "id": "45267372075b24c5",
@@ -319,14 +282,14 @@
       "summary_zh": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming."
     },
     {
-      "id": "611a778640c84a44",
+      "id": "044f9b9fca7922ee",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-05T03:56:32.431Z",
+      "published_at": "2026-12-05T12:49:14.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -339,34 +302,14 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "ccc438686b984a8d",
-      "title": "Trending Crypto: Zcash (ZEC)",
-      "summary": "CoinGecko trending rank #10.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/zcash",
-      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-      "published_at": "2026-12-05T03:56:32.431Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "zec"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Zcash (ZEC)",
-      "summary_zh": "CoinGecko trending rank #10."
-    },
-    {
-      "id": "3e0183a899f9179e",
+      "id": "8016561b7f1b5cb0",
       "title": "Trending Crypto: Solana (SOL)",
       "summary": "CoinGecko trending rank #7.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/solana",
       "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "published_at": "2026-12-05T03:56:32.431Z",
+      "published_at": "2026-12-05T12:49:14.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -379,44 +322,64 @@
       "summary_zh": "CoinGecko trending rank #7."
     },
     {
-      "id": "6d3ade9583322bbb",
-      "title": "Trending Crypto: Algorand (ALGO)",
-      "summary": "CoinGecko trending rank #64.",
+      "id": "a06a06e8bc53716b",
+      "title": "Trending Crypto: Ethereum (ETH)",
+      "summary": "CoinGecko trending rank #3.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/algorand",
-      "image_url": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
-      "published_at": "2026-12-05T03:56:32.431Z",
+      "source_url": "https://www.coingecko.com/en/coins/ethereum",
+      "image_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+      "published_at": "2026-12-05T12:49:14.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "algo"
+        "eth"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Algorand (ALGO)",
-      "summary_zh": "CoinGecko trending rank #64."
+      "title_zh": "Trending Crypto: Ethereum (ETH)",
+      "summary_zh": "CoinGecko trending rank #3."
     },
     {
-      "id": "9a3fafb159c76e15",
-      "title": "Trending Crypto: Quantus (QTC)",
-      "summary": "CoinGecko trending rank #702.",
+      "id": "06474123bccb29e5",
+      "title": "Trending Crypto: Zcash (ZEC)",
+      "summary": "CoinGecko trending rank #11.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/quantus",
-      "image_url": "https://coin-images.coingecko.com/coins/images/102171910/large/Token_Icon.png?1791345433",
-      "published_at": "2026-12-05T03:56:32.431Z",
+      "source_url": "https://www.coingecko.com/en/coins/zcash",
+      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+      "published_at": "2026-12-05T12:49:14.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "qtc"
+        "zec"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Quantus (QTC)",
-      "summary_zh": "CoinGecko trending rank #702."
+      "title_zh": "Trending Crypto: Zcash (ZEC)",
+      "summary_zh": "CoinGecko trending rank #11."
+    },
+    {
+      "id": "954be9a47e17f257",
+      "title": "Trending Crypto: Hyperliquid (HYPE)",
+      "summary": "CoinGecko trending rank #10.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
+      "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
+      "published_at": "2026-12-05T12:49:14.091Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "hype"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Hyperliquid (HYPE)",
+      "summary_zh": "CoinGecko trending rank #10."
     },
     {
       "id": "bb9f695e264b4061",
@@ -625,22 +588,6 @@
       "summary_zh": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street."
     },
     {
-      "id": "fd50d8eaff0561b7",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T18:19:52.000Z",
-      "importance_score": 52,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary_zh": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
-    },
-    {
       "id": "b27b780c18858f5d",
       "title": "Recent Quant Links from Quantocracy as of 12/03/2026",
       "summary": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/03/2026. To see our most recent links, visit the Quant Mashup. Read on readers! WTI Futures Expiration Effects on ETF Returns [Quantpedia] Futures contracts have a fixed expiration date. As this date a",
@@ -784,6 +731,24 @@
       "region": "global",
       "title_zh": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
       "summary_zh": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday."
+    },
+    {
+      "id": "618d69942dc49194",
+      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+      "image_url": null,
+      "published_at": "2026-12-05T04:31:00.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "summary_zh": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more."
     },
     {
       "id": "d86fba16e8104925",
@@ -1119,22 +1084,70 @@
       "summary_zh": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas."
     },
     {
-      "id": "fe67e8ca2bfbb540",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "id": "edc05389a20589fd",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-05T02:34:15.000Z",
+      "published_at": "2026-12-05T12:28:39.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary_zh": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      "title_zh": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary_zh": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+    },
+    {
+      "id": "24efd791099a50d7",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T11:46:11.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary_zh": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+    },
+    {
+      "id": "78113292b1e71014",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T10:04:08.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "summary_zh": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+    },
+    {
+      "id": "309d66851f436e8c",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T06:05:38.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Highway tunnel fire in China kills 26, state media reports",
+      "summary_zh": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
     },
     {
       "id": "da39eaf5fbb48de2",
@@ -1155,56 +1168,54 @@
       "summary_zh": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
     },
     {
-      "id": "f85b9c444767ddf8",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "id": "c6a426dedf3717c1",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-04T18:34:47.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary_zh": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-    },
-    {
-      "id": "29ef6122d85064ca",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T21:14:42.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary_zh": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
-    },
-    {
-      "id": "7ebd68ba3d74647e",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T14:55:25.000Z",
+      "published_at": "2026-12-05T08:54:40.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "summary_zh": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest."
+      "title_zh": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "summary_zh": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+    },
+    {
+      "id": "1109087088a47a0f",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T03:44:06.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary_zh": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+    },
+    {
+      "id": "388eeebb9a70dd81",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-05T12:07:15.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "summary_zh": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
     },
     {
       "id": "bf1bbe1ea7cad35f",
@@ -1223,22 +1234,6 @@
       "region": "global",
       "title_zh": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
       "summary_zh": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
-    },
-    {
-      "id": "333fce34c0e2a315",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-04T21:55:57.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Trump posthumously pardons jazz legend Billie Holiday",
-      "summary_zh": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
     },
     {
       "id": "a1ab399f63759cda",
@@ -1293,19 +1288,19 @@
       "summary_zh": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming."
     },
     {
-      "id": "408116c1e5deefb9",
-      "title": "Israel Says It Killed Armed Militants in Southern Syria",
+      "id": "e41de6bfc11cd133",
+      "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
       "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
       "category": "WORLD",
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
       "image_url": null,
-      "published_at": "2026-12-04T17:28:55.000Z",
+      "published_at": "2026-12-05T09:51:11.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Israel Says It Killed Armed Militants in Southern Syria",
+      "title_zh": "Israel Says It Killed 6 Armed Militants in Southern Syria",
       "summary_zh": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed."
     },
     {
@@ -1396,22 +1391,23 @@
       "summary_zh": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know."
     },
     {
-      "id": "1ab783650e2d74ea",
-      "title": "Recent Quant Links from Quantocracy as of 11/09/2026",
-      "summary": "This is a summary of links recently featured on Quantocracy as of Monday, 11/09/2026. To see our most recent links, visit the Quant Mashup. Read on readers! RSI(2) Pullback From 2007, Tested on the 20 Years After: 84% Claimed, 80.7% Measured [Nullius Research] In February 2007 a ",
-      "category": "STRATEGY",
-      "source_name": "Quantocracy",
-      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11092026/",
+      "id": "380fc9b4713aae91",
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
       "image_url": null,
-      "published_at": "2026-11-10T06:15:05.000Z",
-      "importance_score": 46,
+      "published_at": "2026-12-05T09:00:00.000Z",
+      "importance_score": 44,
       "sentiment": 0,
       "tags": [
-        "ai"
+        "ai",
+        "crypto"
       ],
       "region": "global",
-      "title_zh": "Recent Quant Links from Quantocracy as of 11/09/2026",
-      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/09/2026. To see our most recent links, visit the Quant Mashup. Read on readers! RSI(2) Pullback From 2007, Tested on the 20 Years After: 84% Claimed, 80.7% Measured [Nullius Research] In February 2007 a"
+      "title_zh": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "summary_zh": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF)."
     },
     {
       "id": "d57d0ec43a48a163",
