@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T00:09:04.116Z",
-  "hourly_summary": "本小时共收录 95 条：AI 40 条、策略交易 0 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed's looming interest rate increase is the easy part. What comes next will be harder；【CRYPTO】BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push；【FINANCE】Gold jumps almost 3% as bitcoin slides on latest encryption panic。",
+  "generated_at": "2026-12-08T11:27:25.170Z",
+  "hourly_summary": "本小时共收录 95 条：AI 40 条、策略交易 0 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Fed's December rate hike is priced in. Projections for 2027 are the real test；【FINANCE】The Fed's looming interest rate increase is the easy part. What comes next will be harder；【CRYPTO】Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 9,
@@ -11,7 +11,7 @@
         "error": "Attribute without value\nLine: 2\nColumn: 17\nChar: i"
       }
     ],
-    "translated_items": 0,
+    "translated_items": 90,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
@@ -24,6 +24,26 @@
     "FINANCE": 10
   },
   "items": [
+    {
+      "id": "9ec85eaa00b9302c",
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "summary": "With a December rate increase fully priced into futures markets, digital-asset desks and Wall Street are turning their focus to Chair Kevin Warsh’s press conference and the Summary of Economic Projections for signals on how far monetary tightening will go.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "image_url": null,
+      "published_at": "2026-12-08T05:29:43.000Z",
+      "importance_score": 80,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "fed",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "summary_zh": "随着 12 月加息完全反映在期货市场中，数字资产部门和华尔街正将注意力转向主席凯文·沃什 (Kevin Warsh) 的新闻发布会和经济预测摘要，以获取有关货币紧缩程度的信号。"
+    },
     {
       "id": "adc1db8cb8c67300",
       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -41,25 +61,27 @@
       ],
       "region": "global",
       "title_zh": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "summary_zh": "Raising rates might be the easiest decision the Fed will have to make for a while."
+      "summary_zh": "加息可能是美联储一段时间内必须做出的最简单的决定。"
     },
     {
-      "id": "c49526f37c211f51",
-      "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-      "summary": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
+      "id": "61d91eb6513e7992",
+      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "summary": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but roughly $422 million remained in the privacy tool.",
       "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
       "image_url": null,
-      "published_at": "2026-12-07T16:17:54.000Z",
+      "published_at": "2026-12-08T04:02:52.000Z",
       "importance_score": 68,
       "sentiment": 0,
       "tags": [
-        "bitcoin"
+        "ai",
+        "ethereum",
+        "war"
       ],
       "region": "global",
-      "title_zh": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-      "summary_zh": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades."
+      "title_zh": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "summary_zh": "以太坊研究人员表示，保护龙卷风现金的数学可能不再安全，即使针对普通计算机也是如此。警告发出后，用户撤回了约 4800 万美元，但隐私工具中仍保留了约 4.22 亿美元。"
     },
     {
       "id": "c6721f54c4ceb82b",
@@ -78,44 +100,80 @@
       ],
       "region": "global",
       "title_zh": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "summary_zh": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems."
+      "summary_zh": "由于投资者权衡有关加密系统安全风险的新警告，比特币下跌，金价周四上涨。"
     },
     {
-      "id": "92fdbea27e852764",
-      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-      "summary": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
+      "id": "673e93aa94815ec6",
+      "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+      "summary": "The European Banking Authority found that half of surveyed banks are still at the planning concept stage or have no roadmap.",
       "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
       "image_url": null,
-      "published_at": "2026-12-07T16:30:15.000Z",
+      "published_at": "2026-12-08T11:15:07.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-      "summary_zh": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles."
+      "title_zh": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+      "summary_zh": "欧洲银行管理局发现，一半的受访银行仍处于规划概念阶段或没有路线图。"
     },
     {
-      "id": "b3a0fe18a66e9892",
-      "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-      "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses.",
+      "id": "ea0fd242717364d2",
+      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "summary": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+      "source_url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
       "image_url": null,
-      "published_at": "2026-12-07T13:09:43.000Z",
+      "published_at": "2026-12-08T10:31:52.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
         "ai",
+        "bitcoin",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "summary_zh": "Ionic Digital 以 1.75 亿美元的价格出售了其全部剩余的比特币资金，以资助向人工智能数据中心基础设施的转变。"
+    },
+    {
+      "id": "735a8bc5ca890275",
+      "title": "DBS launches tokenized physical gold from as little as 1 gram",
+      "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+      "image_url": null,
+      "published_at": "2026-12-08T08:15:56.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "DBS launches tokenized physical gold from as little as 1 gram",
+      "summary_zh": "星展银行推出实物黄金代币，成为新加坡第一家提供代币化实物黄金的银行。"
+    },
+    {
+      "id": "a4b7f2373a10b38f",
+      "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+      "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+      "image_url": null,
+      "published_at": "2026-12-08T05:40:00.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-      "summary_zh": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses."
+      "title_zh": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+      "summary_zh": "在今天的时事通讯中，埃隆·马斯克表示，比特币有“充足的时间”来应对加密威胁； BlackRock、Coinbase 和 Strategy 支持比特币的量子安全推动；等等。"
     },
     {
       "id": "7ed78a120282f46e",
@@ -133,23 +191,45 @@
       ],
       "region": "global",
       "title_zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "summary_zh": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it."
+      "summary_zh": "唐纳德·特朗普总统签署成为法律的一项新措施可能会加快联邦许可的时间表。这些群体可能会从中受益。"
     },
     {
-      "id": "5db5ba8146ab9d72",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "id": "5b47b6e02a0e5999",
+      "title": "North Koreans told to use app to donate for warships",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-07T17:08:23.000Z",
+      "published_at": "2026-12-08T04:19:33.000Z",
       "importance_score": 58,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "ai",
+        "war"
+      ],
       "region": "global",
-      "title_zh": "Belgian murderer swaps clothes with daughter to escape prison",
-      "summary_zh": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
+      "title_zh": "North Koreans told to use app to donate for warships",
+      "summary_zh": "报道称，朝鲜于 1974 年正式结束了税收制度，但政府征收筹款捐款。"
+    },
+    {
+      "id": "f3826722f9b92ebd",
+      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "summary": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or burned.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+      "image_url": null,
+      "published_at": "2026-12-08T01:27:08.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "summary_zh": "对于易受攻击的代币（例如那些被认为属于中本聪的代币）是否应该被冻结或烧毁这一有争议的话题，该组织没有采取任何立场。"
     },
     {
       "id": "51f36e49cb93b435",
@@ -167,44 +247,26 @@
       ],
       "region": "global",
       "title_zh": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-      "summary_zh": "Crypto and traditional finance firms are eyeing deals in payments, custody and tokenization as tougher scrutiny of earnings pushes smaller firms to seek partners."
+      "summary_zh": "随着对盈利的更严格审查迫使小公司寻求合作伙伴，加密货币和传统金融公司正在关注支付、托管和代币化领域的交易。"
     },
     {
-      "id": "9ac7ab67b3758d1c",
-      "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-      "summary": "After a breakthrough year for tokenization, Wall Street faces the task of building liquid markets and bringing new investors onchain.",
+      "id": "f134de5a59a1c458",
+      "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+      "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
       "image_url": null,
-      "published_at": "2026-12-07T16:37:24.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-      "summary_zh": "After a breakthrough year for tokenization, Wall Street faces the task of building liquid markets and bringing new investors onchain."
-    },
-    {
-      "id": "4451efdcbb3af186",
-      "title": "DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help",
-      "summary": "The firms plan to bring proxy voting onchain in 2027, pending regulatory approval, connecting blockchain-based shares with the rights investors already have.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
-      "image_url": null,
-      "published_at": "2026-12-07T16:00:01.000Z",
+      "published_at": "2026-12-08T05:11:37.000Z",
       "importance_score": 56,
       "sentiment": 0,
       "tags": [
         "ai",
-        "stocks"
+        "bitcoin"
       ],
       "region": "global",
-      "title_zh": "DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help",
-      "summary_zh": "The firms plan to bring proxy voting onchain in 2027, pending regulatory approval, connecting blockchain-based shares with the rights investors already have."
+      "title_zh": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+      "summary_zh": "该设计将围绕 SHRINCS 签名方案构建，并使用 P-521 椭圆曲线作为易于采用的选项。"
     },
     {
       "id": "01b801ba0775608b",
@@ -222,57 +284,37 @@
       ],
       "region": "global",
       "title_zh": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-      "summary_zh": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen."
+      "summary_zh": "投资银行 TD Cowen 表示，最近加密货币价格的暴跌不太可能给国会带来通过《澄清法案》的压力。"
     },
     {
-      "id": "77658262430da985",
-      "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-      "summary": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-      "image_url": null,
-      "published_at": "2026-12-07T15:38:54.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-      "summary_zh": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years."
-    },
-    {
-      "id": "b72097db411d9a53",
-      "title": "Trending Crypto: Official Trump (TRUMP)",
-      "summary": "CoinGecko trending rank #130.",
+      "id": "effd91b762d73835",
+      "title": "Trending Crypto: ZetaChain (ZETA)",
+      "summary": "CoinGecko trending rank #174.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/official-trump",
-      "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "published_at": "2026-12-08T00:07:56.786Z",
+      "source_url": "https://www.coingecko.com/en/coins/zetachain",
+      "image_url": "https://coin-images.coingecko.com/coins/images/26718/large/Twitter_icon.png?1696525788",
+      "published_at": "2026-12-08T11:26:46.842Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "trump"
+        "zeta"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Official Trump (TRUMP)",
-      "summary_zh": "CoinGecko trending rank #130."
+      "title_zh": "Trending Crypto: ZetaChain (ZETA)",
+      "summary_zh": "CoinGecko 趋势排名第 174 位。"
     },
     {
-      "id": "238c3b0f4bc69b2b",
+      "id": "4cd3667fe2cbca25",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-08T00:07:56.786Z",
+      "published_at": "2026-12-08T11:26:46.842Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -282,37 +324,17 @@
       ],
       "region": "global",
       "title_zh": "Trending Crypto: Bitcoin (BTC)",
-      "summary_zh": "CoinGecko trending rank #1."
+      "summary_zh": "CoinGecko 趋势排名第一。"
     },
     {
-      "id": "90d1d69cd30a7470",
-      "title": "Trending Crypto: Algorand (ALGO)",
-      "summary": "CoinGecko trending rank #63.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/algorand",
-      "image_url": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
-      "published_at": "2026-12-08T00:07:56.786Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "algo"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Algorand (ALGO)",
-      "summary_zh": "CoinGecko trending rank #63."
-    },
-    {
-      "id": "7b1add69ab417b88",
+      "id": "34eda8986bf3336b",
       "title": "Trending Crypto: Hyperliquid (HYPE)",
       "summary": "CoinGecko trending rank #10.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
       "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "published_at": "2026-12-08T00:07:56.786Z",
+      "published_at": "2026-12-08T11:26:46.842Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -322,17 +344,17 @@
       ],
       "region": "global",
       "title_zh": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary_zh": "CoinGecko trending rank #10."
+      "summary_zh": "CoinGecko 趋势排名第 10。"
     },
     {
-      "id": "de68689ccbf8e80a",
+      "id": "9be84979a91df438",
       "title": "Trending Crypto: Starknet (STRK)",
-      "summary": "CoinGecko trending rank #99.",
+      "summary": "CoinGecko trending rank #100.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/starknet",
       "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "published_at": "2026-12-08T00:07:56.786Z",
+      "published_at": "2026-12-08T11:26:46.842Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -342,7 +364,27 @@
       ],
       "region": "global",
       "title_zh": "Trending Crypto: Starknet (STRK)",
-      "summary_zh": "CoinGecko trending rank #99."
+      "summary_zh": "CoinGecko 趋势排名第 100。"
+    },
+    {
+      "id": "d8b35e19ffedbe15",
+      "title": "Trending Crypto: Official Trump (TRUMP)",
+      "summary": "CoinGecko trending rank #130.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/official-trump",
+      "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+      "published_at": "2026-12-08T11:26:46.842Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "trump"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Official Trump (TRUMP)",
+      "summary_zh": "CoinGecko 趋势排名第 130 位。"
     },
     {
       "id": "bb9f695e264b4061",
@@ -361,7 +403,7 @@
       ],
       "region": "global",
       "title_zh": "The demand for frontier intelligence",
-      "summary_zh": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+      "summary_zh": "OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及不同角色和能力的使用情况如何变化。"
     },
     {
       "id": "5157c4dc9466efa3",
@@ -380,7 +422,7 @@
       ],
       "region": "global",
       "title_zh": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary_zh": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+      "summary_zh": "OpenAI 和 Salesforce 扩大了合作伙伴关系，通过更新的插件将销售、营销和收入运营工作流程引入 ChatGPT 和dots。"
     },
     {
       "id": "4838264cbef63534",
@@ -399,7 +441,7 @@
       ],
       "region": "global",
       "title_zh": "How agents are reshaping software engineering",
-      "summary_zh": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+      "summary_zh": "Google Antigravity 负责人 Varun Mohan 分享了自主代理和 Gemini 4 如何重塑日常软件工程。"
     },
     {
       "id": "55c42594e3282d3f",
@@ -418,7 +460,7 @@
       ],
       "region": "global",
       "title_zh": "We're rolling out a new model training control for Search Services History.",
-      "summary_zh": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+      "summary_zh": "使用新设置管理您的 Google 数据，让您可以选择退出 AI 训练，同时保留您的搜索、地图和购物历史记录。更新你的。"
     },
     {
       "id": "fb1b585b811c6067",
@@ -437,7 +479,7 @@
       ],
       "region": "global",
       "title_zh": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary_zh": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+      "summary_zh": "Google Gemini 与金州勇士队合作，为勇士队、瓦尔基里队和大通中心队的球迷体验和业务运营提供支持。看新闻。"
     },
     {
       "id": "278a5cde43337ac9",
@@ -455,7 +497,7 @@
       ],
       "region": "global",
       "title_zh": "A new model helps AI and humans team up effectively",
-      "summary_zh": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration."
+      "summary_zh": "麻省理工学院的研究人员开发了一个系统，可以确定人工智能辅助何时可能帮助或损害人类表现，并提供改善协作的指导。"
     },
     {
       "id": "add58d2c2cd135a7",
@@ -475,54 +517,71 @@
       ],
       "region": "global",
       "title_zh": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "summary_zh": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet."
+      "summary_zh": "Coinbase 和 Blockchain.com 通过附属公司总共向特朗普媒体借出了 4.5 亿美元，以帮助偿还与其比特币押注相关的债务。"
     },
     {
-      "id": "0d50571cb32300b2",
-      "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-      "summary": "Cryptographers at Espresso Systems spent bitcoin on the live network from locks only a hash-based signature can open, and one version moves like any ordinary payment.",
+      "id": "d91f876dc6eb9a67",
+      "title": "Live Updates: Far-Right Party Makes 2nd Bid to Run Part of Germany",
+      "summary": "Lawmakers were set to vote again on Tuesday after mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "image_url": null,
+      "published_at": "2026-12-08T11:17:57.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Live Updates: Far-Right Party Makes 2nd Bid to Run Part of Germany",
+      "summary_zh": "在东部萨克森-安哈特州的主流政党阻止德国另类选择党总理的任命后，议员们定于周二再次投票。"
+    },
+    {
+      "id": "9b2dd42507318d0e",
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "summary": "A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+      "source_url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
       "image_url": null,
-      "published_at": "2026-12-07T18:23:11.000Z",
+      "published_at": "2026-12-08T05:21:11.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
-        "crypto",
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-      "summary_zh": "Cryptographers at Espresso Systems spent bitcoin on the live network from locks only a hash-based signature can open, and one version moves like any ordinary payment."
+      "title_zh": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "summary_zh": "比特币暴跌至约 40,800 美元，迫使上市公司出售所持比特币以偿还贷款，给本已疲软的市场增添了供应压力。"
     },
     {
-      "id": "f88261781752c8a9",
-      "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-      "summary": "Futures liquidations hit $5.6 billion on both Saturday and Sunday as the supply held at a loss climbed to a record 12.5 million BTC.",
+      "id": "2955d19da5922d2a",
+      "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+      "summary": "Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027, the team said.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
       "image_url": null,
-      "published_at": "2026-12-07T16:47:27.000Z",
+      "published_at": "2026-12-08T09:48:52.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
-        "bitcoin"
+        "ai"
       ],
       "region": "global",
-      "title_zh": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-      "summary_zh": "Futures liquidations hit $5.6 billion on both Saturday and Sunday as the supply held at a loss climbed to a record 12.5 million BTC."
+      "title_zh": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+      "summary_zh": "该团队表示，成员们正在调整标准，并在 2027 年第一季度之前加速 Tempo 的后量子迁移。"
     },
     {
-      "id": "65f700cf1d14deeb",
-      "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
-      "summary": "Sudden shocks remain as prevalent as in 2016, exposing trading desks that rely on lower overall volatility to size up bets and set risk limits.",
+      "id": "45ece1dd0d82b8ba",
+      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+      "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
       "image_url": null,
-      "published_at": "2026-12-07T16:04:35.000Z",
+      "published_at": "2026-12-08T07:38:25.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
@@ -530,8 +589,8 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
-      "summary_zh": "Sudden shocks remain as prevalent as in 2016, exposing trading desks that rely on lower overall volatility to size up bets and set risk limits."
+      "title_zh": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+      "summary_zh": "分析师表示，该矿商将比特币从旧地址转移到新地址，以保护其持有的比特币免受量子威胁。"
     },
     {
       "id": "1d364f25f0f197fb",
@@ -550,7 +609,7 @@
       ],
       "region": "global",
       "title_zh": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-      "summary_zh": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments."
+      "summary_zh": "Empery Digital 上周出售了剩余的比特币，为当前和潜在的人工智能数据中心投资提供资金。"
     },
     {
       "id": "fe0d41d3bbcafdb7",
@@ -583,23 +642,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary_zh": ""
-    },
-    {
-      "id": "558a827fb329f2f5",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "",
-      "category": "AI",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "image_url": null,
-      "published_at": "2026-11-30T15:10:01.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "title_zh": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型",
       "summary_zh": ""
     },
     {
@@ -619,7 +662,7 @@
       ],
       "region": "global",
       "title_zh": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary_zh": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+      "summary_zh": "Google 与 Kaggle 合作推出新的为期 5 天的人工智能评估强化课程，现已开放报名。"
     },
     {
       "id": "e560904485a8440f",
@@ -635,7 +678,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Introducing mid-conversation instructions in the Gemini API",
-      "summary_zh": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+      "summary_zh": "在对话中更新系统指令和工具，同时保留提示缓存。"
     },
     {
       "id": "a010640f22ef5406",
@@ -654,7 +697,7 @@
       ],
       "region": "global",
       "title_zh": "The latest AI news we announced in November 2026",
-      "summary_zh": "Here are Google’s latest AI updates from November 2026"
+      "summary_zh": "以下是 Google 自 2026 年 11 月起最新的 AI 更新"
     },
     {
       "id": "a0b958ec138caf66",
@@ -672,7 +715,7 @@
       ],
       "region": "global",
       "title_zh": "Could AI be used to predict pregnancy complications?",
-      "summary_zh": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes."
+      "summary_zh": "麻省理工学院的研究人员利用医生就诊期间定期收集的数据，研究了人工智能是否可以帮助预测妊娠并发症和不良分娩结果。"
     },
     {
       "id": "e9e6223022b4fb70",
@@ -690,7 +733,7 @@
       ],
       "region": "global",
       "title_zh": "A new form of memory helps robots learn complex skills",
-      "summary_zh": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful."
+      "summary_zh": "该方法使用大型视觉语言模型来教导较小的模型如何记住机器人周围环境的关键细节，从而使机器更具反应性和足智多谋。"
     },
     {
       "id": "54b3436e008f6346",
@@ -709,7 +752,7 @@
       ],
       "region": "global",
       "title_zh": "AI-driven technique could help engineers design analog chips faster and with less expense",
-      "summary_zh": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks."
+      "summary_zh": "“SLIC”训练方法使小型法学硕士能够在复杂的电路设计任务中与资源密集型模型竞争。"
     },
     {
       "id": "536bcc59cd2c7e59",
@@ -727,7 +770,7 @@
       ],
       "region": "global",
       "title_zh": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "summary_zh": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators."
+      "summary_zh": "该赛事合同平台在周一的一份简报中表示，下级法院需要根据监管机构的新规则重新考虑之前的决定。"
     },
     {
       "id": "601bd7bcb646cf3d",
@@ -743,7 +786,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "summary_zh": "Modern China's first generation of entrepreneurs face a business transition test."
+      "summary_zh": "现代中国第一代企业家面临着商业转型的考验。"
     },
     {
       "id": "b7771d6ff528bc02",
@@ -761,7 +804,7 @@
       ],
       "region": "global",
       "title_zh": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "summary_zh": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
+      "summary_zh": "黄先生因与 Megaspeed 前高管 Alice Huang 的关系而面临来自两党的严厉质疑。"
     },
     {
       "id": "45b97257e75b1c4c",
@@ -777,7 +820,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-      "summary_zh": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development."
+      "summary_zh": "长期以来，高尔夫运动与北京的关系一直很脆弱，北京一直在限制高尔夫球场开发的同时寻求打造国际冠军。"
     },
     {
       "id": "8f8637bcda2afe31",
@@ -793,7 +836,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "summary_zh": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC."
+      "summary_zh": "消息人士告诉 CNBC，在 LeBlanc 敦促基金会首席执行官 Sankaet Pathak 偿还该初创公司向 Pathak 提供的 460 万美元贷款后，该基金会首席执行官 Sankaet Pathak 解雇了联合创始人 Mike LeBlanc。"
     },
     {
       "id": "091bbc341d48cd50",
@@ -809,161 +852,239 @@
       "tags": [],
       "region": "global",
       "title_zh": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "summary_zh": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth."
+      "summary_zh": "这是商品期货交易委员会控制预测市场的最新举措，同时也支持了该行业的增长。"
     },
     {
-      "id": "79ce012d1c16c58d",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "id": "f53e218b8639c6a0",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-07T15:21:07.000Z",
+      "published_at": "2026-12-08T11:15:54.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary_zh": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
+      "title_zh": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "summary_zh": "反对者正竭力阻止德国选择党在萨克森-安哈特州组建首个地区政府。"
     },
     {
-      "id": "9c2f98267f2a9f8f",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "id": "5a319f4165638992",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-07T13:10:26.000Z",
+      "published_at": "2026-12-08T05:53:15.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "summary_zh": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
+      "title_zh": "Two years after Assad, optimism gives way to realism in Syria",
+      "summary_zh": "它可能更加稳定和安全，但许多叙利亚人表示，现在的生活比阿萨德统治时期更加困难。"
     },
     {
-      "id": "1c13ddb28c227baf",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "id": "b1e5a2ad5b8066a0",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-07T21:16:30.000Z",
+      "published_at": "2026-12-08T10:21:37.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary_zh": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+      "title_zh": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary_zh": "此举旨在向民主党和共和党施压，要求其在 12 月 11 日最后期限前就预算达成协议。"
     },
     {
-      "id": "bbde16f1c988c360",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "id": "c5773649bf1c410d",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-07T20:04:54.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary_zh": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
-    },
-    {
-      "id": "7f76926c0e396d47",
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-07T13:43:25.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "summary_zh": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral."
-    },
-    {
-      "id": "8fae2812eff13479",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-07T20:59:09.000Z",
+      "published_at": "2026-12-08T10:17:17.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary_zh": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move."
+      "title_zh": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "summary_zh": "英伟达总法律顾问蒂姆·泰特被问及该公司在收购一家以色列公司时同意的条款。"
     },
     {
-      "id": "8f60cdb3ed5c157f",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "id": "99784a590ccf23c0",
+      "title": "Ethiopian athlete Frehiwot Gesese killed, body hidden under bed",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-07T11:28:46.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "summary_zh": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
-    },
-    {
-      "id": "c3f0c4a9b2f1eda0",
-      "title": "Former South African football star found murdered in Johannesburg",
-      "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-07T17:16:57.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Former South African football star found murdered in Johannesburg",
-      "summary_zh": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him."
-    },
-    {
-      "id": "e1ffb12ee21548e5",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-07T14:50:45.000Z",
+      "published_at": "2026-12-08T11:15:45.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "summary_zh": "A combination of the two companies would have marked one of the largest mergers in history."
+      "title_zh": "Ethiopian athlete Frehiwot Gesese killed, body hidden under bed",
+      "summary_zh": "20 岁的格塞塞于 2024 年在秘鲁举行的世界 20 岁以下田径锦标赛 3000 米障碍赛中获得铜牌，从而在全国声名鹊起。"
+    },
+    {
+      "id": "2915ddfddde268b4",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-07T21:42:06.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Nasa publishes first images of the Universe from new space telescope",
+      "summary_zh": "看看美国宇航局超强大的南希·格雷斯·罗马望远镜拍摄的第一张宇宙照片。"
+    },
+    {
+      "id": "68ef18854fe4d6ed",
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-08T08:09:19.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "summary_zh": "官员们正在审查历史记录并咨询传统领导人以确定遗骸的身份。"
+    },
+    {
+      "id": "af0f43052b7a634f",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-08T02:28:45.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Indigenous deaths in custody jump to record level in Australia",
+      "summary_zh": "羁押期间死亡人数跃升 30%，达到 147 人，这是自 1979-80 年有记录以来的最高数字。"
+    },
+    {
+      "id": "3473bc2f9416bcea",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-08T09:21:13.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "summary_zh": "法院认定肯尼亚政府违反了公众参与和数据保护规则。"
+    },
+    {
+      "id": "c7b05dc2009d357b",
+      "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+      "summary": "As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+      "image_url": null,
+      "published_at": "2026-12-08T10:58:26.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+      "summary_zh": "在加迪·艾森科特努力成为以色列下一任领导人时，他寻求极端正统政党的支持，要求免除宗教学生的义务兵役。"
+    },
+    {
+      "id": "d769003ef7a88d73",
+      "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+      "summary": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+      "image_url": null,
+      "published_at": "2026-12-08T11:12:05.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+      "summary_zh": "纽约和东京发生的涉及中国公民的致命火车袭击事件让北京扮演了相反的角色。"
+    },
+    {
+      "id": "15e96a448471b769",
+      "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+      "summary": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "image_url": null,
+      "published_at": "2026-12-08T10:02:32.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+      "summary_zh": "在世界第三大民主国家，批评普拉博沃·苏比安托总统政府的后果正变得越来越严重。"
+    },
+    {
+      "id": "fd289958992da8c0",
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "image_url": null,
+      "published_at": "2026-12-08T10:00:36.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "summary_zh": "对雷科迪克铜矿和金矿项目的残酷攻击可能会破坏巴基斯坦吸引美国和其他国家投资的努力。"
+    },
+    {
+      "id": "027516c95fa8c7c9",
+      "title": "Australian Arrested on Suspicion of Collecting Information for China",
+      "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+      "image_url": null,
+      "published_at": "2026-12-08T08:37:19.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Australian Arrested on Suspicion of Collecting Information for China",
+      "summary_zh": "警方表示，这名在悉尼被捕的 40 岁男子为中国最高间谍机构收集了有关香港民主活动人士、宗教领袖和澳大利亚官员的档案。"
     },
     {
       "id": "f79f32ea43677da0",
@@ -979,23 +1100,25 @@
       "tags": [],
       "region": "global",
       "title_zh": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-      "summary_zh": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition."
+      "summary_zh": "加迪·艾森科特的新政府必须在下周的议会关键投票中幸存下来，同时面临自己联盟内部潜在的动荡。"
     },
     {
-      "id": "f441a745fbfed065",
-      "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
-      "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+      "id": "71323b58873d1ebd",
+      "title": "Far Right Could Take Power in a German State Today for First Time Since 1945: What to Know",
+      "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
       "image_url": null,
-      "published_at": "2026-12-07T16:31:24.000Z",
+      "published_at": "2026-12-08T05:01:07.000Z",
       "importance_score": 46,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "ai"
+      ],
       "region": "global",
-      "title_zh": "When Will Israel’s New Government Take Office? It’s Complicated.",
-      "summary_zh": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim."
+      "title_zh": "Far Right Could Take Power in a German State Today for First Time Since 1945: What to Know",
+      "summary_zh": "德国东部一个州的立法者预计将从德国另类选择党中选出总理，除非主流政党设法阻止他。"
     },
     {
       "id": "a933fb08311147c8",
@@ -1011,132 +1134,64 @@
       "tags": [],
       "region": "global",
       "title_zh": "The Hottest Destination Wedding of 2027: Stonehenge",
-      "summary_zh": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year."
+      "summary_zh": "英格兰南部著名的新石器时代纪念碑将在明年的四场比赛中首次举办合法的婚姻仪式。"
     },
     {
-      "id": "e18acb33c75045ca",
-      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-      "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+      "id": "f441a745fbfed065",
+      "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+      "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+      "source_url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
       "image_url": null,
-      "published_at": "2026-12-07T15:15:09.000Z",
+      "published_at": "2026-12-07T16:31:24.000Z",
       "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "When Will Israel’s New Government Take Office? It’s Complicated.",
+      "summary_zh": "加迪·艾森科特联盟的投票必须在下周内举行。在此期间可能会发生很多事情。"
+    },
+    {
+      "id": "765c5a2139974be3",
+      "title": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
+      "summary": "Major players are getting bullish on Treasury notes and that could influence broader financial markets, including cryptocurrencies.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5",
+      "image_url": null,
+      "published_at": "2026-12-08T10:06:51.000Z",
+      "importance_score": 44,
       "sentiment": 0,
       "tags": [
-        "ai"
+        "crypto"
       ],
       "region": "global",
-      "title_zh": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-      "summary_zh": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course."
+      "title_zh": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
+      "summary_zh": "主要参与者越来越看好美国国债，这可能会影响包括加密货币在内的更广泛的金融市场。"
     },
     {
-      "id": "e9a4160523217d97",
-      "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
-      "summary": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+      "id": "78d5e9badbd8cd46",
+      "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
+      "summary": "Aptos chose hash-based digital signatures over the lattice-based approach favored by much of the tech industry, though hash-based signatures take longer to verify.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
       "image_url": null,
-      "published_at": "2026-12-07T17:57:12.000Z",
-      "importance_score": 46,
+      "published_at": "2026-12-08T09:54:03.000Z",
+      "importance_score": 44,
       "sentiment": 0,
       "tags": [
-        "ai",
-        "policy"
+        "crypto"
       ],
       "region": "global",
-      "title_zh": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
-      "summary_zh": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties."
+      "title_zh": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
+      "summary_zh": "Aptos 选择了基于哈希的数字签名，而不是大多数科技行业青睐的基于格的方法，尽管基于哈希的签名需要更长的时间来验证。"
     },
     {
-      "id": "42464c3f2434374d",
-      "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
-      "summary": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-      "image_url": null,
-      "published_at": "2026-12-07T05:01:16.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "The Americans Who Believe They’ll Find a Better Life in Russia",
-      "summary_zh": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda."
-    },
-    {
-      "id": "65ac7a7c4e846394",
-      "title": "India’s Quota for Women in Parliament to Test History of Inequality",
-      "summary": "A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
-      "image_url": null,
-      "published_at": "2026-12-07T05:44:18.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "India’s Quota for Women in Parliament to Test History of Inequality",
-      "summary_zh": "A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges."
-    },
-    {
-      "id": "7633ba521fc73e3e",
-      "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-      "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
-      "image_url": null,
-      "published_at": "2026-12-07T05:01:08.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "regulation"
-      ],
-      "region": "global",
-      "title_zh": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-      "summary_zh": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way."
-    },
-    {
-      "id": "3c2417d2f7e08ed5",
-      "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
-      "summary": "Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-      "image_url": null,
-      "published_at": "2026-12-07T05:04:36.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
-      "summary_zh": "Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony."
-    },
-    {
-      "id": "6ad4b8063943cbda",
-      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-      "image_url": null,
-      "published_at": "2026-12-06T23:34:57.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-      "summary_zh": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
-    },
-    {
-      "id": "f6fec4113fc075b9",
-      "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
-      "summary": "A mass confirmation of 103 nominees included two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.",
+      "id": "743a35c85925ba7d",
+      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+      "summary": "A mass confirmation of 103 nominees will include two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
       "source_url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
@@ -1148,8 +1203,8 @@
         "crypto"
       ],
       "region": "global",
-      "title_zh": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
-      "summary_zh": "A mass confirmation of 103 nominees included two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets."
+      "title_zh": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+      "summary_zh": "对 103 名提名者的大规模确认将包括两个名字，分别代表在加密货币、代币化和预测市场监管方面发挥带头作用的机构。"
     },
     {
       "id": "2306d69681410b30",
@@ -1168,42 +1223,28 @@
       ],
       "region": "global",
       "title_zh": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-      "summary_zh": "The CFTC's new and future regulations negate the need for the Supreme Court to rule on whether prediction markets violate state gambling rules, Kalshi said."
+      "summary_zh": "卡尔希表示，美国商品期货交易委员会的新规定和未来的规定不需要最高法院就预测市场是否违反州赌博规则做出裁决。"
     },
     {
-      "id": "d7dd1b630b5d4db5",
-      "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
-      "summary": "The rule change comes as U.S. stock exchanges extend trading hours and demand grows for more flexible access to markets.",
+      "id": "534d30b5a22eb6ac",
+      "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+      "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
       "image_url": null,
-      "published_at": "2026-12-07T17:02:30.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
-      "summary_zh": "The rule change comes as U.S. stock exchanges extend trading hours and demand grows for more flexible access to markets."
-    },
-    {
-      "id": "caab85e31620f91f",
-      "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
-      "summary": "The acquisition expands the blockchain analytics firm's reach into payments made by AI agents without human intervention.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
-      "image_url": null,
-      "published_at": "2026-12-07T16:32:51.000Z",
+      "published_at": "2026-12-08T05:13:03.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
         "ai",
+        "openai",
+        "anthropic",
         "crypto"
       ],
       "region": "global",
-      "title_zh": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
-      "summary_zh": "The acquisition expands the blockchain analytics firm's reach into payments made by AI agents without human intervention."
+      "title_zh": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+      "summary_zh": "《纽约时报》的报道称，该缺陷的严重程度尚未确定，但一些消息人士称，它构成了实际威胁。"
     },
     {
       "id": "c24c3a2f14311587",
@@ -1221,63 +1262,7 @@
       ],
       "region": "global",
       "title_zh": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
-      "summary_zh": "In the filing on Monday, Kalshi said the Supreme Court could intervene if the lower courts remain divided following the CFTC's rulemaking."
-    },
-    {
-      "id": "9721b66a53c394c3",
-      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-      "summary": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
-      "image_url": null,
-      "published_at": "2026-12-07T18:40:03.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-      "summary_zh": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD."
-    },
-    {
-      "id": "aff1f868d2bc2195",
-      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
-      "summary": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
-      "image_url": null,
-      "published_at": "2026-12-07T16:46:42.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "stocks"
-      ],
-      "region": "global",
-      "title_zh": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
-      "summary_zh": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain."
-    },
-    {
-      "id": "cb9d2e7f36000103",
-      "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-      "summary": "Bitmine bought 8,623 ETH, bringing its treasury to 6.1 million ETH as Tom Lee criticized quantum-related market selling.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-      "image_url": null,
-      "published_at": "2026-12-07T14:56:59.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-      "summary_zh": "Bitmine bought 8,623 ETH, bringing its treasury to 6.1 million ETH as Tom Lee criticized quantum-related market selling."
+      "summary_zh": "卡尔希在周一提交的文件中表示，如果下级法院在遵循商品期货交易委员会的规则制定后仍然存在分歧，最高法院可能会进行干预。"
     },
     {
       "id": "1b5599e5cb49c73c",
@@ -1298,7 +1283,7 @@
       ],
       "region": "global",
       "title_zh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary_zh": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      "summary_zh": "OpenAI 和 Anthropic 报告了一些在线使用的密码学的弱点，并支持更快地采用 NIST 的后量子标准，这些标准不受影响。"
     },
     {
       "id": "d57d0ec43a48a163",
@@ -1316,7 +1301,7 @@
       ],
       "region": "global",
       "title_zh": "Expanding AI access for California’s public servants",
-      "summary_zh": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      "summary_zh": "符合条件的加利福尼亚州和地方机构可以获得 ChatGPT Enterprise，每位用户无需支付月平台费，并且使用费可享受 50% 的折扣。了解如何索取报价。"
     },
     {
       "id": "ba34f9cdf2392de2",
@@ -1334,7 +1319,7 @@
       ],
       "region": "global",
       "title_zh": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary_zh": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+      "summary_zh": "Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工找到答案、准备会议、发布代码等。"
     },
     {
       "id": "c6886ad8de725a6d",
@@ -1352,7 +1337,7 @@
       ],
       "region": "global",
       "title_zh": "How we measure alignment",
-      "summary_zh": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+      "summary_zh": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。"
     },
     {
       "id": "5ec85e08daf10ffa",
@@ -1371,7 +1356,7 @@
       ],
       "region": "global",
       "title_zh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary_zh": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      "summary_zh": "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。"
     },
     {
       "id": "4e377aed81871a49",
@@ -1389,7 +1374,7 @@
       ],
       "region": "global",
       "title_zh": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary_zh": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+      "summary_zh": "首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。"
     },
     {
       "id": "e1aa3c87dcb77f9f",
@@ -1405,7 +1390,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary_zh": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+      "summary_zh": "在研讨会的前一天，乔治吉田的点发现了一张过时的幻灯片。 Leave a Nest 的 CIO 分享了他的点如何帮助他在 Slack 中处理 IT 请求。"
     },
     {
       "id": "867c777edd2e6f0a",
@@ -1427,7 +1412,23 @@
       ],
       "region": "global",
       "title_zh": "Joint statement on transition to post-quantum cryptography",
-      "summary_zh": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      "summary_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 和 Oracle 支持美国加快采用 NIST 后量子密码学标准的呼吁。"
+    },
+    {
+      "id": "edf829760ff60343",
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "",
+      "category": "AI",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "image_url": null,
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Post-quantum SSH on the Hub",
+      "summary_zh": ""
     },
     {
       "id": "5b3d727ebca08455",
@@ -1442,7 +1443,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Harness Adapters for All, Now!",
+      "title_zh": "现在就为所有人提供安全带适配器！",
       "summary_zh": ""
     },
     {
@@ -1474,7 +1475,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
       "summary_zh": ""
     },
     {
@@ -1506,7 +1507,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Voice Code Bench joins the Open ASR Leaderboard",
+      "title_zh": "Voice Code Bench 加入开放 ASR 排行榜",
       "summary_zh": ""
     },
     {
@@ -1538,7 +1539,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "State of Open Source on Hugging Face: Fall 2026",
+      "title_zh": "Hushing Face 上的开源现状：2026 年秋季",
       "summary_zh": ""
     },
     {
@@ -1555,7 +1556,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "3 Gemini holiday trends — and prompts to try",
-      "summary_zh": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+      "summary_zh": "了解双子座趋势揭示了 2026 年节日礼物购买、旅行计划和厨房交换的情况，以及尝试提示。"
     },
     {
       "id": "bcda5087170411f3",
@@ -1574,7 +1575,7 @@
       ],
       "region": "global",
       "title_zh": "A more tailored Google Search that’s uniquely yours",
-      "summary_zh": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
+      "summary_zh": "通过安全地选择将 Google 钱包、云端硬盘和 Gemini 应用连接到 AI 模式下的个人智能，获得更有用的搜索响应。"
     },
     {
       "id": "7241bf667b64df42",
@@ -1590,7 +1591,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Introducing Tool Retrieval in the Gemini API",
-      "summary_zh": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
+      "summary_zh": "通过工具检索，您的代理可以使用更少的令牌来访问数百种工具，现在可以在 Gemini API 中预览。"
     },
     {
       "id": "9fcfeb17a50028f9",
@@ -1609,7 +1610,7 @@
       ],
       "region": "global",
       "title_zh": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "summary_zh": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
+      "summary_zh": "沃尔特·艾萨克森 (Walter Isaacson) 加入 Google，讨论历史上最伟大的创新者如何在人工智能时代激发创造力和人类判断力。观看剧集。"
     },
     {
       "id": "be7e43db053fe99b",
@@ -1627,7 +1628,7 @@
       ],
       "region": "global",
       "title_zh": "What does it mean to be a scientist in a world with AI?",
-      "summary_zh": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth."
+      "summary_zh": "诺贝尔奖获得者 Demis Hassabis 在与麻省理工学院校长 Sally Kornbluth 的对话中讨论了该技术改变科学发现的潜力。"
     },
     {
       "id": "e088213f93ea3a5c",
@@ -1645,7 +1646,7 @@
       ],
       "region": "global",
       "title_zh": "Seeing the future with enterprise AI",
-      "summary_zh": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems."
+      "summary_zh": "十多年来，麻省理工学院计算机科学家 Kalyan Veeramachaneni 一直在探索人工智能如何帮助企业预测将要发生的事情，同时解决更广泛的问题。"
     },
     {
       "id": "7e6f341318caa025",
@@ -1663,7 +1664,7 @@
       ],
       "region": "global",
       "title_zh": "Children, AI, and chatbots",
-      "summary_zh": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors."
+      "summary_zh": "在今年的阿瑟·米勒科学与伦理讲座中，专家们讨论了人工智能及其对儿童、儿童设备及其行为的影响。"
     },
     {
       "id": "d5c2ac3e93c01249",
@@ -1681,7 +1682,7 @@
       ],
       "region": "global",
       "title_zh": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "summary_zh": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education."
+      "summary_zh": "美国负责科学的副部长在 2026 年纳米峰会上发表了关于创世纪任务、人工智能加速和教育未来的演讲。"
     },
     {
       "id": "ff3f34752f66d437",
@@ -1699,7 +1700,7 @@
       ],
       "region": "global",
       "title_zh": "Agentic system personalizes physical controls to help users “DJ their art”",
-      "summary_zh": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way."
+      "summary_zh": "“TangiMap”使用人工智能代理重新编程按钮、旋钮和滑块的使用方式，帮助用户以更动态、更有触觉的方式进行编辑照片和演奏音乐等操作。"
     },
     {
       "id": "88f26c64cb1b4be9",
@@ -1717,7 +1718,7 @@
       ],
       "region": "global",
       "title_zh": "Many languages, one common neural code",
-      "summary_zh": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way."
+      "summary_zh": "麻省理工学院的一项使用多语言人工智能的研究通过分析 21 种语言的使用者，发现人脑可​​能以大致相同的方式表达含义。"
     }
   ]
 }
