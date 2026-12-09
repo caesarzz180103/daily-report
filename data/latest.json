@@ -1,55 +1,24 @@
 {
-  "generated_at": "2026-12-08T22:45:03.454Z",
-  "hourly_summary": "本小时共收录 85 条：AI 40 条、策略交易 0 条、加密货币 15 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break；【FINANCE】The Fed's looming interest rate increase is the easy part. What comes next will be harder；【CRYPTO】Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027。",
+  "generated_at": "2026-12-09T07:18:08.090Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed's looming interest rate increase is the easy part. What comes next will be harder；【CRYPTO】Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027；【CRYPTO】Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more。",
   "meta": {
     "sources_count": 11,
-    "feed_ok": 8,
-    "feed_failed": 2,
-    "failed_sources": [
-      {
-        "source": "The Block",
-        "error": "Request timed out after 15000ms"
-      },
-      {
-        "source": "Quantocracy",
-        "error": "Attribute without value\nLine: 2\nColumn: 17\nChar: i"
-      }
-    ],
-    "translated_items": 0,
+    "feed_ok": 10,
+    "feed_failed": 0,
+    "failed_sources": [],
+    "translated_items": 1,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
   "stats": {
-    "total": 85,
+    "total": 105,
     "AI": 40,
-    "STRATEGY": 0,
-    "CRYPTO": 15,
+    "STRATEGY": 10,
+    "CRYPTO": 25,
     "WORLD": 20,
     "FINANCE": 10
   },
   "items": [
-    {
-      "id": "ce39068a6f3025ab",
-      "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-      "summary": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-      "image_url": null,
-      "published_at": "2026-12-08T12:44:07.000Z",
-      "importance_score": 92,
-      "sentiment": 0,
-      "tags": [
-        "anthropic",
-        "crypto",
-        "bitcoin",
-        "fed",
-        "stocks"
-      ],
-      "region": "global",
-      "title_zh": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-      "summary_zh": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike."
-    },
     {
       "id": "adc1db8cb8c67300",
       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -89,43 +58,77 @@
       "summary_zh": "Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and Uniswap."
     },
     {
-      "id": "6335473bb5960d20",
-      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-      "summary": "Austria’s financial regulator separately barred KuCoin from doing business in the EU. The exchange said it would challenge the decision in court.",
+      "id": "fdc08c8ff1423aca",
+      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+      "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
       "image_url": null,
-      "published_at": "2026-12-08T13:15:42.000Z",
+      "published_at": "2026-12-09T05:25:00.000Z",
       "importance_score": 68,
       "sentiment": 0,
       "tags": [
-        "ai",
+        "anthropic",
         "crypto",
-        "policy"
+        "bitcoin"
       ],
       "region": "global",
-      "title_zh": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-      "summary_zh": "Austria’s financial regulator separately barred KuCoin from doing business in the EU. The exchange said it would challenge the decision in court."
+      "title_zh": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+      "summary_zh": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more."
     },
     {
-      "id": "c6721f54c4ceb82b",
-      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
-      "category": "FINANCE",
-      "source_name": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "id": "e5b5e5995f234da3",
+      "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+      "summary": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
       "image_url": null,
-      "published_at": "2026-12-03T20:04:53.000Z",
-      "importance_score": 64,
+      "published_at": "2026-12-08T22:16:53.000Z",
+      "importance_score": 68,
       "sentiment": 0,
       "tags": [
-        "bitcoin",
-        "war"
+        "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "summary_zh": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems."
+      "title_zh": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+      "summary_zh": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best."
+    },
+    {
+      "id": "3272569d6cd66bb1",
+      "title": "Recent Quant Links from Quantocracy as of 12/04/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12042026/",
+      "image_url": null,
+      "published_at": "2026-12-05T06:15:06.000Z",
+      "importance_score": 64,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/04/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
+    },
+    {
+      "id": "cba81d38b956e8c1",
+      "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+      "summary": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+      "image_url": null,
+      "published_at": "2026-12-08T19:14:01.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "anthropic",
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "Anthropic bans use of Claude to develop new ways to break cryptography",
+      "summary_zh": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography."
     },
     {
       "id": "a4e62255a33d9ab2",
@@ -227,7 +230,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
       "image_url": null,
-      "published_at": "2026-12-08T17:23:03.000Z",
+      "published_at": "2026-12-09T03:38:55.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
@@ -255,73 +258,140 @@
       "summary_zh": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name."
     },
     {
-      "id": "adaa0c1660bf1166",
-      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-      "summary": "The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.",
+      "id": "457f1f1b4ced80c9",
+      "title": "Recent Quant Links from Quantocracy as of 11/30/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formula",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11302026/",
+      "image_url": null,
+      "published_at": "2026-12-01T06:15:06.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 11/30/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formula"
+    },
+    {
+      "id": "5973ee9ff45a78d1",
+      "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+      "summary": "An early miner has moved thousands of bitcoin since Dec. 3. None of it has gone to exchanges, according to Kairos Research.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+      "source_url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
       "image_url": null,
-      "published_at": "2026-12-08T17:07:13.000Z",
+      "published_at": "2026-12-09T07:09:51.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+      "summary_zh": "An early miner has moved thousands of bitcoin since Dec. 3. None of it has gone to exchanges, according to Kairos Research."
+    },
+    {
+      "id": "d831b9325f9274bd",
+      "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+      "summary": "The National Defense Authorization Act also bans members of the intelligence community from using their classified knowledge from trading on prediction markets.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+      "image_url": null,
+      "published_at": "2026-12-09T06:53:45.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+      "summary_zh": "The National Defense Authorization Act also bans members of the intelligence community from using their classified knowledge from trading on prediction markets."
+    },
+    {
+      "id": "2fdc9107c7831135",
+      "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+      "summary": "The firm is mulling bids well below market-making firm’s previous valuation of upwards of $1 billion, according to two people with knowledge of the matter.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+      "image_url": null,
+      "published_at": "2026-12-09T05:16:10.000Z",
       "importance_score": 56,
       "sentiment": 0,
       "tags": [
         "crypto",
-        "fed"
+        "war"
       ],
       "region": "global",
-      "title_zh": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-      "summary_zh": "The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts."
+      "title_zh": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+      "summary_zh": "The firm is mulling bids well below market-making firm’s previous valuation of upwards of $1 billion, according to two people with knowledge of the matter."
     },
     {
-      "id": "3fa75d27e41e1ea6",
-      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-      "summary": "The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security.",
+      "id": "efcff451cb6fdf2a",
+      "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+      "summary": "Zcash developers have launched a test network running their new quantum-resistant signatures just days after publishing the design. Holders representing about 1.63 million ZEC voted on the upgrade, with 99.95% of participating coins backing faster adoption.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+      "source_url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
       "image_url": null,
-      "published_at": "2026-12-08T16:30:22.000Z",
+      "published_at": "2026-12-09T04:42:33.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+      "summary_zh": "Zcash developers have launched a test network running their new quantum-resistant signatures just days after publishing the design. Holders representing about 1.63 million ZEC voted on the upgrade, with 99.95% of participating coins backing faster adoption."
+    },
+    {
+      "id": "81301dd020e7cd40",
+      "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+      "summary": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+      "image_url": null,
+      "published_at": "2026-12-09T03:29:33.000Z",
       "importance_score": 56,
       "sentiment": 0,
       "tags": [
         "ai",
         "crypto",
-        "war"
+        "war",
+        "regulation"
       ],
       "region": "global",
-      "title_zh": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-      "summary_zh": "The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security."
+      "title_zh": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+      "summary_zh": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework."
     },
     {
-      "id": "3b31771bd29116cc",
-      "title": "Trending Crypto: Official Trump (TRUMP)",
-      "summary": "CoinGecko trending rank #132.",
+      "id": "1342971562a6a3b0",
+      "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+      "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
       "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/official-trump",
-      "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "published_at": "2026-12-08T22:44:04.169Z",
-      "importance_score": 55,
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+      "image_url": null,
+      "published_at": "2026-12-08T17:21:09.000Z",
+      "importance_score": 56,
       "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "trump"
-      ],
+      "tags": [],
       "region": "global",
-      "title_zh": "Trending Crypto: Official Trump (TRUMP)",
-      "summary_zh": "CoinGecko trending rank #132."
+      "title_zh": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+      "summary_zh": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term."
     },
     {
-      "id": "63dcaf1366801570",
+      "id": "636f251ba4f3db1b",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-08T22:44:04.169Z",
+      "published_at": "2026-12-09T07:16:54.031Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -334,14 +404,34 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "b7dafdd69707c562",
+      "id": "f976f9e33a24fa3b",
+      "title": "Trending Crypto: Starknet (STRK)",
+      "summary": "CoinGecko trending rank #105.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/starknet",
+      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+      "published_at": "2026-12-09T07:16:54.031Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "strk"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Starknet (STRK)",
+      "summary_zh": "CoinGecko trending rank #105."
+    },
+    {
+      "id": "7ae72aa01d6a6d36",
       "title": "Trending Crypto: Ethena (ENA)",
-      "summary": "CoinGecko trending rank #49.",
+      "summary": "CoinGecko trending rank #51.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethena",
       "image_url": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
-      "published_at": "2026-12-08T22:44:04.169Z",
+      "published_at": "2026-12-09T07:16:54.031Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -351,47 +441,47 @@
       ],
       "region": "global",
       "title_zh": "Trending Crypto: Ethena (ENA)",
-      "summary_zh": "CoinGecko trending rank #49."
+      "summary_zh": "CoinGecko trending rank #51."
     },
     {
-      "id": "fa6f845e81b070f3",
-      "title": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary": "CoinGecko trending rank #10.",
+      "id": "978e09d93e7eed8b",
+      "title": "Trending Crypto: Solana (SOL)",
+      "summary": "CoinGecko trending rank #7.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
-      "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "published_at": "2026-12-08T22:44:04.169Z",
+      "source_url": "https://www.coingecko.com/en/coins/solana",
+      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+      "published_at": "2026-12-09T07:16:54.031Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "hype"
+        "sol"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary_zh": "CoinGecko trending rank #10."
+      "title_zh": "Trending Crypto: Solana (SOL)",
+      "summary_zh": "CoinGecko trending rank #7."
     },
     {
-      "id": "e84acd41fcd6b957",
-      "title": "Trending Crypto: Pudgy Penguins (PENGU)",
-      "summary": "CoinGecko trending rank #137.",
+      "id": "85a4b7dfb99f7866",
+      "title": "Trending Crypto: Cash Cat (CASHCAT)",
+      "summary": "CoinGecko trending rank #391.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/pudgy-penguins",
-      "image_url": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-      "published_at": "2026-12-08T22:44:04.169Z",
+      "source_url": "https://www.coingecko.com/en/coins/cash-cat",
+      "image_url": "https://coin-images.coingecko.com/coins/images/102174280/large/cashcat-logo.jpg?1782922765",
+      "published_at": "2026-12-09T07:16:54.031Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "pengu"
+        "cashcat"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Pudgy Penguins (PENGU)",
-      "summary_zh": "CoinGecko trending rank #137."
+      "title_zh": "Trending Crypto: Cash Cat (CASHCAT)",
+      "summary_zh": "CoinGecko trending rank #391."
     },
     {
       "id": "78e86e067b310d75",
@@ -527,41 +617,165 @@
       "summary_zh": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration."
     },
     {
-      "id": "b3d44f4eb5f9a243",
-      "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-      "summary": "Executives at BlackRock, Morgan Stanley, Fidelity and Schwab outline their digital asset priorities for the coming year.",
+      "id": "ee687316f8490f61",
+      "title": "Recent Quant Links from Quantocracy as of 12/08/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/08/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Why Value and Momentum Work Better Separately [Quantpedia] In Factor Investing, combining the Value Factor and Momentum Fa",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12082026/",
+      "image_url": null,
+      "published_at": "2026-12-09T06:15:07.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/08/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/08/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Why Value and Momentum Work Better Separately [Quantpedia] In Factor Investing, combining the Value Factor and Momentum Fa"
+    },
+    {
+      "id": "b27b780c18858f5d",
+      "title": "Recent Quant Links from Quantocracy as of 12/03/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/03/2026. To see our most recent links, visit the Quant Mashup. Read on readers! WTI Futures Expiration Effects on ETF Returns [Quantpedia] Futures contracts have a fixed expiration date. As this date a",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12032026/",
+      "image_url": null,
+      "published_at": "2026-12-04T06:15:07.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [
+        "etf"
+      ],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/03/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/03/2026. To see our most recent links, visit the Quant Mashup. Read on readers! WTI Futures Expiration Effects on ETF Returns [Quantpedia] Futures contracts have a fixed expiration date. As this date a"
+    },
+    {
+      "id": "6fdca768fe88724b",
+      "title": "Recent Quant Links from Quantocracy as of 11/28/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Saturday, 11/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Introducing True Backtesting [Investment Idiocy] How should you backtest a new trading strategy idea? Yeah, yeah. I hear ",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11282026/",
+      "image_url": null,
+      "published_at": "2026-11-29T06:15:06.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 11/28/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Saturday, 11/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Introducing True Backtesting [Investment Idiocy] How should you backtest a new trading strategy idea? Yeah, yeah. I hear"
+    },
+    {
+      "id": "fffeef1d5b0fc45f",
+      "title": "Recent Quant Links from Quantocracy as of 11/15/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Sunday, 11/15/2026. To see our most recent links, visit the Quant Mashup. Read on readers! The Capacity of Equity Anomalies [Quantpedia] Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11152026/",
+      "image_url": null,
+      "published_at": "2026-11-16T06:15:05.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 11/15/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Sunday, 11/15/2026. To see our most recent links, visit the Quant Mashup. Read on readers! The Capacity of Equity Anomalies [Quantpedia] Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a"
+    },
+    {
+      "id": "15815b43f56f2999",
+      "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+      "summary": "Traders pushed the odds of Satoshi moving bitcoin this year above 50% after Arkham briefly identified a 2009 wallet as his. The label was later removed, the odds collapsed and a dispute over the market's outcome remains unresolved.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+      "source_url": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
       "image_url": null,
-      "published_at": "2026-12-08T15:30:25.000Z",
+      "published_at": "2026-12-09T04:14:03.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
+        "ai",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+      "summary_zh": "Traders pushed the odds of Satoshi moving bitcoin this year above 50% after Arkham briefly identified a 2009 wallet as his. The label was later removed, the odds collapsed and a dispute over the market's outcome remains unresolved."
+    },
+    {
+      "id": "38815cb4fa542ec1",
+      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "summary": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "image_url": null,
+      "published_at": "2026-12-08T22:50:56.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
         "crypto",
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-      "summary_zh": "Executives at BlackRock, Morgan Stanley, Fidelity and Schwab outline their digital asset priorities for the coming year."
+      "title_zh": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "summary_zh": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment."
     },
     {
-      "id": "723bd84ac4e6562c",
-      "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-      "summary": "The proposal would give bitcoin holders two ways to authorize payments, including one designed to resist quantum computers. But it would leave existing wallets unchanged, and developers are already debating whether the plan moves too far from Bitcoin's current security.",
+      "id": "d41d659eb5daca6d",
+      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+      "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
       "image_url": null,
-      "published_at": "2026-12-08T12:49:16.000Z",
+      "published_at": "2026-12-09T04:14:28.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
+        "ai",
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-      "summary_zh": "The proposal would give bitcoin holders two ways to authorize payments, including one designed to resist quantum computers. But it would leave existing wallets unchanged, and developers are already debating whether the plan moves too far from Bitcoin's current security."
+      "title_zh": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+      "summary_zh": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million."
+    },
+    {
+      "id": "46f584c0294021cc",
+      "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+      "summary": "The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+      "image_url": null,
+      "published_at": "2026-12-08T22:04:15.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "ethereum"
+      ],
+      "region": "global",
+      "title_zh": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+      "summary_zh": "The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls."
+    },
+    {
+      "id": "83b2a2954521fa10",
+      "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+      "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+      "image_url": null,
+      "published_at": "2026-12-08T18:56:21.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+      "summary_zh": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative."
     },
     {
       "id": "7fe6c21edc8740d1",
@@ -655,6 +869,24 @@
       "summary_zh": "Here are Google’s latest AI updates from November 2026"
     },
     {
+      "id": "f4decd594b675c9e",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "category": "AI",
+      "source_name": "MIT News AI",
+      "source_url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "image_url": null,
+      "published_at": "2026-12-09T05:00:00.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Designing deep-learning models that require less memory and power when deployed",
+      "summary_zh": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks."
+    },
+    {
       "id": "a0b958ec138caf66",
       "title": "Could AI be used to predict pregnancy complications?",
       "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
@@ -689,6 +921,42 @@
       "region": "global",
       "title_zh": "A new form of memory helps robots learn complex skills",
       "summary_zh": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful."
+    },
+    {
+      "id": "22646c0c91a1b102",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "category": "FINANCE",
+      "source_name": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "image_url": null,
+      "published_at": "2026-12-09T06:03:11.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "summary_zh": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable."
+    },
+    {
+      "id": "466308a124cf6546",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+      "category": "FINANCE",
+      "source_name": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "image_url": null,
+      "published_at": "2026-12-09T02:19:47.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "policy"
+      ],
+      "region": "global",
+      "title_zh": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "summary_zh": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS."
     },
     {
       "id": "90080ce6b632063e",
@@ -793,22 +1061,6 @@
       "summary_zh": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC."
     },
     {
-      "id": "091bbc341d48cd50",
-      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-      "category": "FINANCE",
-      "source_name": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "image_url": null,
-      "published_at": "2026-12-03T19:08:31.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "summary_zh": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth."
-    },
-    {
       "id": "7a5d0e17e3fc1523",
       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
@@ -882,7 +1134,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-08T19:31:06.000Z",
+      "published_at": "2026-12-09T02:54:35.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
@@ -930,7 +1182,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
       "image_url": null,
-      "published_at": "2026-12-08T20:22:01.000Z",
+      "published_at": "2026-12-09T05:45:45.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -998,7 +1250,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
       "image_url": null,
-      "published_at": "2026-12-08T19:36:06.000Z",
+      "published_at": "2026-12-08T19:36:07.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1048,7 +1300,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
       "image_url": null,
-      "published_at": "2026-12-08T22:20:36.000Z",
+      "published_at": "2026-12-08T22:20:37.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1059,57 +1311,95 @@
       "summary_zh": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency."
     },
     {
-      "id": "2b26560088dc43e9",
-      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-      "summary": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization.",
+      "id": "9958d85a2a59c0c6",
+      "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+      "summary": "The company said the decision is meant to protect core digital security, while still allowing legitimate work.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "source_url": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
       "image_url": null,
-      "published_at": "2026-12-08T15:52:56.000Z",
+      "published_at": "2026-12-09T04:25:33.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
-        "crypto",
-        "regulation"
+        "ai",
+        "anthropic"
       ],
       "region": "global",
-      "title_zh": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-      "summary_zh": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization."
+      "title_zh": "Anthropic’s Claude can no longer be used to break widely used encryption",
+      "summary_zh": "The company said the decision is meant to protect core digital security, while still allowing legitimate work."
     },
     {
-      "id": "829a91959bb350ca",
-      "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-      "summary": "Congress is already gearing up for hearings and investigations in the new year. Crypto won't be spared.",
+      "id": "6977ac68c5ae3ddd",
+      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "summary": "CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+      "source_url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
       "image_url": null,
-      "published_at": "2026-12-08T14:21:33.000Z",
+      "published_at": "2026-12-09T02:17:02.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "summary_zh": "CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework."
+    },
+    {
+      "id": "c0d231f80cce0a4a",
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "summary": "The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholders.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+      "image_url": null,
+      "published_at": "2026-12-08T23:40:16.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "summary_zh": "The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholders."
+    },
+    {
+      "id": "a3a58b2b18f1793d",
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "summary": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+      "image_url": null,
+      "published_at": "2026-12-08T19:38:12.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
         "crypto"
       ],
       "region": "global",
-      "title_zh": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-      "summary_zh": "Congress is already gearing up for hearings and investigations in the new year. Crypto won't be spared."
+      "title_zh": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "summary_zh": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets."
     },
     {
-      "id": "9f842173f393a550",
-      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-      "summary": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular.",
+      "id": "d19f8fd627e97935",
+      "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+      "summary": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
       "image_url": null,
-      "published_at": "2026-12-08T13:56:53.000Z",
+      "published_at": "2026-12-08T18:09:18.000Z",
       "importance_score": 44,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "ai"
+      ],
       "region": "global",
-      "title_zh": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-      "summary_zh": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular."
+      "title_zh": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+      "summary_zh": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue."
     },
     {
       "id": "1b5599e5cb49c73c",
@@ -1526,22 +1816,70 @@
       "summary_zh": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education."
     },
     {
-      "id": "ff3f34752f66d437",
-      "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-      "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-      "category": "AI",
-      "source_name": "MIT News AI",
-      "source_url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+      "id": "fee21367c495684b",
+      "title": "Recent Quant Links from Quantocracy as of 12/01/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/01/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Automate Futures Rolls at Lower Cost [Handelsmeisterei] This article follows futures rolls through an automated tra",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12012026/",
       "image_url": null,
-      "published_at": "2026-11-24T19:30:00.000Z",
+      "published_at": "2026-12-02T06:15:06.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/01/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/01/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Automate Futures Rolls at Lower Cost [Handelsmeisterei] This article follows futures rolls through an automated tra"
+    },
+    {
+      "id": "d3dce9897f87063e",
+      "title": "Recent Quant Links from Quantocracy as of 11/24/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 11/24/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Fitting blunt instrument weights [Investment Idiocy] This is … pauses to check… post #12 in my 2026 series on portfolio op",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11242026/",
+      "image_url": null,
+      "published_at": "2026-11-25T06:15:05.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 11/24/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Tuesday, 11/24/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Fitting blunt instrument weights [Investment Idiocy] This is … pauses to check… post #12 in my 2026 series on portfolio op"
+    },
+    {
+      "id": "838228f10d7f33e8",
+      "title": "Recent Quant Links from Quantocracy as of 11/19/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Thursday, 11/19/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Podcast: When the market has no choice [Trading the Breaking] In this episode, listeners will discover: Prices reflect ob",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11192026/",
+      "image_url": null,
+      "published_at": "2026-11-20T06:15:05.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 11/19/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Thursday, 11/19/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Podcast: When the market has no choice [Trading the Breaking] In this episode, listeners will discover: Prices reflect ob"
+    },
+    {
+      "id": "edd50781d5f9afdc",
+      "title": "Recent Quant Links from Quantocracy as of 11/16/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Monday, 11/16/2026. To see our most recent links, visit the Quant Mashup. Read on readers! AI for systematic traders – this is the least stupid way to do it [Investment Idiocy] Anyone who has spent more than 5 nano",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11162026/",
+      "image_url": null,
+      "published_at": "2026-11-17T06:15:05.000Z",
       "importance_score": 40,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Agentic system personalizes physical controls to help users “DJ their art”",
-      "summary_zh": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way."
+      "title_zh": "Recent Quant Links from Quantocracy as of 11/16/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/16/2026. To see our most recent links, visit the Quant Mashup. Read on readers! AI for systematic traders – this is the least stupid way to do it [Investment Idiocy] Anyone who has spent more than 5 nano"
     }
   ]
 }
