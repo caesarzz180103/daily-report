@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:00:30.434Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】Here are the five key takeaways from the Fed rate decision and Warsh's press conference；【FINANCE】DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead；【FINANCE】The Fed's looming interest rate increase is the easy part. What comes next will be harder。",
+  "generated_at": "2026-12-11T20:30:39.579Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】Here are the five key takeaways from the Fed rate decision and Warsh's press conference；【FINANCE】DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead；【CRYPTO】Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
@@ -60,6 +60,46 @@
       "summary_zh": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path."
     },
     {
+      "id": "727e5e0ad9c5a81c",
+      "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+      "summary": "Crude oil fell to its weakest levels since the summer, but the Fed remains committed to continued monetary tightening.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+      "image_url": null,
+      "published_at": "2026-12-11T10:27:34.000Z",
+      "importance_score": 80,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "bitcoin",
+        "fed"
+      ],
+      "region": "global",
+      "title_zh": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+      "summary_zh": "Crude oil fell to its weakest levels since the summer, but the Fed remains committed to continued monetary tightening."
+    },
+    {
+      "id": "88df19bb69bd8ac7",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "category": "FINANCE",
+      "source_name": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "image_url": null,
+      "published_at": "2026-12-11T19:52:02.000Z",
+      "importance_score": 70,
+      "sentiment": 0,
+      "tags": [
+        "fed",
+        "inflation"
+      ],
+      "region": "global",
+      "title_zh": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "summary_zh": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas."
+    },
+    {
       "id": "adc1db8cb8c67300",
       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
       "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
@@ -79,45 +119,6 @@
       "summary_zh": "Raising rates might be the easiest decision the Fed will have to make for a while."
     },
     {
-      "id": "be6af24690cb95fd",
-      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-      "summary": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-      "image_url": null,
-      "published_at": "2026-12-10T16:25:10.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "fed"
-      ],
-      "region": "global",
-      "title_zh": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-      "summary_zh": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve."
-    },
-    {
-      "id": "4d7ae9d1685f7331",
-      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-      "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-      "image_url": null,
-      "published_at": "2026-12-10T18:41:19.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "ethereum",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-      "summary_zh": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said."
-    },
-    {
       "id": "3272569d6cd66bb1",
       "title": "Recent Quant Links from Quantocracy as of 12/04/2026",
       "summary": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap",
@@ -134,51 +135,69 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
     },
     {
-      "id": "75259ddc95112883",
-      "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-      "summary": "Nakamoto shares have fallen more than 99% from their peak, several companies sold all their bitcoin, and Adam Back’s BSTR scrapped its listing deal.",
+      "id": "185d441091f41b0b",
+      "title": "Reports of bitcoin's death have always been greatly exaggerated",
+      "summary": "",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+      "source_url": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
       "image_url": null,
-      "published_at": "2026-12-10T17:02:39.000Z",
+      "published_at": "2026-12-11T14:45:41.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-      "summary_zh": "Nakamoto shares have fallen more than 99% from their peak, several companies sold all their bitcoin, and Adam Back’s BSTR scrapped its listing deal."
+      "title_zh": "Reports of bitcoin's death have always been greatly exaggerated",
+      "summary_zh": ""
     },
     {
-      "id": "05a3020a69bee008",
-      "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
-      "summary": "Bybit, a cryptocurrency exchange that lost about $1.5 billion in a February 2025 hack, will prioritize reviewing its offline wallets and plans to introduce quantum-resistant protections.",
+      "id": "a0de2204eee328dc",
+      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
       "image_url": null,
-      "published_at": "2026-12-10T14:54:14.000Z",
+      "published_at": "2026-12-11T18:39:21.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
-        "ai",
-        "crypto"
+        "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Bybit targets September 2027 for security upgrade against future quantum attacks",
-      "summary_zh": "Bybit, a cryptocurrency exchange that lost about $1.5 billion in a February 2025 hack, will prioritize reviewing its offline wallets and plans to introduce quantum-resistant protections."
+      "title_zh": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "summary_zh": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings."
     },
     {
-      "id": "a4ae5242a051a220",
-      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-      "summary": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+      "id": "5ccaa58246712b88",
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
       "image_url": null,
-      "published_at": "2026-12-11T03:06:42.000Z",
+      "published_at": "2026-12-11T17:51:22.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin",
+        "etf"
+      ],
+      "region": "global",
+      "title_zh": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "summary_zh": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments."
+    },
+    {
+      "id": "4a0697a9a9092185",
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+      "image_url": null,
+      "published_at": "2026-12-11T17:00:11.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
@@ -187,83 +206,8 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-      "summary_zh": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said."
-    },
-    {
-      "id": "3e6ac49c0274f49d",
-      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-      "summary": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-      "image_url": null,
-      "published_at": "2026-12-10T20:40:56.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-      "summary_zh": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected."
-    },
-    {
-      "id": "225c70e8c70aa68a",
-      "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-      "summary": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
-      "image_url": null,
-      "published_at": "2026-12-10T17:15:02.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-      "summary_zh": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March."
-    },
-    {
-      "id": "5abfa18eead5222c",
-      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "summary": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository all moved their token",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-      "image_url": null,
-      "published_at": "2026-12-10T17:00:00.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "summary_zh": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository all moved their token"
-    },
-    {
-      "id": "317a26f5180f50c1",
-      "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-      "summary": "Strategy's Michael Saylor and Phong Le and Strive's Jeff Walton said markets have overreacted to Bitcoin's quantum risks.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
-      "image_url": null,
-      "published_at": "2026-12-10T16:58:31.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-      "summary_zh": "Strategy's Michael Saylor and Phong Le and Strive's Jeff Walton said markets have overreacted to Bitcoin's quantum risks."
+      "title_zh": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "summary_zh": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure."
     },
     {
       "id": "a4e62255a33d9ab2",
@@ -319,6 +263,58 @@
       "summary_zh": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring."
     },
     {
+      "id": "f22393aa1e19343e",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-11T18:47:24.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+      "summary_zh": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
+    },
+    {
+      "id": "208251a20a152b08",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-11T12:32:25.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "fed"
+      ],
+      "region": "global",
+      "title_zh": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "summary_zh": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
+    },
+    {
+      "id": "9d49d466b9fc74b3",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-11T00:42:04.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "summary_zh": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
+    },
+    {
       "id": "3ed600ac88678e57",
       "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
       "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
@@ -338,83 +334,48 @@
       "summary_zh": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
     },
     {
-      "id": "a847e1237fa0b285",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "id": "7803d174a652e190",
+      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "summary": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
       "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
       "image_url": null,
-      "published_at": "2026-12-10T15:21:37.000Z",
+      "published_at": "2026-12-11T16:44:01.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "summary_zh": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
+      "title_zh": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "summary_zh": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade."
     },
     {
-      "id": "c07ac334d02640c0",
-      "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-      "summary": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
+      "id": "cb1742cc7cb45762",
+      "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+      "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
       "image_url": null,
-      "published_at": "2026-12-10T20:40:48.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-      "summary_zh": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies."
-    },
-    {
-      "id": "4baecb491dc06129",
-      "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-      "summary": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-      "image_url": null,
-      "published_at": "2026-12-10T23:40:01.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-      "summary_zh": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns."
-    },
-    {
-      "id": "b1c9475bab10ade2",
-      "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
-      "summary": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
-      "image_url": null,
-      "published_at": "2026-12-10T19:29:13.000Z",
+      "published_at": "2026-12-11T19:06:06.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
-      "summary_zh": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers."
+      "title_zh": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+      "summary_zh": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank."
     },
     {
-      "id": "45aff9e7077f930f",
-      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-      "summary": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+      "id": "a2abc9cc8523bea0",
+      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "summary": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
       "image_url": null,
-      "published_at": "2026-12-10T16:58:00.000Z",
+      "published_at": "2026-12-11T10:14:19.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
@@ -422,8 +383,26 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-      "summary_zh": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance."
+      "title_zh": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "summary_zh": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses."
+    },
+    {
+      "id": "100293da97b10d8f",
+      "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+      "summary": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+      "image_url": null,
+      "published_at": "2026-12-11T15:51:10.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "The Trump Ally Who Helped Bring MAGA to Latin America",
+      "summary_zh": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend."
     },
     {
       "id": "457f1f1b4ced80c9",
@@ -445,69 +424,121 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formula"
     },
     {
-      "id": "141a154bc39310c8",
-      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
-      "summary": "The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone.",
+      "id": "b4269d33e60cbfe7",
+      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+      "summary": "Sources say the crypto prime broker balked at Payward’s offer.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+      "source_url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
       "image_url": null,
-      "published_at": "2026-12-10T20:05:47.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
-      "summary_zh": "The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone."
-    },
-    {
-      "id": "0c6d1086bd870047",
-      "title": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
-      "summary": "An asset manager and a family office used Navra to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
-      "image_url": null,
-      "published_at": "2026-12-10T17:40:03.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
-      "summary_zh": "An asset manager and a family office used Navra to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization."
-    },
-    {
-      "id": "663d63a0411ac579",
-      "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-      "summary": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
-      "image_url": null,
-      "published_at": "2026-12-10T15:01:13.000Z",
+      "published_at": "2026-12-11T16:03:00.000Z",
       "importance_score": 56,
       "sentiment": 0,
       "tags": [
         "crypto",
-        "bitcoin"
+        "war"
       ],
       "region": "global",
-      "title_zh": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-      "summary_zh": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses."
+      "title_zh": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+      "summary_zh": "Sources say the crypto prime broker balked at Payward’s offer."
     },
     {
-      "id": "a2bc006a22d922f8",
+      "id": "78d324a7f973fd0e",
+      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
+      "summary": "New Zealand's central bank took its website offline Friday amid a wave of cyberattacks across the Tasman Sea.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "image_url": null,
+      "published_at": "2026-12-11T06:42:11.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
+      "summary_zh": "New Zealand's central bank took its website offline Friday amid a wave of cyberattacks across the Tasman Sea."
+    },
+    {
+      "id": "92d6153660808be4",
+      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+      "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "image_url": null,
+      "published_at": "2026-12-11T20:16:59.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "fed"
+      ],
+      "region": "global",
+      "title_zh": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+      "summary_zh": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\""
+    },
+    {
+      "id": "5ba8142d00ade012",
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "summary": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "image_url": null,
+      "published_at": "2026-12-11T09:10:43.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "summary_zh": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves."
+    },
+    {
+      "id": "1848ce84fd18315e",
+      "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+      "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "image_url": null,
+      "published_at": "2026-12-11T09:01:13.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+      "summary_zh": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm."
+    },
+    {
+      "id": "0de64c16bd6d3991",
+      "title": "Trending Crypto: Solana (SOL)",
+      "summary": "CoinGecko trending rank #7.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/solana",
+      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+      "published_at": "2026-12-11T20:29:30.011Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "sol"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Solana (SOL)",
+      "summary_zh": "CoinGecko trending rank #7."
+    },
+    {
+      "id": "edb0a6d11f82c8e6",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-11T03:59:16.907Z",
+      "published_at": "2026-12-11T20:29:30.011Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -520,54 +551,14 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "448ddc304ff281f7",
-      "title": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary": "CoinGecko trending rank #10.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
-      "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "published_at": "2026-12-11T03:59:16.907Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "hype"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary_zh": "CoinGecko trending rank #10."
-    },
-    {
-      "id": "159f80028203f378",
-      "title": "Trending Crypto: Venice Token (VVV)",
-      "summary": "CoinGecko trending rank #60.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/venice-token",
-      "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "published_at": "2026-12-11T03:59:16.907Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "vvv"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Venice Token (VVV)",
-      "summary_zh": "CoinGecko trending rank #60."
-    },
-    {
-      "id": "69dde369ec28aab6",
+      "id": "e7f1f4077d660634",
       "title": "Trending Crypto: Pudgy Penguins (PENGU)",
-      "summary": "CoinGecko trending rank #143.",
+      "summary": "CoinGecko trending rank #144.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/pudgy-penguins",
       "image_url": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-      "published_at": "2026-12-11T03:59:16.907Z",
+      "published_at": "2026-12-11T20:29:30.011Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -577,27 +568,47 @@
       ],
       "region": "global",
       "title_zh": "Trending Crypto: Pudgy Penguins (PENGU)",
-      "summary_zh": "CoinGecko trending rank #143."
+      "summary_zh": "CoinGecko trending rank #144."
     },
     {
-      "id": "24d7356cfb90938e",
-      "title": "Trending Crypto: Pons (PONS)",
-      "summary": "CoinGecko trending rank #286.",
+      "id": "302f513e4f1128f5",
+      "title": "Trending Crypto: Bitway (BTW)",
+      "summary": "CoinGecko trending rank #24.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/pons",
-      "image_url": "https://coin-images.coingecko.com/coins/images/102174571/large/jhitvkisdq8fhxvimdkpcw7y3dx5.?1784093932",
-      "published_at": "2026-12-11T03:59:16.907Z",
+      "source_url": "https://www.coingecko.com/en/coins/bitway",
+      "image_url": "https://coin-images.coingecko.com/coins/images/71205/large/BTW_Token_200x200.png?1786291907",
+      "published_at": "2026-12-11T20:29:30.011Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "pons"
+        "btw"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Pons (PONS)",
-      "summary_zh": "CoinGecko trending rank #286."
+      "title_zh": "Trending Crypto: Bitway (BTW)",
+      "summary_zh": "CoinGecko trending rank #24."
+    },
+    {
+      "id": "f2853e1b02bf2ebc",
+      "title": "Trending Crypto: Zcash (ZEC)",
+      "summary": "CoinGecko trending rank #11.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/zcash",
+      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+      "published_at": "2026-12-11T20:29:30.011Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "zec"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Zcash (ZEC)",
+      "summary_zh": "CoinGecko trending rank #11."
     },
     {
       "id": "1fae3e58654b5ce0",
@@ -640,23 +651,22 @@
       "summary_zh": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     },
     {
-      "id": "7fe5c069f3efcf3a",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "id": "92adee9967310d14",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "",
       "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/training-swarms-part-2",
       "image_url": null,
-      "published_at": "2026-12-08T08:00:00.000Z",
+      "published_at": "2026-12-11T00:00:00.000Z",
       "importance_score": 52,
       "sentiment": 0,
       "tags": [
-        "ai",
         "war"
       ],
       "region": "global",
-      "title_zh": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary_zh": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+      "title_zh": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary_zh": ""
     },
     {
       "id": "1458928169b1dda1",
@@ -816,34 +826,14 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Sunday, 11/15/2026. To see our most recent links, visit the Quant Mashup. Read on readers! The Capacity of Equity Anomalies [Quantpedia] Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a"
     },
     {
-      "id": "96f8f45093519426",
-      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
-      "summary": "Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out.",
+      "id": "615802f938cbeb20",
+      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "summary": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "source_url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
       "image_url": null,
-      "published_at": "2026-12-10T19:55:57.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto",
-        "ethereum"
-      ],
-      "region": "global",
-      "title_zh": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
-      "summary_zh": "Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out."
-    },
-    {
-      "id": "7494fd0bf1ca3dd1",
-      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-      "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-      "image_url": null,
-      "published_at": "2026-12-10T18:57:02.000Z",
+      "published_at": "2026-12-11T15:54:34.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
@@ -851,8 +841,133 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-      "summary_zh": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4."
+      "title_zh": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "summary_zh": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money."
+    },
+    {
+      "id": "2e1ac4932cc90e4d",
+      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+      "summary": "Your day-ahead look for Dec. 11, 2026",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+      "image_url": null,
+      "published_at": "2026-12-11T12:15:38.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+      "summary_zh": "Your day-ahead look for Dec. 11, 2026"
+    },
+    {
+      "id": "d587c56a7cb81d13",
+      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "summary": "A Sunday close below $46,492 would break the 2022 record after nine consecutive weekly losses erased roughly 46% of bitcoin’s value.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+      "image_url": null,
+      "published_at": "2026-12-11T11:02:33.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "summary_zh": "A Sunday close below $46,492 would break the 2022 record after nine consecutive weekly losses erased roughly 46% of bitcoin’s value."
+    },
+    {
+      "id": "03bc64dd422a434e",
+      "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
+      "summary": "Zcash's next upgrade activated on its official test network Friday, allowing developers to prepare payments using quantum-resistant signatures. The change could eventually give holders of more than 12 million ZEC in transparent addresses a new way to protect their coins.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
+      "image_url": null,
+      "published_at": "2026-12-11T06:52:49.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
+      "summary_zh": "Zcash's next upgrade activated on its official test network Friday, allowing developers to prepare payments using quantum-resistant signatures. The change could eventually give holders of more than 12 million ZEC in transparent addresses a new way to protect their coins."
+    },
+    {
+      "id": "ab520450f8686139",
+      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+      "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+      "image_url": null,
+      "published_at": "2026-12-11T15:39:24.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+      "summary_zh": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000."
+    },
+    {
+      "id": "675578d364ca31a2",
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "image_url": null,
+      "published_at": "2026-12-11T13:14:57.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "summary_zh": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today."
+    },
+    {
+      "id": "e6e2814a59344307",
+      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "image_url": null,
+      "published_at": "2026-12-11T11:45:59.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ethereum"
+      ],
+      "region": "global",
+      "title_zh": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "summary_zh": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy."
+    },
+    {
+      "id": "42b8d98b8497d4a8",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "image_url": null,
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Introducing GPT‑6.3 Astra",
+      "summary_zh": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
     },
     {
       "id": "1d05f89c22ef4273",
@@ -890,25 +1005,6 @@
       "region": "global",
       "title_zh": "How much water and electricity does AI use?",
       "summary_zh": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-    },
-    {
-      "id": "7fe6c21edc8740d1",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/millennium-expands-openai-access",
-      "image_url": null,
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "region": "global",
-      "title_zh": "Millennium expands access to OpenAI models and expertise",
-      "summary_zh": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
     },
     {
       "id": "1793b6922fb84760",
@@ -1174,104 +1270,70 @@
       "summary_zh": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators."
     },
     {
-      "id": "601bd7bcb646cf3d",
-      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-      "category": "FINANCE",
-      "source_name": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "image_url": null,
-      "published_at": "2026-12-07T00:52:54.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "summary_zh": "Modern China's first generation of entrepreneurs face a business transition test."
-    },
-    {
-      "id": "1cbcc5a7fd8d1f07",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "id": "b56fce2a2507ef88",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "category": "WORLD",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-11T00:11:25.000Z",
+      "published_at": "2026-12-11T11:40:39.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "summary_zh": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
+      "title_zh": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary_zh": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
     },
     {
-      "id": "1407376b4c47aff8",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "id": "b67244f0942c6486",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-11T00:12:22.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "summary_zh": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
-    },
-    {
-      "id": "adab29af8245174e",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-10T21:05:53.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "summary_zh": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
-    },
-    {
-      "id": "35c96f3623b433c7",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-10T19:23:11.000Z",
+      "published_at": "2026-12-11T18:56:18.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "summary_zh": "Nine people were still missing following the attack on Wednesday, local authorities said."
+      "title_zh": "Eritreans flee to the mountains as military call-up intensifies",
+      "summary_zh": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
     },
     {
-      "id": "8d9f611fee08bad5",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "id": "f3bbd8c1b27e284f",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-10T19:28:58.000Z",
+      "published_at": "2026-12-11T17:03:26.000Z",
       "importance_score": 46,
       "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
+      "tags": [],
       "region": "global",
-      "title_zh": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "summary_zh": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
+      "title_zh": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "summary_zh": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
+    },
+    {
+      "id": "f13bfaf4c86e8435",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-11T15:11:21.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "summary_zh": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
     },
     {
       "id": "eddee17317a40700",
@@ -1290,164 +1352,132 @@
       "summary_zh": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies."
     },
     {
-      "id": "00d24106308bdee5",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "id": "adab29af8245174e",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-10T17:31:39.000Z",
+      "published_at": "2026-12-10T21:05:53.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "summary_zh": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
+    },
+    {
+      "id": "ad0daf1708c544bb",
+      "title": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+      "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "image_url": null,
+      "published_at": "2026-12-11T19:37:14.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "summary_zh": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
+      "title_zh": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+      "summary_zh": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap."
     },
     {
-      "id": "b61cfd83dd0d10ef",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-10T11:20:41.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "summary_zh": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours."
-    },
-    {
-      "id": "84d21bf541e6738d",
-      "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "id": "c7dfd298d8468cba",
+      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+      "summary": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
       "image_url": null,
-      "published_at": "2026-12-11T03:09:44.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "summary_zh": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister."
-    },
-    {
-      "id": "431d1f5defc8a727",
-      "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-      "summary": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
-      "image_url": null,
-      "published_at": "2026-12-10T20:36:03.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-      "summary_zh": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours."
-    },
-    {
-      "id": "f574b7b1359802ce",
-      "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
-      "summary": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
-      "image_url": null,
-      "published_at": "2026-12-10T21:29:50.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
-      "summary_zh": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating."
-    },
-    {
-      "id": "04f433eacee7b131",
-      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-      "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-      "image_url": null,
-      "published_at": "2026-12-11T00:11:36.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-      "summary_zh": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week."
-    },
-    {
-      "id": "1eecaaf36462a098",
-      "title": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
-      "summary": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
-      "image_url": null,
-      "published_at": "2026-12-10T17:19:15.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
-      "summary_zh": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story."
-    },
-    {
-      "id": "612c09cdf8f639a0",
-      "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
-      "summary": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
-      "image_url": null,
-      "published_at": "2026-12-10T16:43:10.000Z",
+      "published_at": "2026-12-11T18:52:52.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
-      "summary_zh": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities."
+      "title_zh": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+      "summary_zh": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine."
     },
     {
-      "id": "3ae74dea0c0f3a9f",
-      "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
-      "summary": "The Financial Stability Oversight Council's annual report continued its criticism of regulatory overreach and also encouraged a wider embrace of AI.",
+      "id": "d4c5f320b25fbef8",
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "image_url": null,
+      "published_at": "2026-12-11T18:38:08.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "summary_zh": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years."
+    },
+    {
+      "id": "7e680b91b66a95d6",
+      "title": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
+      "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "image_url": null,
+      "published_at": "2026-12-11T20:19:01.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
+      "summary_zh": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies."
+    },
+    {
+      "id": "9678e8f1dbb9ae18",
+      "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+      "summary": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
+      "image_url": null,
+      "published_at": "2026-12-11T11:34:31.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+      "summary_zh": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock."
+    },
+    {
+      "id": "57340e07b441de02",
+      "title": "What to Know About the U.S. Blockade of Cuba",
+      "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+      "image_url": null,
+      "published_at": "2026-12-11T15:39:36.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "What to Know About the U.S. Blockade of Cuba",
+      "summary_zh": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis."
+    },
+    {
+      "id": "ece171ddc16e086b",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "summary": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
+      "source_url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
       "image_url": null,
-      "published_at": "2026-12-10T23:29:41.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
-      "summary_zh": "The Financial Stability Oversight Council's annual report continued its criticism of regulatory overreach and also encouraged a wider embrace of AI."
-    },
-    {
-      "id": "bbc95c48a14020a3",
-      "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
-      "summary": "President Donald Trump's crypto ventures brought in more than $1 billion last year. Blockchain records show how World Liberty Financial used its own tokens and deposits to borrow and then shed debt.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
-      "image_url": null,
-      "published_at": "2026-12-10T18:01:59.000Z",
+      "published_at": "2026-12-11T19:29:53.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
@@ -1455,81 +1485,58 @@
         "crypto"
       ],
       "region": "global",
-      "title_zh": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
-      "summary_zh": "President Donald Trump's crypto ventures brought in more than $1 billion last year. Blockchain records show how World Liberty Financial used its own tokens and deposits to borrow and then shed debt."
+      "title_zh": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "summary_zh": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods."
     },
     {
-      "id": "2204311bb27b1784",
-      "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
-      "summary": "",
+      "id": "09a327740a378cc4",
+      "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "summary": "Perps are changing how markets work, and their adoption is accelerating.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
+      "source_url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
       "image_url": null,
-      "published_at": "2026-12-10T16:12:47.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
-      "summary_zh": ""
-    },
-    {
-      "id": "293b0db6f007645d",
-      "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-      "summary": "Clear Street will settle trades on an Avalanche-based ledger as the Wall Street exchange is building out its planned onchain stock trading venue.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-      "image_url": null,
-      "published_at": "2026-12-10T15:20:32.000Z",
+      "published_at": "2026-12-11T15:24:33.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-      "summary_zh": "Clear Street will settle trades on an Avalanche-based ledger as the Wall Street exchange is building out its planned onchain stock trading venue."
+      "title_zh": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "summary_zh": "Perps are changing how markets work, and their adoption is accelerating."
     },
     {
-      "id": "6d13302ae18cdc13",
-      "title": "Selling everything is not a security plan",
-      "summary": "The math has a weakness. The remedy is a migration, built so the cryptography can be swapped again, argues Horizen Labs co-founder and CEO Rob Viglione.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
-      "image_url": null,
-      "published_at": "2026-12-10T15:13:14.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Selling everything is not a security plan",
-      "summary_zh": "The math has a weakness. The remedy is a migration, built so the cryptography can be swapped again, argues Horizen Labs co-founder and CEO Rob Viglione."
-    },
-    {
-      "id": "94421d6338081707",
-      "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
-      "summary": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.",
+      "id": "77afec039ee749e1",
+      "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+      "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
       "category": "CRYPTO",
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+      "source_url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
       "image_url": null,
-      "published_at": "2026-12-10T17:28:01.000Z",
+      "published_at": "2026-12-11T06:00:20.000Z",
       "importance_score": 44,
       "sentiment": 0,
-      "tags": [
-        "crypto"
-      ],
+      "tags": [],
       "region": "global",
-      "title_zh": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
-      "summary_zh": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto."
+      "title_zh": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+      "summary_zh": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law."
+    },
+    {
+      "id": "005fc11a1e8ccf13",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "image_url": null,
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary_zh": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
     },
     {
       "id": "635a9220bccd8faf",
@@ -1608,6 +1615,22 @@
       "summary_zh": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
     },
     {
+      "id": "d949524382f52212",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "",
+      "category": "AI",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/hf-s3ream",
+      "image_url": null,
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary_zh": ""
+    },
+    {
       "id": "88450cb7997811eb",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "summary": "",
@@ -1674,38 +1697,6 @@
       "tags": [],
       "region": "global",
       "title_zh": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary_zh": ""
-    },
-    {
-      "id": "96b99130118aad4d",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "",
-      "category": "AI",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/recall-eval",
-      "image_url": null,
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary_zh": ""
-    },
-    {
-      "id": "edf829760ff60343",
-      "title": "Post-quantum SSH on the Hub",
-      "summary": "",
-      "category": "AI",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog/ssh-post-quantum",
-      "image_url": null,
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Post-quantum SSH on the Hub",
       "summary_zh": ""
     },
     {
