@@ -1,25 +1,20 @@
 {
-  "generated_at": "2026-12-21T00:57:01.081Z",
-  "hourly_summary": "本小时共收录 95 条：AI 40 条、策略交易 10 条、加密货币 15 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?；【FINANCE】New York Fed President Williams says AI-driven inflation likely will require higher interest rates；【FINANCE】Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat。",
+  "generated_at": "2026-12-21T06:39:35.016Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?；【FINANCE】New York Fed President Williams says AI-driven inflation likely will require higher interest rates；【FINANCE】Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat。",
   "meta": {
     "sources_count": 11,
-    "feed_ok": 9,
-    "feed_failed": 1,
-    "failed_sources": [
-      {
-        "source": "CoinDesk",
-        "error": "Status code 429"
-      }
-    ],
+    "feed_ok": 10,
+    "feed_failed": 0,
+    "failed_sources": [],
     "translated_items": 2,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
   "stats": {
-    "total": 95,
+    "total": 105,
     "AI": 40,
     "STRATEGY": 10,
-    "CRYPTO": 15,
+    "CRYPTO": 25,
     "WORLD": 20,
     "FINANCE": 10
   },
@@ -157,6 +152,24 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/04/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
+    },
+    {
+      "id": "4a2b9f9dd6d734ba",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "image_url": null,
+      "published_at": "2026-12-19T13:00:00.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "summary_zh": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source."
     },
     {
       "id": "528498dc8ed0a30e",
@@ -365,7 +378,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T17:57:08.000Z",
+      "published_at": "2026-12-21T03:20:39.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [],
@@ -374,39 +387,22 @@
       "summary_zh": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
     },
     {
-      "id": "41f9d61296293b62",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "id": "b71a0566181fd5ce",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T09:37:08.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary_zh": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
-    },
-    {
-      "id": "3d138f63a15a56f6",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-20T15:29:13.000Z",
+      "published_at": "2026-12-20T21:06:14.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
-        "ai",
         "war"
       ],
       "region": "global",
-      "title_zh": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary_zh": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war."
+      "title_zh": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary_zh": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
     },
     {
       "id": "ec8176b32d0a06a2",
@@ -500,6 +496,24 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formula"
     },
     {
+      "id": "461326a23c2699d4",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "summary": "Binance called Ukraine a key market but did not confirm the timeline, saying it was too early to discuss how it might operate under the new rules.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "image_url": null,
+      "published_at": "2026-12-21T05:56:45.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "summary_zh": "Binance called Ukraine a key market but did not confirm the timeline, saying it was too early to discuss how it might operate under the new rules."
+    },
+    {
       "id": "5654c27b02d698b5",
       "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
       "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
@@ -552,14 +566,14 @@
       "summary_zh": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more."
     },
     {
-      "id": "d4bfa4c5975e3e05",
+      "id": "e9b9aa6f32a366e4",
       "title": "Trending Crypto: Ondo (ONDO)",
       "summary": "CoinGecko trending rank #69.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ondo-finance",
       "image_url": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
-      "published_at": "2026-12-21T00:55:55.800Z",
+      "published_at": "2026-12-21T06:38:23.543Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -572,14 +586,34 @@
       "summary_zh": "CoinGecko trending rank #69."
     },
     {
-      "id": "075f414988cd9738",
+      "id": "ac90245ae2286a5c",
+      "title": "Trending Crypto: Starknet (STRK)",
+      "summary": "CoinGecko trending rank #101.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/starknet",
+      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+      "published_at": "2026-12-21T06:38:23.543Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "strk"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Starknet (STRK)",
+      "summary_zh": "CoinGecko trending rank #101."
+    },
+    {
+      "id": "6a351d8dfccccc41",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-21T00:55:55.800Z",
+      "published_at": "2026-12-21T06:38:23.543Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -592,14 +626,34 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "ce9c955f0720dad0",
+      "id": "c5de729eaac802ce",
+      "title": "Trending Crypto: GenLayer (GEN)",
+      "summary": "CoinGecko trending rank #752.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/genlayer",
+      "image_url": "https://coin-images.coingecko.com/coins/images/102175632/large/photo_2026-11-20_11-59-18.jpg?1795764937",
+      "published_at": "2026-12-21T06:38:23.543Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "gen"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: GenLayer (GEN)",
+      "summary_zh": "CoinGecko trending rank #752."
+    },
+    {
+      "id": "dfaeaeedfc4cf6ef",
       "title": "Trending Crypto: Venice Token (VVV)",
       "summary": "CoinGecko trending rank #50.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/venice-token",
       "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "published_at": "2026-12-21T00:55:55.800Z",
+      "published_at": "2026-12-21T06:38:23.543Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -610,46 +664,6 @@
       "region": "global",
       "title_zh": "Trending Crypto: Venice Token (VVV)",
       "summary_zh": "CoinGecko trending rank #50."
-    },
-    {
-      "id": "580b143f4b9c0589",
-      "title": "Trending Crypto: Artificial Superintelligence Alliance (FET)",
-      "summary": "CoinGecko trending rank #151.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/fetch-ai",
-      "image_url": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
-      "published_at": "2026-12-21T00:55:55.800Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "fet"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Artificial Superintelligence Alliance (FET)",
-      "summary_zh": "CoinGecko trending rank #151."
-    },
-    {
-      "id": "a87f28a98cce0a6a",
-      "title": "Trending Crypto: Pump.fun (PUMP)",
-      "summary": "CoinGecko trending rank #67.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/pump-fun",
-      "image_url": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-      "published_at": "2026-12-21T00:55:55.800Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "pump"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Pump.fun (PUMP)",
-      "summary_zh": "CoinGecko trending rank #67."
     },
     {
       "id": "214980e732a135bc",
@@ -690,6 +704,24 @@
       "summary_zh": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization."
     },
     {
+      "id": "25a0256874bf12e6",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-21T04:56:57.000Z",
+      "importance_score": 52,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary_zh": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say."
+    },
+    {
       "id": "eaa91bf1e40e6f68",
       "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
       "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
@@ -697,7 +729,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
       "image_url": null,
-      "published_at": "2026-12-20T16:54:43.000Z",
+      "published_at": "2026-12-21T02:50:08.000Z",
       "importance_score": 52,
       "sentiment": 0,
       "tags": [
@@ -790,6 +822,83 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 11/28/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Saturday, 11/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Introducing True Backtesting [Investment Idiocy] How should you backtest a new trading strategy idea? Yeah, yeah. I hear"
+    },
+    {
+      "id": "27ec33948d10f2d9",
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "summary": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "image_url": null,
+      "published_at": "2026-12-21T05:34:26.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "ethereum"
+      ],
+      "region": "global",
+      "title_zh": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "summary_zh": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves."
+    },
+    {
+      "id": "85627fbc4190ba97",
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "summary": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "image_url": null,
+      "published_at": "2026-12-21T05:16:41.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "summary_zh": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys."
+    },
+    {
+      "id": "60048dd6ccb85e59",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "summary": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "image_url": null,
+      "published_at": "2026-12-21T00:22:02.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "summary_zh": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back."
+    },
+    {
+      "id": "34ae01399cb1ca14",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "image_url": null,
+      "published_at": "2026-12-19T12:39:00.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "summary_zh": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
     },
     {
       "id": "63fa7c1527683b64",
@@ -1049,7 +1158,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T22:19:15.000Z",
+      "published_at": "2026-12-21T06:32:34.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1060,104 +1169,104 @@
       "summary_zh": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
-      "id": "a00769a82fb3da01",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "id": "135cf6a593ad53a0",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T11:14:22.000Z",
+      "published_at": "2026-12-21T02:48:47.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary_zh": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      "title_zh": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary_zh": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
     },
     {
-      "id": "c18c50fb325b18ce",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "id": "6ebcbf237b78132d",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T02:00:53.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Serbia seeks international help to investigate factory explosion",
-      "summary_zh": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
-    },
-    {
-      "id": "d90141312b9426d1",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-20T13:11:23.000Z",
+      "published_at": "2026-12-21T02:09:25.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary_zh": "Its government releases documents dating back to the 16th Century it says support the historic claim."
+      "title_zh": "US braces for storm that could bring Christmas travel disruption",
+      "summary_zh": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
     },
     {
-      "id": "9bec3010a2538ae7",
-      "title": "Jordan executes three men over deadly church shooting",
-      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "id": "7825e6cb5788a13e",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T11:32:25.000Z",
+      "published_at": "2026-12-21T02:10:32.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Jordan executes three men over deadly church shooting",
-      "summary_zh": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
+      "title_zh": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary_zh": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014."
     },
     {
-      "id": "189a7a11364ec6bc",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "id": "98a8cd8be7f94297",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T05:26:43.000Z",
+      "published_at": "2026-12-21T00:12:22.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary_zh": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
+    },
+    {
+      "id": "c017960dc2651b65",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-20T18:20:30.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary_zh": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+      "title_zh": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary_zh": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US."
     },
     {
-      "id": "e542b4c7d04540b1",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "id": "57651a5513683c0a",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-19T19:12:38.000Z",
+      "published_at": "2026-12-20T20:05:13.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary_zh": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+      "title_zh": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary_zh": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
     },
     {
       "id": "5a66020d0cd72a71",
@@ -1244,6 +1353,75 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/14/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/14/2026. To see our most recent links, visit the Quant Mashup. Read on readers! My Paper on Backtest Overfitting [Vertox Quant] I published my first research paper, which you can read on SSRN here, about"
+    },
+    {
+      "id": "24f78842fbd909ad",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "summary": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "image_url": null,
+      "published_at": "2026-12-20T22:21:27.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "summary_zh": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors."
+    },
+    {
+      "id": "408a0f5a0f7582fc",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "image_url": null,
+      "published_at": "2026-12-19T15:00:00.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "summary_zh": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans."
+    },
+    {
+      "id": "c2f19804981dfab6",
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "image_url": null,
+      "published_at": "2026-12-18T23:42:28.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "summary_zh": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud."
+    },
+    {
+      "id": "4f04ab45a7f4adde",
+      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "summary": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "image_url": null,
+      "published_at": "2026-12-18T19:09:13.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "stocks"
+      ],
+      "region": "global",
+      "title_zh": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "summary_zh": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights."
     },
     {
       "id": "7a0c7e27e99654c0",
