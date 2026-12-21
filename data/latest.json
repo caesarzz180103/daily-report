@@ -1,20 +1,25 @@
 {
-  "generated_at": "2026-12-20T22:00:43.396Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?；【FINANCE】New York Fed President Williams says AI-driven inflation likely will require higher interest rates；【FINANCE】Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat。",
+  "generated_at": "2026-12-21T00:57:01.081Z",
+  "hourly_summary": "本小时共收录 95 条：AI 40 条、策略交易 10 条、加密货币 15 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?；【FINANCE】New York Fed President Williams says AI-driven inflation likely will require higher interest rates；【FINANCE】Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat。",
   "meta": {
     "sources_count": 11,
-    "feed_ok": 10,
-    "feed_failed": 0,
-    "failed_sources": [],
+    "feed_ok": 9,
+    "feed_failed": 1,
+    "failed_sources": [
+      {
+        "source": "CoinDesk",
+        "error": "Status code 429"
+      }
+    ],
     "translated_items": 2,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
   "stats": {
-    "total": 105,
+    "total": 95,
     "AI": 40,
     "STRATEGY": 10,
-    "CRYPTO": 25,
+    "CRYPTO": 15,
     "WORLD": 20,
     "FINANCE": 10
   },
@@ -79,25 +84,6 @@
       "region": "global",
       "title_zh": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "summary_zh": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane."
-    },
-    {
-      "id": "ee7e065fcc4e5d73",
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "summary": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "image_url": null,
-      "published_at": "2026-12-18T07:52:10.000Z",
-      "importance_score": 74,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "summary_zh": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets."
     },
     {
       "id": "229c2250f544ffd1",
@@ -171,24 +157,6 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/04/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
-    },
-    {
-      "id": "4a2b9f9dd6d734ba",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "image_url": null,
-      "published_at": "2026-12-19T13:00:00.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "summary_zh": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source."
     },
     {
       "id": "528498dc8ed0a30e",
@@ -532,26 +500,6 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formula"
     },
     {
-      "id": "0ea7a1983bea0793",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "summary": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "image_url": null,
-      "published_at": "2026-12-18T10:37:46.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin",
-        "stocks"
-      ],
-      "region": "global",
-      "title_zh": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "summary_zh": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains."
-    },
-    {
       "id": "5654c27b02d698b5",
       "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
       "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
@@ -604,34 +552,14 @@
       "summary_zh": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more."
     },
     {
-      "id": "caef07ce8ff2364e",
-      "title": "Trending Crypto: Venice Token (VVV)",
-      "summary": "CoinGecko trending rank #50.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/venice-token",
-      "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "published_at": "2026-12-20T21:59:33.927Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "vvv"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Venice Token (VVV)",
-      "summary_zh": "CoinGecko trending rank #50."
-    },
-    {
-      "id": "18b8cfb479922952",
+      "id": "d4bfa4c5975e3e05",
       "title": "Trending Crypto: Ondo (ONDO)",
       "summary": "CoinGecko trending rank #69.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ondo-finance",
       "image_url": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
-      "published_at": "2026-12-20T21:59:33.927Z",
+      "published_at": "2026-12-21T00:55:55.800Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -644,14 +572,14 @@
       "summary_zh": "CoinGecko trending rank #69."
     },
     {
-      "id": "216480e1b05a1d16",
+      "id": "075f414988cd9738",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-20T21:59:33.927Z",
+      "published_at": "2026-12-21T00:55:55.800Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -664,44 +592,64 @@
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "0c7532e19c20b38c",
-      "title": "Trending Crypto: Useless Coin (USELESS)",
-      "summary": "CoinGecko trending rank #186.",
+      "id": "ce9c955f0720dad0",
+      "title": "Trending Crypto: Venice Token (VVV)",
+      "summary": "CoinGecko trending rank #50.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/useless-3",
-      "image_url": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
-      "published_at": "2026-12-20T21:59:33.927Z",
+      "source_url": "https://www.coingecko.com/en/coins/venice-token",
+      "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
+      "published_at": "2026-12-21T00:55:55.800Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "useless"
+        "vvv"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Useless Coin (USELESS)",
-      "summary_zh": "CoinGecko trending rank #186."
+      "title_zh": "Trending Crypto: Venice Token (VVV)",
+      "summary_zh": "CoinGecko trending rank #50."
     },
     {
-      "id": "7c8398718f3885ff",
-      "title": "Trending Crypto: Pons (PONS)",
-      "summary": "CoinGecko trending rank #223.",
+      "id": "580b143f4b9c0589",
+      "title": "Trending Crypto: Artificial Superintelligence Alliance (FET)",
+      "summary": "CoinGecko trending rank #151.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/pons",
-      "image_url": "https://coin-images.coingecko.com/coins/images/102174571/large/jhitvkisdq8fhxvimdkpcw7y3dx5.?1784093932",
-      "published_at": "2026-12-20T21:59:33.927Z",
+      "source_url": "https://www.coingecko.com/en/coins/fetch-ai",
+      "image_url": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
+      "published_at": "2026-12-21T00:55:55.800Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "pons"
+        "fet"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Pons (PONS)",
-      "summary_zh": "CoinGecko trending rank #223."
+      "title_zh": "Trending Crypto: Artificial Superintelligence Alliance (FET)",
+      "summary_zh": "CoinGecko trending rank #151."
+    },
+    {
+      "id": "a87f28a98cce0a6a",
+      "title": "Trending Crypto: Pump.fun (PUMP)",
+      "summary": "CoinGecko trending rank #67.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/pump-fun",
+      "image_url": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+      "published_at": "2026-12-21T00:55:55.800Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "pump"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Pump.fun (PUMP)",
+      "summary_zh": "CoinGecko trending rank #67."
     },
     {
       "id": "214980e732a135bc",
@@ -842,64 +790,6 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 11/28/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Saturday, 11/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Introducing True Backtesting [Investment Idiocy] How should you backtest a new trading strategy idea? Yeah, yeah. I hear"
-    },
-    {
-      "id": "34ae01399cb1ca14",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "image_url": null,
-      "published_at": "2026-12-19T12:39:00.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "summary_zh": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
-    },
-    {
-      "id": "f4d71a17b66ad3ce",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "summary": "Your day-ahead look for Dec. 18, 2026",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "image_url": null,
-      "published_at": "2026-12-18T12:22:40.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin’s year in summary: More pain, less gain",
-      "summary_zh": "Your day-ahead look for Dec. 18, 2026"
-    },
-    {
-      "id": "dd2c5e3993672b99",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "image_url": null,
-      "published_at": "2026-12-18T05:30:56.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "summary_zh": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures."
     },
     {
       "id": "63fa7c1527683b64",
@@ -1159,7 +1049,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-20T15:50:30.000Z",
+      "published_at": "2026-12-20T22:19:15.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1293,7 +1183,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
       "image_url": null,
-      "published_at": "2026-12-20T16:34:34.000Z",
+      "published_at": "2026-12-20T16:34:35.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1354,73 +1244,6 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/14/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/14/2026. To see our most recent links, visit the Quant Mashup. Read on readers! My Paper on Backtest Overfitting [Vertox Quant] I published my first research paper, which you can read on SSRN here, about"
-    },
-    {
-      "id": "408a0f5a0f7582fc",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "image_url": null,
-      "published_at": "2026-12-19T15:00:00.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "summary_zh": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans."
-    },
-    {
-      "id": "c2f19804981dfab6",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "image_url": null,
-      "published_at": "2026-12-18T23:42:28.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "summary_zh": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud."
-    },
-    {
-      "id": "4f04ab45a7f4adde",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "summary": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "image_url": null,
-      "published_at": "2026-12-18T19:09:13.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "stocks"
-      ],
-      "region": "global",
-      "title_zh": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "summary_zh": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights."
-    },
-    {
-      "id": "d95da07a0d3716d8",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "summary": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "image_url": null,
-      "published_at": "2026-12-18T19:02:37.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "summary_zh": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company."
     },
     {
       "id": "7a0c7e27e99654c0",
