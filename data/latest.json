@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:16:52.718Z",
+  "generated_at": "2026-12-22T19:44:05.281Z",
   "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】Strategy 的 Saylor 警告不要仓促进行比特币量子升级、以太坊 OG 转移 1.52 亿美元等；【FINANCE】美联储正在重新考虑如何发出利率信号。什么可以替代“点图”？；【FINANCE】纽约联储主席威廉姆斯表示，人工智能驱动的通胀可能需要更高的利率。",
   "meta": {
     "sources_count": 11,
@@ -120,25 +120,6 @@
       "summary_zh": "专家告诉 CNBC，即使灾难和地缘政治风险持续存在，2027 年亚洲大部分地区的商业保险费率仍可能面临压力。"
     },
     {
-      "id": "da9feca3eda08e1c",
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "summary": "The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "image_url": null,
-      "published_at": "2026-12-21T20:52:58.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "war",
-        "policy"
-      ],
-      "region": "global",
-      "title_zh": "预测市场从国会获得第一份美国政策法案，这是一项死亡赌注禁令",
-      "summary_zh": "该立法正在提交特朗普总统的办公桌上，但它不涉及流行的体育博彩，只关注死亡、战争、恐怖主义和暗杀。"
-    },
-    {
       "id": "060d5869bea1bff9",
       "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
       "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
@@ -158,25 +139,6 @@
       "summary_zh": "在今年的大部分时间里，商品期货交易委员会表示它对预测市场拥有“专属管辖权”，但一些州不同意。"
     },
     {
-      "id": "e439663ae9e3963d",
-      "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-      "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-      "image_url": null,
-      "published_at": "2026-12-21T13:01:10.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Saylor表示破解比特币密钥需要4万亿年，反对强制后量子升级",
-      "summary_zh": "该战略主席表示，比特币可以为未来的量子进步做好准备，而无需强迫持有者转移他们的硬币。"
-    },
-    {
       "id": "b75c6abefafc63f5",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
       "summary": "",
@@ -193,6 +155,24 @@
       "region": "global",
       "title_zh": "SmolSwarm：通过自我蒸馏学习协作",
       "summary_zh": ""
+    },
+    {
+      "id": "8738ff383e4fd9b6",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-22T15:18:27.000Z",
+      "importance_score": 64,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "俄罗斯和乌克兰在首次圣诞节停火前加强对桥梁的袭击",
+      "summary_zh": "对桥梁的袭击发生之际，乌克兰表示已经成功发射了新型国产弹道导弹。"
     },
     {
       "id": "3272569d6cd66bb1",
@@ -227,6 +207,22 @@
       "region": "global",
       "title_zh": "韩国 Bitmax 顺应了比特币购买热潮。由于计划出售所有 BTC，其股价现已上涨 30%",
       "summary_zh": "Bitmax 的股价在 2025 年上半年飙升了 420%，该公司计划将其持有的全部比特币转换为 USDT，以限制进一步的损失，同时达成一项将改变公司控制权的交易。"
+    },
+    {
+      "id": "dad4eab056c095e2",
+      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+      "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+      "image_url": null,
+      "published_at": "2026-12-22T15:07:29.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Circle 斥资 3 亿美元支持 Variational，Omni 转向 Arc",
+      "summary_zh": "Circle 承诺投入 3 亿美元与衍生品平台 Variational 建立战略合作伙伴关系，其中包括在 B 轮融资中投资 1 亿美元。"
     },
     {
       "id": "c7a6d4b99e728160",
@@ -412,14 +408,32 @@
       "summary_zh": "Threat Point 的 Zulfikar Ramzan 表示，较小的公司正在开发解决方案，以防止针对商业软件而不仅仅是基础设施的违规行为。"
     },
     {
-      "id": "d41fa578cac39e04",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "id": "402238fcbd9020d7",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-22T17:58:06.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "马拉多纳医疗队的六名成员对马拉多纳的死亡负有责任",
+      "summary_zh": "马拉多纳在接受脑部血栓清除手术后在家康复期间去世。"
+    },
+    {
+      "id": "56b78f63d33ca0aa",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "category": "WORLD",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-22T11:42:30.000Z",
+      "published_at": "2026-12-22T14:38:28.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
@@ -427,8 +441,8 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "英伟达丑闻曝光后，美国国会通过人工智能芯片出口限制",
-      "summary_zh": "中国和欧盟委员会批评了该法案，北京商务部警告称，如果美国继续推进，将采取反制措施。"
+      "title_zh": "中国和欧盟批评美国限制人工智能芯片出口的举措",
+      "summary_zh": "北京商务部警告称，如果美国在通过新法律后继续推行，中国商务部将采取反制措施。"
     },
     {
       "id": "c565c32d3beeb175",
@@ -447,32 +461,14 @@
       "summary_zh": "几周前，宝莱坞演员伊姆兰·汗在参加抗议活动后被勒令离开印度。"
     },
     {
-      "id": "3ef6d46fb40bf25c",
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-21T17:38:19.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "贝鲁特港口爆炸案法官对前高级官员发出新的逮捕令",
-      "summary_zh": "包括一名前总理在内的三十人已被传唤出庭受审。"
-    },
-    {
-      "id": "ef8292a609b94e94",
-      "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
-      "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.",
+      "id": "33b14b34323ca7bd",
+      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+      "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
       "category": "WORLD",
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
       "image_url": null,
-      "published_at": "2026-12-22T10:37:37.000Z",
+      "published_at": "2026-12-22T13:04:17.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
@@ -480,8 +476,8 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "俄罗斯的袭击给乌克兰的“钢铁之心”带来寒冷和裁员",
-      "summary_zh": "总统弗拉基米尔·泽连斯基的家乡一家钢铁厂正在为可能失去数千个工作岗位做准备，该钢铁厂已成为经济战的目标。"
+      "title_zh": "乌克兰城市钢厂自 20 世纪 40 年代以来首次陷入冷战",
+      "summary_zh": "总统弗拉基米尔·泽伦斯基的家乡正在为一家工厂可能失去数千个工作岗位做好准备，该工厂已成为俄罗斯经济战的目标。"
     },
     {
       "id": "a9d41256627088bc",
@@ -500,58 +496,61 @@
       "summary_zh": "多丽丝·萨尔塞多（Doris Salcedo）的“碎片”是由拉丁美洲最大的叛军携带的武器制成的。该装置是为了纪念具有里程碑意义的和平协议。"
     },
     {
-      "id": "9bc3882371ec17c3",
-      "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-      "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+      "id": "3613f7f422c8d4d3",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "summary": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
       "image_url": null,
-      "published_at": "2026-12-22T10:40:42.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "伊朗将为女性摩托车手颁发许可证。他们的马达已经在运转了。",
-      "summary_zh": "尽管禁止女性驾照，但随着越来越多的女性骑车，政府做出了让步，很快就会提供她们。这是伊朗人要求社会自由的最新胜利。"
-    },
-    {
-      "id": "48dec6823dab6d2a",
-      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-      "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-      "image_url": null,
-      "published_at": "2026-12-22T08:46:11.000Z",
-      "importance_score": 58,
+      "published_at": "2026-12-22T13:42:49.000Z",
+      "importance_score": 56,
       "sentiment": 0,
       "tags": [
         "ai",
         "war"
       ],
       "region": "global",
-      "title_zh": "伊朗军方夺取了该国的石油财富来资助战争机器",
-      "summary_zh": "对多年公共支出的分析揭示了将军们如何建立一个可以不惜一切代价确保其生存的军火库。普通伊朗人为此付出了代价。"
+      "title_zh": "Kraken 母公司将 Abra 和 Virgo 列为首批通过代币化平台筹集资金的公司",
+      "summary_zh": "Payward 早些时候表示，其计划在 1 月份通过三项代币发行筹集资金，总规模将超过 10 亿美元。"
     },
     {
-      "id": "365fb74bf12c1757",
-      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-      "summary": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+      "id": "3c1cdec1d489456d",
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "summary": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
       "image_url": null,
-      "published_at": "2026-12-21T10:01:18.000Z",
-      "importance_score": 58,
+      "published_at": "2026-12-22T12:58:36.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "anthropic",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "实时更新：随着科技行业的下滑，比特币稳定在 45,000 美元附近",
+      "summary_zh": "在连续四天大幅上涨后，纳斯达克指数下跌近 2%，其中 Anthropic、Nvidia、Broadcom 和 Micron 跌幅达 4% - 5%。"
+    },
+    {
+      "id": "a44db0f705b25ce2",
+      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+      "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+      "image_url": null,
+      "published_at": "2026-12-22T16:23:32.000Z",
+      "importance_score": 56,
       "sentiment": 0,
       "tags": [
         "ai",
         "war"
       ],
       "region": "global",
-      "title_zh": "俄罗斯与伊朗武器交易中心的亿万富翁",
-      "summary_zh": "亿万富翁扎马尔丁·帕夏耶夫利用他的船只帮助莫斯科从国外获取武器和技术，为针对乌克兰的战争提供了关键物资。"
+      "title_zh": "CFTC 起诉加州和 AG Rob Bonta，警告卡尔希镇压可能“引发流动性危机”",
+      "summary_zh": "美国商品期货交易委员会 (CFTC) 正试图阻止加州对卡尔希提起的诉讼，并警告潜在的流动性危机。"
     },
     {
       "id": "21aabe8bf6addac4",
@@ -572,14 +571,14 @@
       "summary_zh": "在加密货币经纪商遭受一系列黑客攻击后，香港正在加强加密货币提款保障措施。"
     },
     {
-      "id": "c47d7a464b723451",
+      "id": "325e230203874462",
       "title": "Trending Crypto: Ondo (ONDO)",
       "summary": "CoinGecko trending rank #73.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ondo-finance",
       "image_url": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
-      "published_at": "2026-12-22T12:16:38.145Z",
+      "published_at": "2026-12-22T19:43:50.382Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -592,14 +591,14 @@
       "summary_zh": "CoinGecko 趋势排名第 73 位。"
     },
     {
-      "id": "e7f1582994f3b96b",
+      "id": "7fe590581c023d6d",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-22T12:16:38.145Z",
+      "published_at": "2026-12-22T19:43:50.382Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -612,34 +611,54 @@
       "summary_zh": "CoinGecko 趋势排名第一。"
     },
     {
-      "id": "42599c0f59c830fc",
-      "title": "Trending Crypto: Artificial Superintelligence Alliance (FET)",
-      "summary": "CoinGecko trending rank #148.",
+      "id": "3ce1a05cd11e24e2",
+      "title": "Trending Crypto: Zcash (ZEC)",
+      "summary": "CoinGecko trending rank #11.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/fetch-ai",
-      "image_url": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
-      "published_at": "2026-12-22T12:16:38.145Z",
+      "source_url": "https://www.coingecko.com/en/coins/zcash",
+      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+      "published_at": "2026-12-22T19:43:50.382Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "fet"
+        "zec"
       ],
       "region": "global",
-      "title_zh": "加密货币趋势：人工超级智能联盟（FET）",
-      "summary_zh": "CoinGecko 趋势排名第 148。"
+      "title_zh": "流行加密货币：Zcash (ZEC)",
+      "summary_zh": "CoinGecko 趋势排名第 11。"
     },
     {
-      "id": "a562994862ee9ce9",
+      "id": "18b6b0b0fcc32fb1",
+      "title": "Trending Crypto: Venice Token (VVV)",
+      "summary": "CoinGecko trending rank #52.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/venice-token",
+      "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
+      "published_at": "2026-12-22T19:43:50.382Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "vvv"
+      ],
+      "region": "global",
+      "title_zh": "加密货币趋势：Venice Token (VVV)",
+      "summary_zh": "CoinGecko 趋势排名第 52。"
+    },
+    {
+      "id": "219b8682de63ac28",
       "title": "Trending Crypto: Solana (SOL)",
       "summary": "CoinGecko trending rank #7.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/solana",
       "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "published_at": "2026-12-22T12:16:38.145Z",
+      "published_at": "2026-12-22T19:43:50.382Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -650,26 +669,6 @@
       "region": "global",
       "title_zh": "加密货币趋势：Solana (SOL)",
       "summary_zh": "CoinGecko 趋势排名第七。"
-    },
-    {
-      "id": "2380c7d1b36552fc",
-      "title": "Trending Crypto: Starknet (STRK)",
-      "summary": "CoinGecko trending rank #104.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/starknet",
-      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "published_at": "2026-12-22T12:16:38.145Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "strk"
-      ],
-      "region": "global",
-      "title_zh": "加密货币趋势：Starknet (STRK)",
-      "summary_zh": "CoinGecko 趋势排名第 104。"
     },
     {
       "id": "b402fec7340e3b0d",
@@ -760,6 +759,24 @@
       "summary_zh": "这是截至 2026 年 12 月 3 日星期四 Quantocracy 上最近推荐的链接的摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！ WTI 期货到期对 ETF 回报的影响 [Quantpedia] 期货合约有固定的到期日。由于这个日期"
     },
     {
+      "id": "b77181d3031fd8c3",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "image_url": null,
+      "published_at": "2026-12-22T12:23:21.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "ethereum"
+      ],
+      "region": "global",
+      "title_zh": "VanEck 通过新的代币化货币市场基金瞄准金融科技和稳定币公司",
+      "summary_zh": "这家美国资产管理公司的基金将通过 Superstate 在以太坊上发行股票，加入越来越多寻求管理支持数字美元资产的传统金融公司行列。"
+    },
+    {
       "id": "0b61feecf7e3592c",
       "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
       "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
@@ -777,62 +794,6 @@
       "region": "global",
       "title_zh": "币安回应Coinbase阿姆斯特朗：看似噪音，实则技术进步",
       "summary_zh": "币安的 Catherine Chen 在一次独家采访中表示，泡沫状的早期周期奠定了真正的技术基础，并认为与真实使用相关的代币将与比特币和稳定币一起持续存在。"
-    },
-    {
-      "id": "d4d950001c2f2a91",
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "summary": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-      "image_url": null,
-      "published_at": "2026-12-22T05:28:05.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ethereum"
-      ],
-      "region": "global",
-      "title_zh": "早期以太坊买家将 31,600 美元变成 1.55 亿美元，六年后转移 ETH",
-      "summary_zh": "该投资者在 2014 年以太坊众筹中购买了 102,000 枚 ETH，现在已将几乎全部持股分配到 20 个新地址，但尚未有出售迹象。"
-    },
-    {
-      "id": "d5a7f1d7fea85209",
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "summary": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "image_url": null,
-      "published_at": "2026-12-22T05:21:53.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin",
-        "stocks"
-      ],
-      "region": "global",
-      "title_zh": "由于中国新的限制措施，亚洲芯片股下滑，比特币价格徘徊在 45,500 美元附近",
-      "summary_zh": "在美国立法者通过对中国获取人工智能芯片的更严格限制后，比特币在 24 小时内几乎没有变动，而亚洲半导体股价下跌 3%。 ZEC 是主要代币中的异常值，下跌了 7%。"
-    },
-    {
-      "id": "684775751c8a094f",
-      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "summary": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-      "image_url": null,
-      "published_at": "2026-12-21T16:45:59.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ethereum"
-      ],
-      "region": "global",
-      "title_zh": "Tom Lee 表示 Bitmine 在积累了 5% 的供应量后不再购买以太币",
-      "summary_zh": "Lee 向 CoinDesk 证实，以太坊财政部长达 76 周的以太坊购买热潮已经结束。"
     },
     {
       "id": "070d457bdb03af7c",
@@ -872,20 +833,23 @@
       "summary_zh": "Bitmine 的以太坊购买活动达到了其规定的限制，因为其质押业务占其以太币持有量的大部分。"
     },
     {
-      "id": "c947faf3a5c099eb",
-      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-      "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+      "id": "6e19964ca55c6991",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
       "image_url": null,
-      "published_at": "2026-12-21T14:00:00.000Z",
-      "importance_score": 50,
+      "published_at": "2026-12-22T12:00:00.000Z",
+      "importance_score": 46,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "ai",
+        "openai"
+      ],
       "region": "global",
-      "title_zh": "MoonPay 聘请前 Kulipa 高管，将于 1 月推出与稳定币挂钩的 Visa 借记卡",
-      "summary_zh": "MoonPay 正在推出一项服务，让企业可以向客户提供与稳定币挂钩的 Visa 借记卡。"
+      "title_zh": "OpenAI 安全案例方法的更新",
+      "summary_zh": "OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。"
     },
     {
       "id": "c3f5b34bf8d44826",
@@ -940,25 +904,6 @@
       "region": "global",
       "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
       "summary_zh": "OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。"
-    },
-    {
-      "id": "9bf2298214f06560",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/faster-inference-with-etched",
-      "image_url": null,
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "region": "global",
-      "title_zh": "使用 Etched 从更好的模型到更快的推理",
-      "summary_zh": "OpenAI 模型加快了 Etched 芯片上的推理速度。他们在 28 小时内构建并优化了 Kimi-K3 内核，使其达到了预期性能上限的 97%。"
     },
     {
       "id": "71544b7234d9131e",
@@ -1053,7 +998,7 @@
       "source_name": "CNBC Finance",
       "source_url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
       "image_url": null,
-      "published_at": "2026-12-21T21:47:30.000Z",
+      "published_at": "2026-12-22T15:27:35.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
@@ -1096,126 +1041,106 @@
       "summary_zh": "甘农·肯·范·戴克 (Gannon Ken Van Dyke) 被判无罪释放其他四项与他被指控进行的交易相关的指控。"
     },
     {
-      "id": "8cda6f2e014386c7",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "id": "ba8e4893703ca903",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-22T06:00:17.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "“他们想要伤害一代人”：伊朗人讲述不断升级的酷刑和处决",
-      "summary_zh": "人权组织表示，自一月份镇压以来，伊朗加大了对被拘留者使用酷刑的力度。"
-    },
-    {
-      "id": "a41c61457d618ed3",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-21T18:35:49.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "“饱受折磨的城市”中的乌克兰人看到俄罗斯的袭击颠覆了他们的生活",
-      "summary_zh": "扎波罗热比乌克兰其他主要城市更靠近前线，最近致命袭击事件急剧增加。"
-    },
-    {
-      "id": "1bbb9afb3abec3a0",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-22T09:11:43.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "新加坡男子因飞机上可躺座椅而殴打乘客，被判入狱",
-      "summary_zh": "在一名乘客拒绝将座位调直后，英巴拉吉殴打了他的右眼和头部。"
-    },
-    {
-      "id": "f27609e92d676dad",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-21T17:59:27.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "亚里士多德教亚历山大大帝的学校出土的大型马赛克",
-      "summary_zh": "希腊文化部长表示，这一发现是古典时代“最美丽的”马赛克之一。"
-    },
-    {
-      "id": "22b68e7e5ff791e5",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-22T11:40:09.000Z",
+      "published_at": "2026-12-22T12:57:35.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "阿拉伯人被尼日尔驱逐后，尼日利亚关闭过境点",
-      "summary_zh": "当局表示，尼日利亚正在与乍得就近 13,000 名阿拉伯移民的可能重新安置进行谈判。"
+      "title_zh": "塞尔维亚爆炸死亡人数上升至20人，俄罗斯继续否认参与",
+      "summary_zh": "塞尔维亚当局并未排除破坏的可能性，克里姆林宫表示，对俄罗斯参与的指控“毫无根据”。"
     },
     {
-      "id": "a58a1142f0718424",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "id": "e9b641134ec58e8d",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-21T22:44:35.000Z",
+      "published_at": "2026-12-22T14:07:48.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "艾森科特会见和平委员会后，卫生官员表示，以色列对加沙的袭击造成七人死亡",
-      "summary_zh": "以色列军方表示，空袭的目标是哈马斯武装分子，其中一名在封闭的联合国办公大楼内避难的儿童死亡。"
+      "title_zh": "以色列新总理艾森科特首次会见特朗普，伊朗问题成为重要议程",
+      "summary_zh": "以色列新总理飞往佛罗里达州的访问将为他与唐纳德·特朗普的关系定下基调。"
     },
     {
-      "id": "1cfaaf47eb3e8e1f",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "id": "3d4a0fc0a60516dc",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-21T16:47:35.000Z",
+      "published_at": "2026-12-22T16:41:08.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "格陵兰岛总理称已制定计划以防被美国扣押",
-      "summary_zh": "詹斯·弗雷德里克·尼尔森表示，在美国抓获委内瑞拉领导人引发了对类似行动的担忧后，一项计划就已到位。"
+      "title_zh": "西班牙最高法院维持路易斯·鲁维亚莱斯因世界杯接吻罪被定罪",
+      "summary_zh": "鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。"
+    },
+    {
+      "id": "3f02559390eb41c4",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-22T17:11:51.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "胡塞武装和也门政府在袭击造成17人死亡后相互指责",
+      "summary_zh": "胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。"
+    },
+    {
+      "id": "02ba15f2cf5e9028",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-22T12:47:13.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "伊朗指责美国对伊拉克发动致命无人机袭击",
+      "summary_zh": "美国尚未就周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。"
+    },
+    {
+      "id": "8bad8fd7eaffa9d7",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-22T18:05:19.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "约翰内斯堡市长因未付账单而削减对尼日利亚外交使团的服务",
+      "summary_zh": "这座现金短缺的城市面临着增加收入的压力，因为它的运营现金不足 14 天。"
     },
     {
       "id": "e28a3b494a8360dd",
@@ -1225,7 +1150,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
       "image_url": null,
-      "published_at": "2026-12-22T10:57:52.000Z",
+      "published_at": "2026-12-22T18:31:08.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1234,6 +1159,94 @@
       "region": "global",
       "title_zh": "在尼泊尔洪水的岩石和泥土的咆哮中，她成了孤儿",
       "summary_zh": "“我不知道他们为什么不和我一起跑，”穆纳·塔芒（Muna Tamang）说，他是在尼泊尔灾难性洪水中失去父母的数百名儿童之一。"
+    },
+    {
+      "id": "edbb60fae98c4246",
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "image_url": null,
+      "published_at": "2026-12-22T19:28:04.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "无人机似乎按照俄罗斯的命令点燃了塞尔维亚武器工厂",
+      "summary_zh": "12 月 12 日贝尔格莱德附近发生的爆炸造成至少 20 人死亡、1,700 多人受伤。西方情报官员表示，他们似乎是莫斯科在欧洲的破坏活动的一部分。"
+    },
+    {
+      "id": "3ccef55991b3a5c9",
+      "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+      "summary": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+      "image_url": null,
+      "published_at": "2026-12-22T15:48:40.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "印度禁止外国人参加被视为违背“国家利益”的抗议活动",
+      "summary_zh": "新规则还涵盖言论、罢工和其他活动，几个月前，年轻人领导的抗议活动挑战了执政党对权力的控制。"
+    },
+    {
+      "id": "39470e3dee67c0d0",
+      "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+      "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+      "image_url": null,
+      "published_at": "2026-12-22T16:46:22.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "冰岛警方杀死上岸的北极熊",
+      "summary_zh": "北极熊并非冰岛本土物种，因此很少见到北极熊。一个保护组织表示，这对动物可能是在浮冰上从格陵兰岛向南漂流的。"
+    },
+    {
+      "id": "0e3258ac4681f462",
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "image_url": null,
+      "published_at": "2026-12-22T18:47:04.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "关于以色列反政府抗议活动需要了解什么",
+      "summary_zh": "数千名以色列右翼人士集会反对总理加迪·艾森科特政府，示威活动往往针对阿拉伯少数民族并演变为暴力活动。"
+    },
+    {
+      "id": "c12a2df57a0afb94",
+      "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+      "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+      "image_url": null,
+      "published_at": "2026-12-22T19:21:40.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "检察官称吸血鬼小说引发了谋杀案。他们逮捕了作者。",
+      "summary_zh": "墨西哥当局指控 2013 年一本小说的作者煽动去年发生的犯罪事件。"
     },
     {
       "id": "9813edf8d0d55c8c",
@@ -1254,56 +1267,20 @@
       "summary_zh": "右翼领导人试图削弱法官、检察官和记者，使哥斯达黎加成为拉丁美洲最稳定、最民主的国家之一的检查变得更加紧张。"
     },
     {
-      "id": "ab1784155248c311",
-      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-      "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
+      "id": "86801e835e3b6e90",
+      "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
+      "summary": "Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+      "source_url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
       "image_url": null,
-      "published_at": "2026-12-21T13:33:52.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "以色列国防部长给特朗普和平委员会 90 天的时间解除哈马斯武装",
-      "summary_zh": "该国新任鹰派国防部长阿维格多·利伯曼表示，如果该武装组织当时不解除武装，以色列将使用“一切可用手段”实现这一目标。"
-    },
-    {
-      "id": "6359b75029cad66b",
-      "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-      "summary": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-      "image_url": null,
-      "published_at": "2026-12-21T05:01:06.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "印度新规导致 Meta 删除 540 万条社交媒体帖子",
-      "summary_zh": "印度的新规定导致今年社交媒体平台上被屏蔽的帖子激增，引发了网上抗议、诉讼和广泛的投诉。"
-    },
-    {
-      "id": "6eb41a490311b10e",
-      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-      "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-      "image_url": null,
-      "published_at": "2026-12-21T22:51:03.000Z",
+      "published_at": "2026-12-22T17:41:30.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "危机迫在眉睫，联合国将任命一位“看守”领导人",
-      "summary_zh": "领导这个世界机构的秘书长的遴选过程漫长而充满挑战，促使安理会推荐一位临时秘书长。"
+      "title_zh": "剑桥大学要求财政大臣在不当行为调查中退出",
+      "summary_zh": "克里斯·史密斯（Chris Smith）在这所著名的英国大学担任校长，主要是礼仪性的职位，他否认了不当性行为的指控。"
     },
     {
       "id": "a69d44ff137ef3df",
@@ -1320,6 +1297,43 @@
       "region": "global",
       "title_zh": "截至 2026 年 12 月 14 日，来自 Quantocracy 的最新量化链接",
       "summary_zh": "这是截至 2026 年 12 月 14 日星期一 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！我关于回测过度拟合的论文 [Vertox Quant] 我发表了我的第一篇研究论文，您可以在 SSRN 上阅读该论文，关于"
+    },
+    {
+      "id": "333a25c0bca9cad0",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "image_url": null,
+      "published_at": "2026-12-22T16:39:20.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "regulation"
+      ],
+      "region": "global",
+      "title_zh": "美国商品期货交易委员会 (CFTC) 就卡尔希 (Kalshi) 诉讼起诉加州，又增加了其诉讼的州名单",
+      "summary_zh": "美国商品期货交易委员会 (CFTC) 已起诉多个州试图将当地赌博法规强加于预测市场。"
+    },
+    {
+      "id": "536ec5d282942167",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "summary": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "image_url": null,
+      "published_at": "2026-12-22T16:28:39.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "stocks"
+      ],
+      "region": "global",
+      "title_zh": "Circle 通过 3 亿美元的变分交易押注加密货币式股票和石油交易的蓬勃发展",
+      "summary_zh": "随着稳定币发行人在 USDC 之外实现多元化，其押注于与股票、大宗商品和货币相关的衍生品全天候交易的需求不断增长。"
     },
     {
       "id": "9b93cc705002a3e0",
@@ -1378,24 +1392,6 @@
       "summary_zh": "行业领袖认为，投机是一种市场固定现象，只是进入了加密货币市场更成熟和复杂的角落。"
     },
     {
-      "id": "fc412f099b28d0ea",
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "summary": "The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-      "image_url": null,
-      "published_at": "2026-12-21T20:34:32.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "美国证券交易委员会 (SEC) 废除了已有 20 年历史的华尔街股票交易规则，为区块链市场打开了大门",
-      "summary_zh": "美国证券交易委员会的改革可能会让链上市场更容易与传统平台竞争。"
-    },
-    {
       "id": "329963073a2884f3",
       "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
       "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
@@ -1431,6 +1427,41 @@
       "region": "global",
       "title_zh": "DOJ 关闭了 48 个涉嫌与加密货币庞氏骗局有关的网站",
       "summary_zh": "美国司法部诈骗中心打击部队表示，他们捣毁了 48 个网站，他们称这些网站是用来针对美国人的。"
+    },
+    {
+      "id": "a700570a0ce59fe5",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "image_url": null,
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+      "summary_zh": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。"
+    },
+    {
+      "id": "0ab00404dcdc9a24",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "category": "AI",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "image_url": null,
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "region": "global",
+      "title_zh": "在加拿大开设 OpenAI 办事处",
+      "summary_zh": "OpenAI 将在多伦多开设办事处并在当地招聘员工。了解加拿大公司如何使用人工智能来管理库存和审查财务文件。"
     },
     {
       "id": "33170a36db852ffb",
@@ -1485,43 +1516,6 @@
       "region": "global",
       "title_zh": "我们如何在 ChatGPT 中构建智能 UI",
       "summary_zh": "了解 OpenAI 如何使用新的响应格式、服务器端编译器、客户端运行时和平台本机渲染器在 ChatGPT 中构建智能 UI。"
-    },
-    {
-      "id": "93ce68be22456dd6",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "image_url": null,
-      "published_at": "2026-12-18T08:00:00.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "region": "global",
-      "title_zh": "推出具有全双工视频的 GPT-Live-1.2",
-      "summary_zh": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来了全双工视频。它可以在实时聆听和回复您的同时查看您分享的内容。"
-    },
-    {
-      "id": "1b6d3c37289e6a22",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "category": "AI",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/qodo",
-      "image_url": null,
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Qodo 审查代码的速度提高了 1.5 倍，令牌数量减少了 50%",
-      "summary_zh": "与 GPT-5.5 相比，GPT-5.6 加快了审查速度并减少了代币使用，而 GPT-6 将用户采取行动的错误发现比例提高了 20%。"
     },
     {
       "id": "0857e0e8417afe07",
