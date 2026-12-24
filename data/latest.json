@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:03:06.010Z",
+  "generated_at": "2026-12-24T15:12:24.294Z",
   "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【CRYPTO】实时更新：随着通胀数据表明更多加息，比特币回落至 47,000 美元；【FINANCE】美联储正在重新考虑如何发出利率信号。什么可以替代“点图”？；【FINANCE】纽约联储主席威廉姆斯表示，人工智能驱动的通胀可能需要更高的利率。",
   "meta": {
     "sources_count": 11,
@@ -104,6 +104,24 @@
       "summary_zh": "这位政策制定者指出，越来越多的迹象表明能源和关税导致的价格上涨开始减弱。"
     },
     {
+      "id": "26a06e5258d0103b",
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "image_url": null,
+      "published_at": "2026-12-24T08:25:11.000Z",
+      "importance_score": 74,
+      "sentiment": 0,
+      "tags": [
+        "etf"
+      ],
+      "region": "global",
+      "title_zh": "Ondo Finance 和瑞穗附属公司探索日本 ETF 代币化",
+      "summary_zh": "7 月，Ondo 和 SBI Holdings 宣布建立战略合作伙伴关系，通过 Ondo Global Markets 将日本股票代币化"
+    },
+    {
       "id": "5971b33b8f18b90a",
       "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
       "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
@@ -120,48 +138,6 @@
       "region": "global",
       "title_zh": "风险的代价：飓风、战争和厄尔尼诺现象下保险公司的 2027 年前景",
       "summary_zh": "专家告诉 CNBC，即使灾难和地缘政治风险持续存在，2027 年亚洲大部分地区的商业保险费率仍可能面临压力。"
-    },
-    {
-      "id": "52a7b5da0764185b",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-24T05:21:40.000Z",
-      "importance_score": 70,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "乌克兰和俄罗斯在猛烈轰炸后实施为期两天的圣诞节停火",
-      "summary_zh": "乌克兰人希望自春季以来的首次全国休战能够在又一年的战争结束时带来一些缓解。"
-    },
-    {
-      "id": "9a78c9a2e8e4e78b",
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "image_url": null,
-      "published_at": "2026-12-22T22:04:29.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "openai",
-        "anthropic",
-        "crypto",
-        "bitcoin",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Anthropic 的 Claude 对密码学升级有好话要说，比特币跃升至 48,000 美元",
-      "summary_zh": "在 Anthropic 和 OpenAI 警告人工智能发现了一些保护互联网的密码学的弱点几周后，这些笔记研究了拟议的比特币升级和 Zcash 私人支付的未来。"
     },
     {
       "id": "ada28b98db8bfc1b",
@@ -290,22 +266,6 @@
       "region": "global",
       "title_zh": "以太坊基金会测试人工智能能否应对网络未来的升级",
       "summary_zh": "以太坊基金会测试了五个主要以太坊客户端的 17 个人工智能模型，以衡量他们实施新升级的能力。"
-    },
-    {
-      "id": "dad4eab056c095e2",
-      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
-      "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-      "image_url": null,
-      "published_at": "2026-12-22T15:07:29.000Z",
-      "importance_score": 62,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Circle 斥资 3 亿美元支持 Variational，Omni 转向 Arc",
-      "summary_zh": "Circle 承诺投入 3 亿美元与衍生品平台 Variational 建立战略合作伙伴关系，其中包括在 B 轮融资中投资 1 亿美元。"
     },
     {
       "id": "528498dc8ed0a30e",
@@ -438,32 +398,69 @@
       "summary_zh": "Threat Point 的 Zulfikar Ramzan 表示，较小的公司正在开发解决方案，以防止针对商业软件而不仅仅是基础设施的违规行为。"
     },
     {
-      "id": "89282489ce8545d9",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "id": "761b7cad952a6aa7",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-24T13:27:00.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "乌克兰和欧洲盟友呼吁将48小时休战延长至一月",
+      "summary_zh": "基辅与英国和法国等几个国家一起提议将目前的停火期限延长两周，甚至更长。"
+    },
+    {
+      "id": "7c77cec3c20e3925",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-24T12:52:12.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "马斯克旗下的 SpaceX 表示，由于无人机战争，该公司限制了乌克兰的卫星速度",
+      "summary_zh": "该公司在一份声明中声称乌克兰参与了“广泛的”未经授权的无人机活动，从而证明了其决定的合理性。"
+    },
+    {
+      "id": "334526d9209e40ef",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-24T12:32:00.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "荷兰禁止​​销售 Meta 智能眼镜",
+      "summary_zh": "Meta 表示将上诉，称这一决定是基于对其产品和隐私保护的“错误评估”。"
+    },
+    {
+      "id": "d2221e830215820b",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
       "category": "WORLD",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-24T01:46:12.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "圣诞节前最繁忙的旅行日恶劣天气席卷美国",
-      "summary_zh": "美国中部大部分地区都发布了暴风雪警告，南部地区还面临山洪和龙卷风的威胁。"
-    },
-    {
-      "id": "2d14da694a8848f4",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-23T16:02:19.000Z",
+      "published_at": "2026-12-24T14:53:43.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
@@ -471,96 +468,79 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "96岁高龄克林特·伊斯特伍德去世后，好莱坞缅怀“非凡”的克林特·伊斯特伍德",
-      "summary_zh": "阿诺·施瓦辛格是向这位广受好评的演员和导演致敬的明星之一。"
+      "title_zh": "暴风雨的平安夜将给数百万美国人带来更多旅行干扰",
+      "summary_zh": "由于数百个航班延误或取消，美国东北部和西北地区将收到大雨和洪水警告。"
     },
     {
-      "id": "3a6aef83aace0bdd",
-      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
-      "summary": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+      "id": "4683e5bf0b724d82",
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+      "source_url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
       "image_url": null,
-      "published_at": "2026-12-23T14:32:15.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "俄罗斯情报部队潜入克里姆林宫视线中的乌克兰城市",
-      "summary_zh": "俄罗斯军事情报人员的出现表明俄罗斯正在将注意力转向扎波罗热。"
-    },
-    {
-      "id": "66da73f6eb1ac265",
-      "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-      "summary": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
-      "image_url": null,
-      "published_at": "2026-12-23T10:19:19.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "叙利亚丰富的多样性：力量的源泉还是冲突的源泉？",
-      "summary_zh": "这个国家长期以来一直是宗教和种族群体的混合体。叙利亚内战加剧了他们之间的紧张关系。现在它正试图将社会重新整合在一起。"
-    },
-    {
-      "id": "bcf1f9a80c0e5160",
-      "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-      "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-      "image_url": null,
-      "published_at": "2026-12-24T01:09:32.000Z",
+      "published_at": "2026-12-24T14:43:45.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
         "war"
       ],
       "region": "global",
-      "title_zh": "特朗普推动古巴寻找新领导人，卡斯特罗继承人挺身而出",
-      "summary_zh": "随着特朗普政府对古巴的挤压，古巴副总理发挥了核心作用，并被推崇为潜在的未来领导人。"
+      "title_zh": "在当今的战争中，打击平民目标的禁令正在减弱",
+      "summary_zh": "由于交战方扩大了“双重用途”目标的定义，这些目标也可能具有军事作用，数十年来保护平民生命的法律被规避。"
     },
     {
-      "id": "c0c1bad072fb31a1",
-      "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-      "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+      "id": "dc909e7aa07c9b62",
+      "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+      "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+      "source_url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
       "image_url": null,
-      "published_at": "2026-12-23T20:25:24.000Z",
+      "published_at": "2026-12-24T13:11:49.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "真主党支持者加剧政府对峙，抗议活动使贝鲁特几近陷入瘫痪",
-      "summary_zh": "抗议活动已进入第三周，对黎巴嫩政府来说，这是一个日益严重的困境，黎巴嫩政府正在寻求在不引发内部冲突的情况下解除该武装组织的武装。"
+      "title_zh": "流亡前领导人谢赫·哈西娜发誓返回后孟加拉国加强安全",
+      "summary_zh": "谢赫·哈西娜 (Sheikh Hasina) 在学生领导的革命后于 2024 年逃往印度，在祖国面临死刑。"
     },
     {
-      "id": "bfef0febfed0aebc",
-      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
-      "summary": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+      "id": "1b5cd7b1b88527be",
+      "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+      "summary": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "source_url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
       "image_url": null,
-      "published_at": "2026-12-23T16:35:57.000Z",
+      "published_at": "2026-12-24T10:00:21.000Z",
       "importance_score": 58,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "war"
+      ],
       "region": "global",
-      "title_zh": "塔利班向美国提供在阿富汗失踪的马哈茂德·哈比比的DNA",
-      "summary_zh": "马哈茂德·沙阿·哈比比 (Mahmood Shah Habibi) 于 2022 年在阿富汗失踪，距离中情局 (C.I.A.) 调查一周后。在喀布尔杀死了基地组织领导人。阿富汗官员此前否认拘留了哈比比。"
+      "title_zh": "加拿大“激烈竞争”流媒体《Crave》背后的美国高管",
+      "summary_zh": "出生于布鲁克林的媒体高管肖恩·科汉 (Sean Cohan) 认为，大胆的制作和加拿大人的自豪感可以帮助 Crave 渡过贸易和流媒体战争。"
+    },
+    {
+      "id": "3aa3004795d0b111",
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "summary": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "image_url": null,
+      "published_at": "2026-12-24T13:17:43.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "实时更新：圣诞节比特币推高 5 万美元",
+      "summary_zh": "Bitmine 董事长汤姆·李 (Tom Lee) 因其 1.88 亿美元的薪酬方案而受到质疑，此前他的公司迄今为止在以太币押注上损失了约 110 亿美元。"
     },
     {
       "id": "1459b953fead78ab",
@@ -642,73 +622,34 @@
       "summary_zh": "在今天的时事通讯中，Anthropic 的密码学研究让 Zcash 飙升； Circle 通过 Variational 对链上衍生品下了 3 亿美元的赌注；等等。"
     },
     {
-      "id": "a44db0f705b25ce2",
-      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-      "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-      "image_url": null,
-      "published_at": "2026-12-22T16:23:32.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "CFTC 起诉加州和 AG Rob Bonta，警告卡尔希镇压可能“引发流动性危机”",
-      "summary_zh": "美国商品期货交易委员会 (CFTC) 正试图阻止加州对卡尔希提起的诉讼，并警告潜在的流动性危机。"
-    },
-    {
-      "id": "fd5372c9d9ee1204",
-      "title": "Trending Crypto: Bitcoin (BTC)",
-      "summary": "CoinGecko trending rank #1.",
+      "id": "17de1491f5463826",
+      "title": "Trending Crypto: Official Trump (TRUMP)",
+      "summary": "CoinGecko trending rank #122.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/bitcoin",
-      "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-24T07:02:50.505Z",
+      "source_url": "https://www.coingecko.com/en/coins/official-trump",
+      "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+      "published_at": "2026-12-24T15:12:09.014Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "btc"
+        "trump"
       ],
       "region": "global",
-      "title_zh": "流行加密货币：比特币 (BTC)",
-      "summary_zh": "CoinGecko 趋势排名第一。"
+      "title_zh": "加密货币趋势：特朗普官方 (TRUMP)",
+      "summary_zh": "CoinGecko 趋势排名第 122。"
     },
     {
-      "id": "533e3379f3774d78",
-      "title": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary": "CoinGecko trending rank #10.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
-      "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "published_at": "2026-12-24T07:02:50.505Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "hype"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary_zh": "CoinGecko 趋势排名第 10。"
-    },
-    {
-      "id": "e77ed5ced8255fdc",
+      "id": "27d21e2bbe4c397d",
       "title": "Trending Crypto: Solana (SOL)",
       "summary": "CoinGecko trending rank #7.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/solana",
       "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "published_at": "2026-12-24T07:02:50.505Z",
+      "published_at": "2026-12-24T15:12:09.014Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -721,44 +662,64 @@
       "summary_zh": "CoinGecko 趋势排名第七。"
     },
     {
-      "id": "b9b6514aaf96af15",
-      "title": "Trending Crypto: Ondo (ONDO)",
-      "summary": "CoinGecko trending rank #69.",
+      "id": "cc4a786de22b89cc",
+      "title": "Trending Crypto: Starknet (STRK)",
+      "summary": "CoinGecko trending rank #97.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/ondo-finance",
-      "image_url": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
-      "published_at": "2026-12-24T07:02:50.505Z",
+      "source_url": "https://www.coingecko.com/en/coins/starknet",
+      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+      "published_at": "2026-12-24T15:12:09.014Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "ondo"
+        "strk"
       ],
       "region": "global",
-      "title_zh": "加密货币趋势：Ondo (ONDO)",
-      "summary_zh": "CoinGecko 趋势排名第 69。"
+      "title_zh": "加密货币趋势：Starknet (STRK)",
+      "summary_zh": "CoinGecko 趋势排名第 97。"
     },
     {
-      "id": "a56b13579146e9d1",
-      "title": "Trending Crypto: Ethereum (ETH)",
-      "summary": "CoinGecko trending rank #2.",
+      "id": "c7f126098f8f1b81",
+      "title": "Trending Crypto: Zilliqa (ZIL)",
+      "summary": "CoinGecko trending rank #651.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/ethereum",
-      "image_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "published_at": "2026-12-24T07:02:50.505Z",
+      "source_url": "https://www.coingecko.com/en/coins/zilliqa",
+      "image_url": "https://coin-images.coingecko.com/coins/images/2687/large/Zilliqa-logo.png?1696503475",
+      "published_at": "2026-12-24T15:12:09.014Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "eth"
+        "zil"
       ],
       "region": "global",
-      "title_zh": "趋势加密货币：以太坊（ETH）",
-      "summary_zh": "CoinGecko 趋势排名第二。"
+      "title_zh": "加密货币趋势：Zilliqa (ZIL)",
+      "summary_zh": "CoinGecko 趋势排名#651。"
+    },
+    {
+      "id": "6ac3d01364c2a96c",
+      "title": "Trending Crypto: Bitcoin (BTC)",
+      "summary": "CoinGecko trending rank #1.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/bitcoin",
+      "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+      "published_at": "2026-12-24T15:12:09.014Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "btc"
+      ],
+      "region": "global",
+      "title_zh": "流行加密货币：比特币 (BTC)",
+      "summary_zh": "CoinGecko 趋势排名第一。"
     },
     {
       "id": "b402fec7340e3b0d",
@@ -849,6 +810,24 @@
       "summary_zh": "这是截至 2026 年 12 月 3 日星期四 Quantocracy 上最近推荐的链接的摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！ WTI 期货到期对 ETF 回报的影响 [Quantpedia] 期货合约有固定的到期日。由于这个日期"
     },
     {
+      "id": "a33e1b056107f409",
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "summary": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "image_url": null,
+      "published_at": "2026-12-24T07:41:12.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "比特币从 60,000 美元暴跌后，呈“紧密三角形”盘旋。接下来会发生什么",
+      "summary_zh": "买家和卖家陷入僵局，无论哪种方式突破都可能引发比特币的下一个重大走势，而空头则占据微弱优势。"
+    },
+    {
       "id": "0b8968e30e2c0360",
       "title": "Experimental crypto projects are ditching decimals to let miners train AI",
       "summary": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
@@ -886,25 +865,6 @@
       "region": "global",
       "title_zh": "随着 106 亿美元到期日临近，比特币交易员坚持对冲至 35,000 美元",
       "summary_zh": "Deribit 上的期权定位表明，在第四季度的严重下滑之后，人们普遍保持谨慎态度。"
-    },
-    {
-      "id": "76690c42c3d00599",
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "image_url": null,
-      "published_at": "2026-12-23T05:21:39.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "在加密货币的最新反弹中，Zcash 的表现优于比特币。这只是故事的一半。",
-      "summary_zh": "大多数主要代币都看到交易者在这次反弹中回避新的杠杆，而 Zcash 正在吸引新的押注，这可能会使其波动更加剧烈。"
     },
     {
       "id": "3c5fc4d087616901",
@@ -1150,6 +1110,74 @@
       "summary_zh": "甘农·肯·范·戴克 (Gannon Ken Van Dyke) 被判无罪释放其他四项与他被指控进行的交易相关的指控。"
     },
     {
+      "id": "9fd09abac639f4dd",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-24T11:29:05.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "澳大利亚大陆迎来20年来第一个白色圣诞节",
+      "summary_zh": "新南威尔士州部分地区的夏季小雪预示着罕见的下雪圣诞节的到来。"
+    },
+    {
+      "id": "35116eb72d179f4d",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-24T12:35:23.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "津巴布韦著名反制裁活动人士在南非被枪杀",
+      "summary_zh": "这位 40 岁的人发起了反对制裁的活动，尽管他最近对津巴布韦总统的批评更为严厉。"
+    },
+    {
+      "id": "b981888801b77529",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-24T14:22:48.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "美国宇航局在节日前夕分享“圣诞树”星团的图像",
+      "summary_zh": "钱德拉天文台通过气体和尘埃云探测到这些星星，就像彩色的、闪烁的装饰品。"
+    },
+    {
+      "id": "b0b84bbd656e11d6",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-24T04:06:39.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "新加坡巴士司机在高速公路上发生戏剧性追逐后被警察击毙",
+      "summary_zh": "警方称，45 辆车受损，21 人受伤，没有生命危险，已接受治疗。"
+    },
+    {
       "id": "7ab6ecd46ec2102c",
       "title": "US and China agree to extend trade truce by six months",
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -1157,49 +1185,13 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-24T04:50:47.000Z",
+      "published_at": "2026-12-24T14:25:11.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
       "title_zh": "中美同意将贸易休战期延长六个月",
       "summary_zh": "此举正值特朗普考虑收紧美国芯片限制之际，此举遭到北京方面的批评。"
-    },
-    {
-      "id": "a98a85914dcc38bb",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-23T23:54:02.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "马斯克旗下 SpaceX 表示，因无人机使用而限制乌克兰境内的 Starlink",
-      "summary_zh": "该公司在一份声明中声称乌克兰参与了“广泛的”未经授权的无人机活动，从而证明了其决定的合理性。"
-    },
-    {
-      "id": "729befc1fece1a3c",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-23T19:55:03.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "“集体小便池”：背包客圣诞派对带着宿醉离开悉尼海滩",
-      "summary_zh": "多年来，因酗酒聚会和堆积如山的垃圾而引发的紧张局势一直在加剧。"
     },
     {
       "id": "7254cd06faeab2a1",
@@ -1220,56 +1212,58 @@
       "summary_zh": "该裁决结束了SK集团董事长与其前妻长达九年的法律斗争。"
     },
     {
-      "id": "8965e588ce135bb0",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "id": "90a0e0c4cf057949",
+      "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+      "summary": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
       "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
       "image_url": null,
-      "published_at": "2026-12-23T16:56:28.000Z",
+      "published_at": "2026-12-24T10:00:12.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "随着抗议活动加剧，真主党支持者扰乱了贝鲁特机场的通行",
-      "summary_zh": "随着反对真主党解除武装的示威活动愈演愈烈，贝鲁特的抗议者封锁了道路，扰乱了该市机场的通行。"
+      "title_zh": "智利矿业小镇被自身的成功吞没",
+      "summary_zh": "丘基卡马塔曾经是阿塔卡马沙漠中一个繁荣的小镇。现在，其中一半埋在从隔壁巨大铜矿开采的岩石山下。"
     },
     {
-      "id": "f6922ee1ccfb160d",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+      "id": "51f03da324ba3905",
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
       "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
       "image_url": null,
-      "published_at": "2026-12-24T03:38:18.000Z",
+      "published_at": "2026-12-24T10:00:51.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "随着救援工作的继续，秘鲁山体滑坡死亡人数激增",
-      "summary_zh": "与厄尔尼诺现象有关的大雨引发了山体滑坡，摧毁了房屋，摧毁了数公里长的高速公路，并将车辆埋在泥土和岩石下。"
+      "title_zh": "特朗普如何为他的驱逐运动找到联合国合作伙伴",
+      "summary_zh": "被美国驱逐出境的移民表示，联合国移民机构向他们施压，要求他们返回他们逃离的国家。"
     },
     {
-      "id": "b0b84bbd656e11d6",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+      "id": "0a88c293a4076a78",
+      "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+      "summary": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
       "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
       "image_url": null,
-      "published_at": "2026-12-24T04:06:39.000Z",
+      "published_at": "2026-12-24T10:27:31.000Z",
       "importance_score": 46,
       "sentiment": 0,
-      "tags": [],
+      "tags": [
+        "ai"
+      ],
       "region": "global",
-      "title_zh": "新加坡巴士司机在高速公路上发生戏剧性追逐后被警察击毙",
-      "summary_zh": "警方称，45 辆车受损，21 人受伤，没有生命危险，已接受治疗。"
+      "title_zh": "剧院被炸，但乌克兰圣诞演出仍将继续",
+      "summary_zh": "一部根据乌克兰最著名歌曲作曲家米科拉·莱昂托维奇 (Mykola Leontovych) 生平改编的芭蕾舞剧将在俄罗斯袭击摧毁基辅歌剧院并杀死一名管弦乐队成员几周后首演。"
     },
     {
       "id": "98b32cbcb339b701",
@@ -1288,6 +1282,24 @@
       "summary_zh": "43 年来，胡里奥·塞萨尔·库·卡马拉 (Julio César Cu Cámara) 一直潜入墨西哥首都的下水道系统。由于没有继任者，他没有退休的计划。"
     },
     {
+      "id": "4b0a4ca622db8bf7",
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "image_url": null,
+      "published_at": "2026-12-24T08:58:13.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "俄罗斯在圣诞节休战前袭击乌克兰",
+      "summary_zh": "这次袭击袭击了基辅和其他城市，造成多人死亡，首都电力中断。"
+    },
+    {
       "id": "1b89541ae7c286be",
       "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
       "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
@@ -1304,56 +1316,20 @@
       "summary_zh": "随着人口迅速下降，保守派活动人士希望年轻人生更多孩子并“保护日本的传统文化”。"
     },
     {
-      "id": "f86e93f4cde4b881",
-      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-      "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "id": "63b2181355b44db9",
+      "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+      "summary": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
       "category": "WORLD",
       "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "source_url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
       "image_url": null,
-      "published_at": "2026-12-24T02:24:32.000Z",
+      "published_at": "2026-12-24T01:19:48.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "艾森科特以新基调重置以色列与美国的关系",
-      "summary_zh": "加迪·艾森科特总理与特朗普总统的首次面对面会谈展示了与其前任本杰明·内塔尼亚胡不同的做法。"
-    },
-    {
-      "id": "4b0a4ca622db8bf7",
-      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-      "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "image_url": null,
-      "published_at": "2026-12-23T18:59:06.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "俄罗斯在圣诞节休战前袭击乌克兰",
-      "summary_zh": "这次袭击袭击了基辅和其他城市，造成多人死亡，首都电力中断。"
-    },
-    {
-      "id": "de437a0897c9c559",
-      "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
-      "summary": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
-      "image_url": null,
-      "published_at": "2026-12-23T17:23:30.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "克林特·伊斯特伍德的《黄金三镖客》如何让这个西班牙村庄名声大噪",
-      "summary_zh": "伊斯特伍德先生在萨拉斯因凡特斯附近拍摄了《黄金三镖客》，这座小镇永远不会忘记它。一位居民说，他的去世“就像一桶冷水击中了我们”。"
+      "title_zh": "特朗普政府吊销了几名危地马拉政客的签证",
+      "summary_zh": "周三，国务院宣布吊销 20 名政界人士的签证，其中包括 4 名有望参加 2027 年总统选举的人士。"
     },
     {
       "id": "a69d44ff137ef3df",
@@ -1386,6 +1362,26 @@
       "region": "global",
       "title_zh": "XRP 一个月内下跌 19%，卖家在币安上保持优势",
       "summary_zh": "随着 XRP 从 93 美分跌至约 75 美分，币安上的卖家在 30 天中有 25 天超过了买家。上半年至下半年成交量下降约41%。"
+    },
+    {
+      "id": "82c4f4797668b71b",
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "image_url": null,
+      "published_at": "2026-12-24T14:01:02.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "regulation"
+      ],
+      "region": "global",
+      "title_zh": "随着稳定币成为焦点，亚洲加密货币监管将于 2026 年进入成熟新阶段",
+      "summary_zh": "专家表示，亚洲主要市场的监管进展有助于为更广泛的机构采用铺平道路。"
     },
     {
       "id": "2b0c6f433f0f8140",
