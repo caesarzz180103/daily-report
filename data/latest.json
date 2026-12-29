@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T02:42:04.713Z",
-  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?；【FINANCE】New York Fed President Williams says AI-driven inflation likely will require higher interest rates；【WORLD】Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders。",
+  "generated_at": "2026-12-29T10:13:32.385Z",
+  "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?；【FINANCE】New York Fed President Williams says AI-driven inflation likely will require higher interest rates；【WORLD】Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
@@ -59,14 +59,14 @@
       "summary_zh": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
     },
     {
-      "id": "394ec6f6dfb15595",
-      "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "id": "b1d3ea2f3617c419",
+      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
       "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
       "category": "WORLD",
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "image_url": null,
-      "published_at": "2026-12-29T02:35:50.000Z",
+      "published_at": "2026-12-29T07:41:30.000Z",
       "importance_score": 76,
       "sentiment": 0,
       "tags": [
@@ -74,7 +74,7 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "title_zh": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
       "summary_zh": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty."
     },
     {
@@ -114,61 +114,23 @@
       "summary_zh": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC."
     },
     {
-      "id": "9f6e88721daa0931",
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban.",
+      "id": "0b129789807d4153",
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "summary": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "source_url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
       "image_url": null,
-      "published_at": "2026-12-28T05:08:50.000Z",
+      "published_at": "2026-12-29T04:52:00.000Z",
       "importance_score": 68,
       "sentiment": 0,
       "tags": [
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "summary_zh": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban."
-    },
-    {
-      "id": "5978fa28e340c9b0",
-      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-      "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-      "image_url": null,
-      "published_at": "2026-12-27T18:59:19.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
         "bitcoin",
-        "ethereum",
-        "etf"
+        "war"
       ],
       "region": "global",
-      "title_zh": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-      "summary_zh": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week."
-    },
-    {
-      "id": "924c216dc0f7c4ea",
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "image_url": null,
-      "published_at": "2026-12-26T19:09:56.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "summary_zh": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+      "title_zh": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "summary_zh": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions."
     },
     {
       "id": "b75c6abefafc63f5",
@@ -389,6 +351,24 @@
       "summary_zh": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well."
     },
     {
+      "id": "7436d559fd6a939b",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-29T01:41:10.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary_zh": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+    },
+    {
       "id": "11100b5624df2fc3",
       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
       "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
@@ -407,14 +387,14 @@
       "summary_zh": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
     },
     {
-      "id": "80098d7153a9864c",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "id": "e3d12d3adc1bfa24",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-28T08:29:23.000Z",
+      "published_at": "2026-12-29T05:11:42.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
@@ -422,8 +402,8 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary_zh": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+      "title_zh": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary_zh": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
     },
     {
       "id": "5204e60b76e306e5",
@@ -534,32 +514,14 @@
       "summary_zh": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors."
     },
     {
-      "id": "031b19ff3e9a46e7",
-      "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-      "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-      "image_url": null,
-      "published_at": "2026-12-26T21:23:08.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-      "summary_zh": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X."
-    },
-    {
-      "id": "5316234d0db596a7",
+      "id": "0cb7be0b6eed331e",
       "title": "Trending Crypto: Venice Token (VVV)",
       "summary": "CoinGecko trending rank #41.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/venice-token",
       "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "published_at": "2026-12-29T02:40:51.834Z",
+      "published_at": "2026-12-29T10:12:19.184Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -572,34 +534,74 @@
       "summary_zh": "CoinGecko trending rank #41."
     },
     {
-      "id": "a441570efeb5e2a5",
-      "title": "Trending Crypto: Magma Finance (MAGMA)",
-      "summary": "CoinGecko trending rank #151.",
+      "id": "1bc5023a6203a34a",
+      "title": "Trending Crypto: Impossible Cloud Network Token (ICNT)",
+      "summary": "CoinGecko trending rank #224.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/magma-finance",
-      "image_url": "https://coin-images.coingecko.com/coins/images/71100/large/magma.png?1765796989",
-      "published_at": "2026-12-29T02:40:51.834Z",
+      "source_url": "https://www.coingecko.com/en/coins/impossible-cloud-network-token",
+      "image_url": "https://coin-images.coingecko.com/coins/images/55484/large/ICNT_token_%281%29_%281%29.png?1751614146",
+      "published_at": "2026-12-29T10:12:19.184Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "magma"
+        "icnt"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Magma Finance (MAGMA)",
-      "summary_zh": "CoinGecko trending rank #151."
+      "title_zh": "Trending Crypto: Impossible Cloud Network Token (ICNT)",
+      "summary_zh": "CoinGecko trending rank #224."
     },
     {
-      "id": "5b2e68f9020797ca",
+      "id": "f6e07486316b76d0",
+      "title": "Trending Crypto: Starknet (STRK)",
+      "summary": "CoinGecko trending rank #99.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/starknet",
+      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+      "published_at": "2026-12-29T10:12:19.184Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "strk"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Starknet (STRK)",
+      "summary_zh": "CoinGecko trending rank #99."
+    },
+    {
+      "id": "3c3342485d90468f",
+      "title": "Trending Crypto: Bitcoin (BTC)",
+      "summary": "CoinGecko trending rank #1.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/bitcoin",
+      "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+      "published_at": "2026-12-29T10:12:19.184Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "btc"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Bitcoin (BTC)",
+      "summary_zh": "CoinGecko trending rank #1."
+    },
+    {
+      "id": "6ea42b2bf99cae52",
       "title": "Trending Crypto: Pump.fun (PUMP)",
       "summary": "CoinGecko trending rank #58.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/pump-fun",
       "image_url": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-      "published_at": "2026-12-29T02:40:51.834Z",
+      "published_at": "2026-12-29T10:12:19.184Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -610,46 +612,6 @@
       "region": "global",
       "title_zh": "Trending Crypto: Pump.fun (PUMP)",
       "summary_zh": "CoinGecko trending rank #58."
-    },
-    {
-      "id": "78ce3d398dcab483",
-      "title": "Trending Crypto: Lighter (LIT)",
-      "summary": "CoinGecko trending rank #81.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/lighter",
-      "image_url": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
-      "published_at": "2026-12-29T02:40:51.834Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "lit"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Lighter (LIT)",
-      "summary_zh": "CoinGecko trending rank #81."
-    },
-    {
-      "id": "6bf4b174d8f75f1b",
-      "title": "Trending Crypto: Zcash (ZEC)",
-      "summary": "CoinGecko trending rank #11.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/zcash",
-      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-      "published_at": "2026-12-29T02:40:51.834Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "zec"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Zcash (ZEC)",
-      "summary_zh": "CoinGecko trending rank #11."
     },
     {
       "id": "b402fec7340e3b0d",
@@ -740,43 +702,24 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/03/2026. To see our most recent links, visit the Quant Mashup. Read on readers! WTI Futures Expiration Effects on ETF Returns [Quantpedia] Futures contracts have a fixed expiration date. As this date a"
     },
     {
-      "id": "7d1295e5bda1900b",
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "summary": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%.",
+      "id": "5ad9541c20e6dbd3",
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "summary": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%.",
       "category": "CRYPTO",
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+      "source_url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
       "image_url": null,
-      "published_at": "2026-12-28T04:04:25.000Z",
+      "published_at": "2026-12-29T05:10:02.000Z",
       "importance_score": 50,
       "sentiment": 0,
       "tags": [
-        "ai",
+        "crypto",
         "bitcoin",
         "stocks"
       ],
       "region": "global",
-      "title_zh": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "summary_zh": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%."
-    },
-    {
-      "id": "d10c6b5f947eae6b",
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "image_url": null,
-      "published_at": "2026-12-26T17:30:00.000Z",
-      "importance_score": 50,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "bitcoin"
-      ],
-      "region": "global",
-      "title_zh": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "summary_zh": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price."
+      "title_zh": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "summary_zh": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%."
     },
     {
       "id": "028c3a9ef02cae02",
@@ -1022,40 +965,56 @@
       "summary_zh": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing."
     },
     {
-      "id": "5cd9afcbf48ca335",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "id": "8f72a9f17982dd54",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-28T03:37:58.000Z",
+      "published_at": "2026-12-28T20:03:17.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary_zh": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      "title_zh": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary_zh": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
     },
     {
-      "id": "bb1b8ded24391678",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "id": "24fe0d0f5a313c70",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-27T23:05:52.000Z",
+      "published_at": "2026-12-29T09:13:04.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary_zh": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+      "title_zh": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary_zh": "One survivor was recovered after the plane came down on Monday, authorities say."
+    },
+    {
+      "id": "c40e3fb2f56c3be2",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-28T19:00:14.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary_zh": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
     },
     {
       "id": "27ca0633f3bd421f",
@@ -1128,40 +1087,6 @@
       "summary_zh": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
     },
     {
-      "id": "c15d42c9903072bb",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-27T13:34:38.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary_zh": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-    },
-    {
-      "id": "1327fd0bcfcb75df",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-27T22:37:54.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary_zh": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
-    },
-    {
       "id": "c2248cadbc2d8432",
       "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
       "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
@@ -1203,7 +1128,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
       "image_url": null,
-      "published_at": "2026-12-28T22:24:22.000Z",
+      "published_at": "2026-12-29T07:33:26.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1264,6 +1189,41 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/14/2026. To see our most recent links, visit the Quant Mashup. Read on readers! My Paper on Backtest Overfitting [Vertox Quant] I published my first research paper, which you can read on SSRN here, about"
     },
     {
+      "id": "172da9882c2f09cd",
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "image_url": null,
+      "published_at": "2026-12-29T07:05:23.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "summary_zh": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor."
+    },
+    {
+      "id": "c42e6891eb964237",
+      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+      "summary": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+      "image_url": null,
+      "published_at": "2026-12-29T06:55:28.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+      "summary_zh": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001."
+    },
+    {
       "id": "292fe01eaa8663d6",
       "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
       "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
@@ -1299,14 +1259,14 @@
       "summary_zh": "Years of big XRP rallies have all run into the same old wall on the annual price chart."
     },
     {
-      "id": "b69c93d7e31a147f",
-      "title": "How to talk to journalists: State of Crypto",
-      "summary": "Happy holidays! Let's do some media training.",
+      "id": "114349b20e88f8db",
+      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+      "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
       "image_url": null,
-      "published_at": "2026-12-27T19:30:00.000Z",
+      "published_at": "2026-12-29T09:17:57.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
@@ -1314,8 +1274,45 @@
         "crypto"
       ],
       "region": "global",
-      "title_zh": "How to talk to journalists: State of Crypto",
-      "summary_zh": "Happy holidays! Let's do some media training."
+      "title_zh": "Artemis shuts down crypto business following acquisition by Token Terminal",
+      "summary_zh": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin."
+    },
+    {
+      "id": "7af901c18e52f5ec",
+      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+      "image_url": null,
+      "published_at": "2026-12-29T08:12:31.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "summary_zh": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges."
+    },
+    {
+      "id": "287c3e4956644ecd",
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+      "image_url": null,
+      "published_at": "2026-12-29T04:36:52.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "summary_zh": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses."
     },
     {
       "id": "a903274c1bbdf0a1",
@@ -1801,6 +1798,24 @@
       "summary_zh": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S."
     },
     {
+      "id": "548ca8b01efb8faa",
+      "title": "Recent Quant Links from Quantocracy as of 12/28/2026",
+      "summary": "This is a summary of links recently featured on Quantocracy as of Monday, 12/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! S&P 500 Death Cross History: 37 of 50 Saw Gains Since 1928 [Quantifiable Edges] The market is primed to see a Death Cross o",
+      "category": "STRATEGY",
+      "source_name": "Quantocracy",
+      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12282026/",
+      "image_url": null,
+      "published_at": "2026-12-29T06:15:06.000Z",
+      "importance_score": 40,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/28/2026",
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! S&P 500 Death Cross History: 37 of 50 Saw Gains Since 1928 [Quantifiable Edges] The market is primed to see a Death Cross o"
+    },
+    {
       "id": "6c8a4f4843109bcc",
       "title": "Recent Quant Links from Quantocracy as of 12/21/2026",
       "summary": "This is a summary of links recently featured on Quantocracy as of Monday, 12/21/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Reconstructing Historical Futures Commissions [Handelsmeisterei] A backtest needs a commission estimate for every trade it ",
@@ -1863,22 +1878,6 @@
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/12/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Saturday, 12/12/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Get All the Data I Use in My Articles [Vertox Quant] Almost every article I write runs on the same few datasets, a"
-    },
-    {
-      "id": "fee21367c495684b",
-      "title": "Recent Quant Links from Quantocracy as of 12/01/2026",
-      "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/01/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Automate Futures Rolls at Lower Cost [Handelsmeisterei] This article follows futures rolls through an automated tra",
-      "category": "STRATEGY",
-      "source_name": "Quantocracy",
-      "source_url": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12012026/",
-      "image_url": null,
-      "published_at": "2026-12-02T06:15:06.000Z",
-      "importance_score": 40,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Recent Quant Links from Quantocracy as of 12/01/2026",
-      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/01/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Automate Futures Rolls at Lower Cost [Handelsmeisterei] This article follows futures rolls through an automated tra"
     }
   ]
 }
