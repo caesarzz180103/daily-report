@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T20:29:48.781Z",
+  "generated_at": "2026-12-31T01:25:00.878Z",
   "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】Prediction market traders are split on rate outlook for 2027；【FINANCE】Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show；【FINANCE】The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
     "feed_failed": 0,
     "failed_sources": [],
-    "translated_items": 96,
+    "translated_items": 100,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
@@ -89,7 +89,25 @@
       ],
       "region": "global",
       "title_zh": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "summary_zh": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC."
+      "summary_zh": "专家告诉 CNBC，即使灾难和地缘政治风险持续存在，2027 年亚洲大部分地区的商业保险费率仍可能面临压力。"
+    },
+    {
+      "id": "cf10eade572b9e27",
+      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "image_url": null,
+      "published_at": "2026-12-30T22:31:23.000Z",
+      "importance_score": 70,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "summary_zh": "官员们否认在导致厄瓜多尔身份证和护照服务中断的网络攻击中任何数据被盗。但随着人工智能驱动的黑客攻击激增，立法者和安全公司发出了警报。"
     },
     {
       "id": "8f6039e3a4da9cb2",
@@ -128,7 +146,7 @@
       ],
       "region": "global",
       "title_zh": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-      "summary_zh": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting."
+      "summary_zh": "根据联邦公开市场委员会 12 月初的政策会议纪要，“几乎所有”参与者都表示进一步加息是合适的。"
     },
     {
       "id": "bcb33fa959eb7f03",
@@ -219,23 +237,22 @@
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
     },
     {
-      "id": "168ddd1e70417903",
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+      "id": "27781e6b8e8361f7",
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
       "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
       "image_url": null,
-      "published_at": "2026-12-29T16:17:58.000Z",
+      "published_at": "2026-12-30T21:43:03.000Z",
       "importance_score": 62,
       "sentiment": 0,
       "tags": [
-        "ai",
-        "ethereum"
+        "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Initia 在一系列漏洞利用中损失 680 万美元后关闭了区块链，将代币迁移到以太坊",
-      "summary_zh": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million."
+      "title_zh": "比特币开发者更新了最初的 Waystone 量子升级提案，“大致共识”即将到来",
+      "summary_zh": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal."
     },
     {
       "id": "528498dc8ed0a30e",
@@ -294,6 +311,24 @@
       "summary_zh": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
     },
     {
+      "id": "125dfb48e8496a77",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-30T21:03:27.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "乌克兰与俄罗斯第二次48小时停火生效",
+      "summary_zh": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    },
+    {
       "id": "a4701de9032970dc",
       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
@@ -308,24 +343,6 @@
       "region": "global",
       "title_zh": "分析：古巴袭击后万斯和卢比奥在 2028 年选举中走钢丝",
       "summary_zh": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
-    },
-    {
-      "id": "d707aa132d3f8f70",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-30T17:46:28.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
-      "summary_zh": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
     },
     {
       "id": "0663801c21a63f36",
@@ -418,6 +435,25 @@
       "summary_zh": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
     },
     {
+      "id": "b2b1b8816b12fced",
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "image_url": null,
+      "published_at": "2026-12-30T22:00:42.000Z",
+      "importance_score": 56,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "ethereum"
+      ],
+      "region": "global",
+      "title_zh": "“一切都在幕后完成”：Vitalik Buterin 详细介绍了以太坊转向量子安全钱包的计划",
+      "summary_zh": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning."
+    },
+    {
       "id": "5d5c0b8daea9f026",
       "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
       "summary": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
@@ -472,74 +508,34 @@
       "summary_zh": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency."
     },
     {
-      "id": "1145c966107bb62f",
-      "title": "Trending Crypto: Bittensor (TAO)",
-      "summary": "CoinGecko trending rank #42.",
+      "id": "327490897b6ef770",
+      "title": "Trending Crypto: Bitcoin (BTC)",
+      "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/bittensor",
-      "image_url": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-      "published_at": "2026-12-30T20:28:43.427Z",
+      "source_url": "https://www.coingecko.com/en/coins/bitcoin",
+      "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+      "published_at": "2026-12-31T01:24:12.416Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "tao"
+        "btc"
       ],
       "region": "global",
-      "title_zh": "加密货币趋势：Bittensor (TAO)",
-      "summary_zh": "CoinGecko trending rank #42."
+      "title_zh": "流行加密货币：比特币 (BTC)",
+      "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "7811f99533ba2660",
-      "title": "Trending Crypto: Magma Finance (MAGMA)",
-      "summary": "CoinGecko trending rank #72.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/magma-finance",
-      "image_url": "https://coin-images.coingecko.com/coins/images/71100/large/magma.png?1765796989",
-      "published_at": "2026-12-30T20:28:43.427Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "magma"
-      ],
-      "region": "global",
-      "title_zh": "加密货币趋势：Magma Finance (MAGMA)",
-      "summary_zh": "CoinGecko trending rank #72."
-    },
-    {
-      "id": "1618c7e985813b31",
-      "title": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary": "CoinGecko trending rank #11.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
-      "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "published_at": "2026-12-30T20:28:43.427Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "hype"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Hyperliquid (HYPE)",
-      "summary_zh": "CoinGecko trending rank #11."
-    },
-    {
-      "id": "0da19039b5681829",
+      "id": "cebf518411f302ca",
       "title": "Trending Crypto: Starknet (STRK)",
-      "summary": "CoinGecko trending rank #83.",
+      "summary": "CoinGecko trending rank #87.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/starknet",
       "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "published_at": "2026-12-30T20:28:43.427Z",
+      "published_at": "2026-12-31T01:24:12.416Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -549,17 +545,57 @@
       ],
       "region": "global",
       "title_zh": "加密货币趋势：Starknet (STRK)",
-      "summary_zh": "CoinGecko trending rank #83."
+      "summary_zh": "CoinGecko trending rank #87."
     },
     {
-      "id": "4402dce13ede842a",
+      "id": "bd1a687946990350",
+      "title": "Trending Crypto: Magma Finance (MAGMA)",
+      "summary": "CoinGecko trending rank #80.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/magma-finance",
+      "image_url": "https://coin-images.coingecko.com/coins/images/71100/large/magma.png?1765796989",
+      "published_at": "2026-12-31T01:24:12.416Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "magma"
+      ],
+      "region": "global",
+      "title_zh": "加密货币趋势：Magma Finance (MAGMA)",
+      "summary_zh": "CoinGecko trending rank #80."
+    },
+    {
+      "id": "f9473a560682922a",
+      "title": "Trending Crypto: Bittensor (TAO)",
+      "summary": "CoinGecko trending rank #40.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/bittensor",
+      "image_url": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
+      "published_at": "2026-12-31T01:24:12.416Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "tao"
+      ],
+      "region": "global",
+      "title_zh": "加密货币趋势：Bittensor (TAO)",
+      "summary_zh": "CoinGecko trending rank #40."
+    },
+    {
+      "id": "dc738672ea41b693",
       "title": "Trending Crypto: Venice Token (VVV)",
-      "summary": "CoinGecko trending rank #43.",
+      "summary": "CoinGecko trending rank #44.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/venice-token",
       "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "published_at": "2026-12-30T20:28:43.427Z",
+      "published_at": "2026-12-31T01:24:12.416Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -569,7 +605,7 @@
       ],
       "region": "global",
       "title_zh": "加密货币趋势：Venice Token (VVV)",
-      "summary_zh": "CoinGecko trending rank #43."
+      "summary_zh": "CoinGecko trending rank #44."
     },
     {
       "id": "b402fec7340e3b0d",
@@ -622,7 +658,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Recent Quant Links from Quantocracy as of 12/17/2026",
+      "title_zh": "截至 2026 年 12 月 17 日，来自 Quantocracy 的最新量化链接",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/17/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Podcast: Why did the trade lose money? [Trading the Breaking] In this episode, listeners will discover Why an accurate fo"
     },
     {
@@ -677,6 +713,25 @@
       "region": "global",
       "title_zh": "加密货币多空：2027 年 10 个加密货币预测和 2026 年成绩单",
       "summary_zh": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Capital explains what that convergence means for 2027, makes 10 predictions and scores last year’s nine calls, from a 9 on prediction"
+    },
+    {
+      "id": "a8bdb997bb0c2d37",
+      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+      "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+      "image_url": null,
+      "published_at": "2026-12-30T22:31:02.000Z",
+      "importance_score": 50,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "加密货币的 2027 年展望：比特币的复苏、量子安全和 6000 亿美元的稳定币市场",
+      "summary_zh": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption."
     },
     {
       "id": "3d31f3486813d434",
@@ -854,7 +909,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "summary_zh": "作为一名领先的数据库系统研究员，Madden 为这一角色带来了学术成就、教学和全研究所领导力的记录。"
+      "summary_zh": "作为一名领先的数据库系统研究员，Madden 为这一职位带来了学术成就、教学和全研究所领导力的记录。"
     },
     {
       "id": "cd5666d6d89705de",
@@ -871,6 +926,24 @@
       "region": "global",
       "title_zh": "Tackling society’s biggest challenges with interdisciplinary expertise",
       "summary_zh": "在纪念社会与工程系统博士项目 10 周年的活动中，与会者回顾了该项目的开始，探索了研究，并展望了未来。"
+    },
+    {
+      "id": "b9070c65cad595be",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "category": "FINANCE",
+      "source_name": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "image_url": null,
+      "published_at": "2026-12-30T23:13:14.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "summary_zh": "中国空中出租车公司亿航周三获得斯里兰卡颁发的航空运营商证书，这是中国境外首张航空运营商证书。"
     },
     {
       "id": "06ca41947f429912",
@@ -960,24 +1033,6 @@
       "summary_zh": "此次收购将扩大第一资本汽车的产品组合，超越汽车导航器和经销商导航器。"
     },
     {
-      "id": "3dab728cee70ece1",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "category": "FINANCE",
-      "source_name": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "image_url": null,
-      "published_at": "2026-12-19T04:28:46.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "summary_zh": "甘农·肯·范·戴克 (Gannon Ken Van Dyke) 被判无罪释放其他四项与他被指控进行的交易相关的指控。"
-    },
-    {
       "id": "542d4fe117c76b9d",
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
@@ -1019,7 +1074,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-30T15:35:16.000Z",
+      "published_at": "2026-12-31T01:16:09.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
@@ -1044,22 +1099,20 @@
       "summary_zh": "15 年前，戴夫·皮尔森 (Dave Pearson) 发现难以应对自己的经历后，创立了这家不同寻常的俱乐部。"
     },
     {
-      "id": "77ff35c9038ad82c",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "id": "2ead85556425f4e4",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
       "category": "WORLD",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-30T18:09:22.000Z",
+      "published_at": "2026-12-31T01:09:09.000Z",
       "importance_score": 46,
       "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
+      "tags": [],
       "region": "global",
-      "title_zh": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary_zh": "南加州大部分地区正处于洪水警戒状态，预计暴风雨将带来过多降雨并带来强风。"
+      "title_zh": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary_zh": "这标志着备受欢迎的鲜花花车新年游行在其 137 年的历史中首次因天气原因而暂停。"
     },
     {
       "id": "b03e2e82093eb5a9",
@@ -1109,7 +1162,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-      "summary_zh": "葡萄牙开创了一种解决毒瘾的新方法，表明非刑事化比起诉更有效。在合成材料时代它还能发挥作用吗？"
+      "summary_zh": "葡萄牙开创了一种解决成瘾问题的新方法，表明非刑事化比起诉更有效。在合成材料时代它还能发挥作用吗？"
     },
     {
       "id": "8b00c589e33d09db",
@@ -1119,7 +1172,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
       "image_url": null,
-      "published_at": "2026-12-30T16:27:15.000Z",
+      "published_at": "2026-12-30T21:07:09.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1171,7 +1224,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
       "image_url": null,
-      "published_at": "2026-12-30T03:59:06.000Z",
+      "published_at": "2026-12-30T21:25:28.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1198,24 +1251,6 @@
       "region": "global",
       "title_zh": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
       "summary_zh": "在悉尼，爆发了以 THC 液体形式出售的受污染电子烟“果汁”，这表明现代药物供应是多么容易被操纵。"
-    },
-    {
-      "id": "8d3ed1513637f3da",
-      "title": "2026 Was a Year of Gold-Fueled Chaos",
-      "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
-      "image_url": null,
-      "published_at": "2026-12-30T12:28:57.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "2026 Was a Year of Gold-Fueled Chaos",
-      "summary_zh": "在世界各地，当局努力遏制失控的淘金热的影响。多年的高价格带来了意想不到的致命后果。"
     },
     {
       "id": "a69d44ff137ef3df",
@@ -1287,24 +1322,6 @@
       "summary_zh": "一位贡献者要求 XRP Ledger 基金会董事会审查一名核心验证者与 xrp.cafe 和 First Ledger 的关系。"
     },
     {
-      "id": "aa739213dc9021d0",
-      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-      "summary": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-      "image_url": null,
-      "published_at": "2026-12-30T06:01:00.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-      "summary_zh": "印度当局指控该交易所在不遵守外汇法的情况下使用稳定币在海外购买加密货币。一份议会报告表明，这种做法在国内交易所中很普遍。"
-    },
-    {
       "id": "a89b2f7279faeb55",
       "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
       "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
@@ -1339,25 +1356,6 @@
       "region": "global",
       "title_zh": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
       "summary_zh": "一名法官驳回了卡尔希驳回该州申诉的动议，该申诉指控该平台非法提供体育博彩。"
-    },
-    {
-      "id": "114349b20e88f8db",
-      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-      "image_url": null,
-      "published_at": "2026-12-29T09:17:57.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "crypto"
-      ],
-      "region": "global",
-      "title_zh": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "summary_zh": "Artemis 联合创始人 Jon Ma 表示，该公司已停止提供加密服务，包括 Classic Terminal 和 Artemis Sheets Plugin。"
     },
     {
       "id": "950a24c27d08bf9e",
@@ -1464,7 +1462,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary_zh": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队花更少的时间拼凑数字，而花更多的时间衡量它们的含义。"
+      "summary_zh": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队花更少的时间拼凑数字，而将更多的时间用于权衡其含义。"
     },
     {
       "id": "0857e0e8417afe07",
@@ -1669,7 +1667,7 @@
       ],
       "region": "global",
       "title_zh": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary_zh": "新的 Google 财经应用现已在 iOS 上推出。使用实时数据跟踪投资组合并获得即时的人工智能见解。立即下载该应用程序。"
+      "summary_zh": "新的 Google 财经应用现已在 iOS 上发布。使用实时数据跟踪投资组合并获得即时的人工智能见解。立即下载该应用程序。"
     },
     {
       "id": "edf3883f0f4c892d",
@@ -1736,7 +1734,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "MIT community members elected to the National Academy of Inventors for 2026",
-      "summary_zh": "胡珏君教授和迪娜·卡塔比教授以及另外 13 名麻省理工学院校友因极具影响力的发明而荣获殊荣。"
+      "summary_zh": "胡珏军教授和迪娜·卡塔比教授以及另外 13 名麻省理工学院校友因极具影响力的发明而荣获殊荣。"
     },
     {
       "id": "63a5cb206f3ba179",
