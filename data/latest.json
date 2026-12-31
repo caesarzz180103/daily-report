@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T01:25:00.878Z",
+  "generated_at": "2026-12-31T08:45:36.394Z",
   "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】Prediction market traders are split on rate outlook for 2027；【FINANCE】Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show；【FINANCE】The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
     "feed_failed": 0,
     "failed_sources": [],
-    "translated_items": 100,
+    "translated_items": 2,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
@@ -35,7 +35,7 @@
       ],
       "region": "global",
       "title_zh": "Prediction market traders are split on rate outlook for 2027",
-      "summary_zh": "交易员也认为该行明年加息 25、50 或 75 个基点的可能性类似。"
+      "summary_zh": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year."
     },
     {
       "id": "b50601e269a42f2e",
@@ -53,7 +53,7 @@
       ],
       "region": "global",
       "title_zh": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "summary_zh": "美联储周三发布了 12 月 8 日至 9 日会议纪要。"
+      "summary_zh": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting."
     },
     {
       "id": "f0bb91473f892524",
@@ -71,7 +71,7 @@
       ],
       "region": "global",
       "title_zh": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "summary_zh": "特朗普：“美联储，而不是中国、俄罗斯或其他任何人，是我们国家最大、最危险的敌人”"
+      "summary_zh": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump"
     },
     {
       "id": "5971b33b8f18b90a",
@@ -89,7 +89,7 @@
       ],
       "region": "global",
       "title_zh": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "summary_zh": "专家告诉 CNBC，即使灾难和地缘政治风险持续存在，2027 年亚洲大部分地区的商业保险费率仍可能面临压力。"
+      "summary_zh": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC."
     },
     {
       "id": "cf10eade572b9e27",
@@ -107,7 +107,7 @@
       ],
       "region": "global",
       "title_zh": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-      "summary_zh": "官员们否认在导致厄瓜多尔身份证和护照服务中断的网络攻击中任何数据被盗。但随着人工智能驱动的黑客攻击激增，立法者和安全公司发出了警报。"
+      "summary_zh": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms."
     },
     {
       "id": "8f6039e3a4da9cb2",
@@ -126,7 +126,27 @@
       ],
       "region": "global",
       "title_zh": "Many Cubans Worry More About Daily Survival Than Further Attacks",
-      "summary_zh": "对于美国的军事行动，有人感到震惊，有人感到兴奋。但此后，困扰哈瓦那人民的却是日常的担忧。"
+      "summary_zh": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana."
+    },
+    {
+      "id": "804fcb293e97376d",
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "image_url": null,
+      "published_at": "2026-12-31T07:29:15.000Z",
+      "importance_score": 68,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "crypto",
+        "fed"
+      ],
+      "region": "global",
+      "title_zh": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "summary_zh": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years."
     },
     {
       "id": "3c83cbf00b02b993",
@@ -146,7 +166,7 @@
       ],
       "region": "global",
       "title_zh": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-      "summary_zh": "根据联邦公开市场委员会 12 月初的政策会议纪要，“几乎所有”参与者都表示进一步加息是合适的。"
+      "summary_zh": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting."
     },
     {
       "id": "bcb33fa959eb7f03",
@@ -164,7 +184,7 @@
       ],
       "region": "global",
       "title_zh": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "summary_zh": "该交易所表示，客户资产没有受到影响，攻击者已经排练了数月之久。"
+      "summary_zh": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
     },
     {
       "id": "02b60c6ffc3f28d6",
@@ -182,7 +202,7 @@
       ],
       "region": "global",
       "title_zh": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
-      "summary_zh": "该法案的发起人之一、加利福尼亚州民主党参议员亚当·希夫 (Adam Schiff) 称其为本届国会通过的第一个规范预测市场的法案。"
+      "summary_zh": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress."
     },
     {
       "id": "b75c6abefafc63f5",
@@ -217,7 +237,7 @@
         "ai"
       ],
       "region": "global",
-      "title_zh": "古巴总统迪亚斯-卡内尔表示，古巴“不会在帝国面前下跪”",
+      "title_zh": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "summary_zh": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
@@ -233,8 +253,28 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "截至 2026 年 12 月 4 日，来自 Quantocracy 的最新量化链接",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/04/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
+    },
+    {
+      "id": "3af367c2cf154094",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "image_url": null,
+      "published_at": "2026-12-31T04:39:51.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "bitcoin",
+        "fed"
+      ],
+      "region": "global",
+      "title_zh": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "summary_zh": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
     },
     {
       "id": "27781e6b8e8361f7",
@@ -251,7 +291,7 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "比特币开发者更新了最初的 Waystone 量子升级提案，“大致共识”即将到来",
+      "title_zh": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
       "summary_zh": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal."
     },
     {
@@ -269,7 +309,7 @@
         "google"
       ],
       "region": "global",
-      "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+      "title_zh": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary_zh": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
     },
     {
@@ -288,7 +328,7 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "为了使人工智能模型适应小型设备，请保持其训练笔记简洁",
+      "title_zh": "To adapt an AI model to a small device, keep its training notes concise",
       "summary_zh": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power."
     },
     {
@@ -307,26 +347,78 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "Dan Huttenlocher 辞去麻省理工学院施瓦茨曼计算学院院长职务",
+      "title_zh": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
       "summary_zh": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
     },
     {
-      "id": "125dfb48e8496a77",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "id": "d61ebd1270740c41",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-31T07:20:23.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Trump signs legislation to ban Chinese cars from US market",
+      "summary_zh": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+    },
+    {
+      "id": "b12a02271ded9439",
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "category": "WORLD",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-30T21:03:27.000Z",
+      "published_at": "2026-12-31T06:49:42.000Z",
       "importance_score": 58,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "乌克兰与俄罗斯第二次48小时停火生效",
-      "summary_zh": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+      "title_zh": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "summary_zh": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    },
+    {
+      "id": "68cf1dedb131b373",
+      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-31T08:35:33.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "summary_zh": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+    },
+    {
+      "id": "b1dc3759a4199ead",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-31T01:52:39.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary_zh": "The retailer shut down its website earlier this month after hackers gained access to its systems."
     },
     {
       "id": "a4701de9032970dc",
@@ -341,7 +433,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "分析：古巴袭击后万斯和卢比奥在 2028 年选举中走钢丝",
+      "title_zh": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "summary_zh": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
     },
     {
@@ -359,7 +451,7 @@
         "ai"
       ],
       "region": "global",
-      "title_zh": "古巴军队饱受燃料短缺和装备陈旧之苦",
+      "title_zh": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
       "summary_zh": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”"
     },
     {
@@ -375,7 +467,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "法国极右翼总统将如何给欧洲带来新的冲击",
+      "title_zh": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
       "summary_zh": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe."
     },
     {
@@ -393,7 +485,7 @@
         "fed"
       ],
       "region": "global",
-      "title_zh": "纽约表示新的稳定币制度符合天才法案标准",
+      "title_zh": "New York says new stablecoin regime meets GENIUS Act standards",
       "summary_zh": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days."
     },
     {
@@ -411,7 +503,7 @@
         "ai"
       ],
       "region": "global",
-      "title_zh": "Bittensor 创始人承诺在 TAO 遭受 3600 万美元黑客攻击后赔偿用户",
+      "title_zh": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
       "summary_zh": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
     },
     {
@@ -431,7 +523,7 @@
         "war"
       ],
       "region": "global",
-      "title_zh": "随着纳税期限临近，加密货币交易所警告欧洲用户交易和提款限制",
+      "title_zh": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
       "summary_zh": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
     },
     {
@@ -450,7 +542,7 @@
         "ethereum"
       ],
       "region": "global",
-      "title_zh": "“一切都在幕后完成”：Vitalik Buterin 详细介绍了以太坊转向量子安全钱包的计划",
+      "title_zh": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
       "summary_zh": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning."
     },
     {
@@ -469,7 +561,7 @@
         "ethereum"
       ],
       "region": "global",
-      "title_zh": "以太坊研究人员表示，人工智能辅助方法击败了对两条椭圆曲线的标准攻击，但未透露细节",
+      "title_zh": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
       "summary_zh": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development."
     },
     {
@@ -488,54 +580,38 @@
         "crypto"
       ],
       "region": "global",
-      "title_zh": "DefiLlama：2026 年加密货币黑客损失将达到创纪录的 90 亿美元，是 2025 年水平的三倍多",
+      "title_zh": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
       "summary_zh": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
     },
     {
-      "id": "2318cc4dfe5063e3",
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-      "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-      "image_url": null,
-      "published_at": "2026-12-29T18:54:26.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "法官暂停 CFTC 批准单一股票永续期货，称该机构“行为非法”",
-      "summary_zh": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency."
-    },
-    {
-      "id": "327490897b6ef770",
-      "title": "Trending Crypto: Bitcoin (BTC)",
-      "summary": "CoinGecko trending rank #1.",
+      "id": "f3f51fe85cd28573",
+      "title": "Trending Crypto: NEAR Protocol (NEAR)",
+      "summary": "CoinGecko trending rank #24.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/bitcoin",
-      "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2026-12-31T01:24:12.416Z",
+      "source_url": "https://www.coingecko.com/en/coins/near",
+      "image_url": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
+      "published_at": "2026-12-31T08:44:22.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "btc"
+        "near"
       ],
       "region": "global",
-      "title_zh": "流行加密货币：比特币 (BTC)",
-      "summary_zh": "CoinGecko trending rank #1."
+      "title_zh": "Trending Crypto: NEAR Protocol (NEAR)",
+      "summary_zh": "CoinGecko trending rank #24."
     },
     {
-      "id": "cebf518411f302ca",
+      "id": "33fa29232c7b7e4e",
       "title": "Trending Crypto: Starknet (STRK)",
-      "summary": "CoinGecko trending rank #87.",
+      "summary": "CoinGecko trending rank #82.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/starknet",
       "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "published_at": "2026-12-31T01:24:12.416Z",
+      "published_at": "2026-12-31T08:44:22.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -544,38 +620,18 @@
         "strk"
       ],
       "region": "global",
-      "title_zh": "加密货币趋势：Starknet (STRK)",
-      "summary_zh": "CoinGecko trending rank #87."
+      "title_zh": "Trending Crypto: Starknet (STRK)",
+      "summary_zh": "CoinGecko trending rank #82."
     },
     {
-      "id": "bd1a687946990350",
-      "title": "Trending Crypto: Magma Finance (MAGMA)",
-      "summary": "CoinGecko trending rank #80.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/magma-finance",
-      "image_url": "https://coin-images.coingecko.com/coins/images/71100/large/magma.png?1765796989",
-      "published_at": "2026-12-31T01:24:12.416Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "magma"
-      ],
-      "region": "global",
-      "title_zh": "加密货币趋势：Magma Finance (MAGMA)",
-      "summary_zh": "CoinGecko trending rank #80."
-    },
-    {
-      "id": "f9473a560682922a",
+      "id": "929ab57dd4ce649d",
       "title": "Trending Crypto: Bittensor (TAO)",
-      "summary": "CoinGecko trending rank #40.",
+      "summary": "CoinGecko trending rank #44.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bittensor",
       "image_url": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-      "published_at": "2026-12-31T01:24:12.416Z",
+      "published_at": "2026-12-31T08:44:22.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -584,28 +640,48 @@
         "tao"
       ],
       "region": "global",
-      "title_zh": "加密货币趋势：Bittensor (TAO)",
-      "summary_zh": "CoinGecko trending rank #40."
+      "title_zh": "Trending Crypto: Bittensor (TAO)",
+      "summary_zh": "CoinGecko trending rank #44."
     },
     {
-      "id": "dc738672ea41b693",
-      "title": "Trending Crypto: Venice Token (VVV)",
-      "summary": "CoinGecko trending rank #44.",
+      "id": "fd41c4b8afa66780",
+      "title": "Trending Crypto: Zcash (ZEC)",
+      "summary": "CoinGecko trending rank #10.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/venice-token",
-      "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "published_at": "2026-12-31T01:24:12.416Z",
+      "source_url": "https://www.coingecko.com/en/coins/zcash",
+      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+      "published_at": "2026-12-31T08:44:22.091Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "vvv"
+        "zec"
       ],
       "region": "global",
-      "title_zh": "加密货币趋势：Venice Token (VVV)",
-      "summary_zh": "CoinGecko trending rank #44."
+      "title_zh": "Trending Crypto: Zcash (ZEC)",
+      "summary_zh": "CoinGecko trending rank #10."
+    },
+    {
+      "id": "f9e13dfbf8e6f1c6",
+      "title": "Trending Crypto: Magma Finance (MAGMA)",
+      "summary": "CoinGecko trending rank #67.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/magma-finance",
+      "image_url": "https://coin-images.coingecko.com/coins/images/71100/large/magma.png?1765796989",
+      "published_at": "2026-12-31T08:44:22.091Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "magma"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Magma Finance (MAGMA)",
+      "summary_zh": "CoinGecko trending rank #67."
     },
     {
       "id": "b402fec7340e3b0d",
@@ -623,7 +699,7 @@
         "openai"
       ],
       "region": "global",
-      "title_zh": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型",
+      "title_zh": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "summary_zh": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
     },
     {
@@ -642,7 +718,7 @@
         "llm"
       ],
       "region": "global",
-      "title_zh": "推理系统指导法学硕士选择最佳的解决问题策略",
+      "title_zh": "Reasoning system guides LLMs to choose the best problem-solving strategy",
       "summary_zh": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization."
     },
     {
@@ -658,7 +734,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "截至 2026 年 12 月 17 日，来自 Quantocracy 的最新量化链接",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/17/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/17/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Podcast: Why did the trade lose money? [Trading the Breaking] In this episode, listeners will discover Why an accurate fo"
     },
     {
@@ -674,7 +750,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "截至 2026 年 12 月 8 日，来自 Quantocracy 的最新量化链接",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/08/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/08/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Why Value and Momentum Work Better Separately [Quantpedia] In Factor Investing, combining the Value Factor and Momentum Fa"
     },
     {
@@ -692,7 +768,7 @@
         "etf"
       ],
       "region": "global",
-      "title_zh": "截至 2026 年 12 月 3 日，来自 Quantocracy 的最新量化链接",
+      "title_zh": "Recent Quant Links from Quantocracy as of 12/03/2026",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/03/2026. To see our most recent links, visit the Quant Mashup. Read on readers! WTI Futures Expiration Effects on ETF Returns [Quantpedia] Futures contracts have a fixed expiration date. As this date a"
     },
     {
@@ -711,7 +787,7 @@
         "crypto"
       ],
       "region": "global",
-      "title_zh": "加密货币多空：2027 年 10 个加密货币预测和 2026 年成绩单",
+      "title_zh": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
       "summary_zh": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Capital explains what that convergence means for 2027, makes 10 predictions and scores last year’s nine calls, from a 9 on prediction"
     },
     {
@@ -730,7 +806,7 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "加密货币的 2027 年展望：比特币的复苏、量子安全和 6000 亿美元的稳定币市场",
+      "title_zh": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
       "summary_zh": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption."
     },
     {
@@ -750,7 +826,7 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "价值数万亿美元的理发",
+      "title_zh": "The Trillion-Dollar Haircut",
       "summary_zh": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024. Centr"
     },
     {
@@ -768,7 +844,7 @@
         "bitcoin"
       ],
       "region": "global",
-      "title_zh": "Coinbase 董事表示，中本聪的比特币财富估计比公共追踪者多出 10 亿美元",
+      "title_zh": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
       "summary_zh": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data."
     },
     {
@@ -787,7 +863,7 @@
         "openai"
       ],
       "region": "global",
-      "title_zh": "OpenAI 安全案例方法的更新",
+      "title_zh": "An update on OpenAI’s approach to safety cases",
       "summary_zh": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
     },
     {
@@ -806,7 +882,7 @@
         "openai"
       ],
       "region": "global",
-      "title_zh": "OpenAI Voyager 简介",
+      "title_zh": "Introducing OpenAI Voyager",
       "summary_zh": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     },
     {
@@ -822,7 +898,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展",
+      "title_zh": "GPT-Ada helps physicists make progress on decades-old problems",
       "summary_zh": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
     },
     {
@@ -838,7 +914,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
+      "title_zh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "summary_zh": ""
     },
     {
@@ -858,7 +934,7 @@
       ],
       "region": "global",
       "title_zh": "60 of our biggest announcements in 2026",
-      "summary_zh": "2026 年推出的 60 款顶级 Google AI 的按月时间表，包括 Gemini 4、Gemini Omni、Pixel 11 等。"
+      "summary_zh": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
     },
     {
       "id": "2c43436f3f76af14",
@@ -877,7 +953,7 @@
       ],
       "region": "global",
       "title_zh": "The latest AI news we announced in December 2026",
-      "summary_zh": "以下是 Google 自 2026 年 12 月起最新的 AI 更新"
+      "summary_zh": "Here are Google’s latest AI updates from December 2026"
     },
     {
       "id": "73d64638e1c9a3bf",
@@ -893,7 +969,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary_zh": "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。"
+      "summary_zh": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
     },
     {
       "id": "573f6f609736875c",
@@ -909,7 +985,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "summary_zh": "作为一名领先的数据库系统研究员，Madden 为这一职位带来了学术成就、教学和全研究所领导力的记录。"
+      "summary_zh": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role."
     },
     {
       "id": "cd5666d6d89705de",
@@ -925,7 +1001,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Tackling society’s biggest challenges with interdisciplinary expertise",
-      "summary_zh": "在纪念社会与工程系统博士项目 10 周年的活动中，与会者回顾了该项目的开始，探索了研究，并展望了未来。"
+      "summary_zh": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future."
     },
     {
       "id": "b9070c65cad595be",
@@ -943,7 +1019,7 @@
       ],
       "region": "global",
       "title_zh": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "summary_zh": "中国空中出租车公司亿航周三获得斯里兰卡颁发的航空运营商证书，这是中国境外首张航空运营商证书。"
+      "summary_zh": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China."
     },
     {
       "id": "06ca41947f429912",
@@ -961,7 +1037,7 @@
       ],
       "region": "global",
       "title_zh": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "summary_zh": "体育运动有助于推动 2026 年预测市场的增长。以下是法院和国会下一步可能采取的行动。"
+      "summary_zh": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next."
     },
     {
       "id": "d0c8403ac1af5af1",
@@ -980,7 +1056,7 @@
       ],
       "region": "global",
       "title_zh": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "summary_zh": "创纪录的股市上涨、动荡的人工智能交易、石油供应中断和货币政策逆转，2026 年将考验投资者的风险偏好。"
+      "summary_zh": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026."
     },
     {
       "id": "7ff3ffea27b4cdc5",
@@ -998,7 +1074,7 @@
       ],
       "region": "global",
       "title_zh": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "summary_zh": "FirstMark Capital 创始人兼合伙人 Rick Heitzmann 表示，由于人工智能驱动的攻击迅速增加，他正在积极投资网络安全公司。"
+      "summary_zh": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks."
     },
     {
       "id": "2f9ecd66efa3b970",
@@ -1014,7 +1090,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Christmas tree indicator points to cautious consumer spending",
-      "summary_zh": "迟来的大量树木购买活动帮助挽救了缓慢的开局，但随着年末的临近，谨慎购物的迹象正在显现。"
+      "summary_zh": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down."
     },
     {
       "id": "d796554005a3373d",
@@ -1030,7 +1106,23 @@
       "tags": [],
       "region": "global",
       "title_zh": "Capital One to buy Cars.com for about $993 million",
-      "summary_zh": "此次收购将扩大第一资本汽车的产品组合，超越汽车导航器和经销商导航器。"
+      "summary_zh": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator."
+    },
+    {
+      "id": "dedd3fad8e60888f",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-31T06:32:41.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary_zh": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
     },
     {
       "id": "542d4fe117c76b9d",
@@ -1046,7 +1138,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary_zh": "开云集团告诉媒体，这些评论“并不反映讨论的实质或精神”。"
+      "summary_zh": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
     },
     {
       "id": "26f803267f76d455",
@@ -1064,7 +1156,7 @@
       ],
       "region": "global",
       "title_zh": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary_zh": "该公司表示，将在美国一些州向青少年推出每日屏幕时间限制等功能。"
+      "summary_zh": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
     },
     {
       "id": "f41d0ca9590f2e1c",
@@ -1080,73 +1172,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary_zh": "最新的袭击事件引起了世界各国的谴责。"
-    },
-    {
-      "id": "e4ef9726217ce4e7",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-30T19:17:46.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "summary_zh": "15 年前，戴夫·皮尔森 (Dave Pearson) 发现难以应对自己的经历后，创立了这家不同寻常的俱乐部。"
-    },
-    {
-      "id": "2ead85556425f4e4",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-31T01:09:09.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary_zh": "这标志着备受欢迎的鲜花花车新年游行在其 137 年的历史中首次因天气原因而暂停。"
-    },
-    {
-      "id": "b03e2e82093eb5a9",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-30T15:32:19.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary_zh": "亚历山大·王为自己的言论道歉，并表示他的言论被“断章取义”。"
-    },
-    {
-      "id": "d44d58f76f4b264d",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-30T08:25:19.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "summary_zh": "自 20 世纪 50 年代以来，韩国已将约 17 万名儿童和婴儿送往国外收养。"
+      "summary_zh": "The latest attacks have drawn condemnation from countries around the world."
     },
     {
       "id": "ae72317e85848a80",
@@ -1162,7 +1188,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-      "summary_zh": "葡萄牙开创了一种解决成瘾问题的新方法，表明非刑事化比起诉更有效。在合成材料时代它还能发挥作用吗？"
+      "summary_zh": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?"
     },
     {
       "id": "8b00c589e33d09db",
@@ -1172,7 +1198,7 @@
       "source_name": "NYT World",
       "source_url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
       "image_url": null,
-      "published_at": "2026-12-30T21:07:09.000Z",
+      "published_at": "2026-12-30T21:07:10.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [
@@ -1180,7 +1206,7 @@
       ],
       "region": "global",
       "title_zh": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-      "summary_zh": "由于俄罗斯试图通过切断供热和供电来破坏城市的脊梁，乌克兰至少有九个地区报告出现大规模停电。"
+      "summary_zh": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
     },
     {
       "id": "298346118ebe7fee",
@@ -1198,7 +1224,7 @@
       ],
       "region": "global",
       "title_zh": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-      "summary_zh": "阿联酋当局称，在驾驶舱内袭击机长的副驾驶受到基地组织的启发，试图劫持飞机。"
+      "summary_zh": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say."
     },
     {
       "id": "66f4713b45c0f827",
@@ -1214,7 +1240,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-      "summary_zh": "土耳其政府长期以来一直觊觎美国制造的F-35战斗机，但由于俄罗斯武器在其领土上而被禁止购买。"
+      "summary_zh": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil."
     },
     {
       "id": "e0120bfa073c8ea5",
@@ -1232,7 +1258,7 @@
       ],
       "region": "global",
       "title_zh": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-      "summary_zh": "这位朝鲜领导人表示，美国对古巴的袭击为朝鲜提供了新的动力，以核武库来保卫自己的国家，抵御美国的“野蛮行径”。"
+      "summary_zh": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”"
     },
     {
       "id": "c07f62302a62c873",
@@ -1250,7 +1276,7 @@
       ],
       "region": "global",
       "title_zh": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
-      "summary_zh": "在悉尼，爆发了以 THC 液体形式出售的受污染电子烟“果汁”，这表明现代药物供应是多么容易被操纵。"
+      "summary_zh": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated."
     },
     {
       "id": "a69d44ff137ef3df",
@@ -1266,7 +1292,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/14/2026",
-      "summary_zh": "这是截至 2026 年 12 月 14 日星期一 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！我关于回测过度拟合的论文 [Vertox Quant] 我发表了我的第一篇研究论文，您可以在 SSRN 上阅读该论文，关于"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/14/2026. To see our most recent links, visit the Quant Mashup. Read on readers! My Paper on Backtest Overfitting [Vertox Quant] I published my first research paper, which you can read on SSRN here, about"
     },
     {
       "id": "93f71b9cdf9e94c4",
@@ -1285,41 +1311,25 @@
       ],
       "region": "global",
       "title_zh": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-      "summary_zh": "监管机构指出，在搜索可见性和对新兴的以韩元计价的稳定币市场的控制方面存在潜在的不公平优势。"
+      "summary_zh": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market."
     },
     {
-      "id": "ac280e712d9695b8",
-      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-      "summary": "The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5.",
+      "id": "25e464748d5bb460",
+      "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+      "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
       "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
       "image_url": null,
-      "published_at": "2026-12-30T10:14:59.000Z",
+      "published_at": "2026-12-31T07:42:59.000Z",
       "importance_score": 44,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-      "summary_zh": "该人工智能平台利用其部分销售额购买和销毁 VVV，并计划从 1 月 5 日开始将每年创建的新代币数量减少一半。"
-    },
-    {
-      "id": "b9bd8fe4fcdf8f57",
-      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-      "summary": "A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-      "image_url": null,
-      "published_at": "2026-12-30T09:18:02.000Z",
-      "importance_score": 44,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-      "summary_zh": "一位贡献者要求 XRP Ledger 基金会董事会审查一名核心验证者与 xrp.cafe 和 First Ledger 的关系。"
+      "title_zh": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+      "summary_zh": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\""
     },
     {
       "id": "a89b2f7279faeb55",
@@ -1337,7 +1347,7 @@
       ],
       "region": "global",
       "title_zh": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
-      "summary_zh": "纽约最高金融监管机构正在将其稳定币监管与去年成为法律的《天才法案》同步。"
+      "summary_zh": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year."
     },
     {
       "id": "c64802f1c3df1aa0",
@@ -1355,7 +1365,7 @@
       ],
       "region": "global",
       "title_zh": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
-      "summary_zh": "一名法官驳回了卡尔希驳回该州申诉的动议，该申诉指控该平台非法提供体育博彩。"
+      "summary_zh": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting."
     },
     {
       "id": "950a24c27d08bf9e",
@@ -1373,7 +1383,7 @@
       ],
       "region": "global",
       "title_zh": "Animating worlds",
-      "summary_zh": "更深入地预览艺术家如何使用 AI 来创建和完善完全可编辑的动画。"
+      "summary_zh": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     },
     {
       "id": "bf1c2f638ef2dbc0",
@@ -1392,7 +1402,7 @@
       ],
       "region": "global",
       "title_zh": "A Sonnet for Another Machine",
-      "summary_zh": "OpenAI 研究人工智能代理团队中意想不到的创造性和社交行为，并探索其对协调和控制的影响。"
+      "summary_zh": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     },
     {
       "id": "a700570a0ce59fe5",
@@ -1408,7 +1418,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary_zh": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。"
+      "summary_zh": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
     },
     {
       "id": "0ab00404dcdc9a24",
@@ -1427,7 +1437,7 @@
       ],
       "region": "global",
       "title_zh": "Opening an OpenAI Office in Canada",
-      "summary_zh": "OpenAI 将在多伦多开设办事处并在当地招聘员工。了解加拿大公司如何使用人工智能来管理库存和审查财务文件。"
+      "summary_zh": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
     },
     {
       "id": "33170a36db852ffb",
@@ -1446,7 +1456,7 @@
       ],
       "region": "global",
       "title_zh": "The next generation of game development",
-      "summary_zh": "OpenAI 使用 GPT-Ada 在两周内构建了两款游戏。我们与电影制作人一起改编了 CRITTERZ，并从头开始建造了 Bite Size Town。"
+      "summary_zh": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
     },
     {
       "id": "55ca08aa2b8fc7f3",
@@ -1462,7 +1472,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary_zh": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队花更少的时间拼凑数字，而将更多的时间用于权衡其含义。"
+      "summary_zh": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
     },
     {
       "id": "0857e0e8417afe07",
@@ -1493,7 +1503,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制",
+      "title_zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "summary_zh": ""
     },
     {
@@ -1527,7 +1537,7 @@
         "llm"
       ],
       "region": "global",
-      "title_zh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+      "title_zh": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "summary_zh": ""
     },
     {
@@ -1561,7 +1571,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "抱脸备忘录系列",
+      "title_zh": "Hugging Face Memo Series",
       "summary_zh": ""
     },
     {
@@ -1593,7 +1603,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能",
+      "title_zh": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "summary_zh": ""
     },
     {
@@ -1613,7 +1623,7 @@
       ],
       "region": "global",
       "title_zh": "6 ways to stick to your 2027 resolutions with Search",
-      "summary_zh": "了解 AI 模式、实时搜索、个人智能和 Google Flights 如何帮助您实现 2027 年新年决心。"
+      "summary_zh": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
     },
     {
       "id": "4e1bbd0f6eb95909",
@@ -1632,7 +1642,7 @@
       ],
       "region": "global",
       "title_zh": "70 of our most helpful tips and prompts of 2026",
-      "summary_zh": "以下是 2026 年 Google 为 Gemini、Gemini Notebook、搜索中的 AI 模式、Google Photos 等提供的 70 个最有用的 AI 技巧和提示。"
+      "summary_zh": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
     },
     {
       "id": "0fba87a10aa23b42",
@@ -1648,7 +1658,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Introducing EmbeddingGemma for Biomedicine",
-      "summary_zh": "使用 EmbeddingGemma 为生物医学构建跨文本、图像和单细胞数据的私有多模式搜索和分类。"
+      "summary_zh": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
     },
     {
       "id": "589f7a6ed0ba7395",
@@ -1667,7 +1677,7 @@
       ],
       "region": "global",
       "title_zh": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary_zh": "新的 Google 财经应用现已在 iOS 上发布。使用实时数据跟踪投资组合并获得即时的人工智能见解。立即下载该应用程序。"
+      "summary_zh": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
     },
     {
       "id": "edf3883f0f4c892d",
@@ -1683,7 +1693,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "What artists taught us about creative tools in 2026",
-      "summary_zh": "电影制作人、音乐家、设计师和策展人向我们展示了他们对创意工具的需求。以下是 2026 年的 4 个要点。"
+      "summary_zh": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
     },
     {
       "id": "abbef2497890a3a9",
@@ -1702,7 +1712,7 @@
       ],
       "region": "global",
       "title_zh": "A more helpful creative agent in Google Flow",
-      "summary_zh": "Google Flow Agent 进入 AI Ultra 实验预览版，帮助在一个工作区中将简报转变为完成的多镜头视频。"
+      "summary_zh": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
     },
     {
       "id": "29a19ddfd233580c",
@@ -1718,7 +1728,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "MIT at COP31: Progress beyond the negotiating table",
-      "summary_zh": "从气候金融和碳市场到清洁能源创新，麻省理工学院社区为全球气候讨论带来了视角，从而推动了现实世界的进步。"
+      "summary_zh": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress."
     },
     {
       "id": "c1a95dbff6aeb52c",
@@ -1734,7 +1744,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "MIT community members elected to the National Academy of Inventors for 2026",
-      "summary_zh": "胡珏军教授和迪娜·卡塔比教授以及另外 13 名麻省理工学院校友因极具影响力的发明而荣获殊荣。"
+      "summary_zh": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions."
     },
     {
       "id": "63a5cb206f3ba179",
@@ -1752,7 +1762,7 @@
       ],
       "region": "global",
       "title_zh": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-      "summary_zh": "一种新系统可以控制波动的条件，以确定氢电解槽应如何升温或降温，从而最大限度地减少材料降解。"
+      "summary_zh": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation."
     },
     {
       "id": "08e20fcda1caca46",
@@ -1768,7 +1778,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Concerto Biosciences is tapping into the power of microbial communities",
-      "summary_zh": "这家由校友创办的初创公司的手机大小的芯片已经分析了 7500 万种不同的微生物组合，以帮助开发治疗方法和其他产品。"
+      "summary_zh": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
     },
     {
       "id": "ff585b77c489b734",
@@ -1784,7 +1794,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Data centers can produce pollution that is detectable from space, MIT study finds",
-      "summary_zh": "工程师利用卫星观测结果显示，美国一个主要数据中心的氮氧化物排放量大幅增加。"
+      "summary_zh": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S."
     },
     {
       "id": "548ca8b01efb8faa",
@@ -1802,7 +1812,7 @@
       ],
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/28/2026",
-      "summary_zh": "这是截至 2026 年 12 月 28 日星期一 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！标准普尔 500 指数死亡交叉历史：自 1928 年以来 50 只股票中有 37 只上涨 [可量化的优势] 市场已准备好看到死亡交叉"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! S&P 500 Death Cross History: 37 of 50 Saw Gains Since 1928 [Quantifiable Edges] The market is primed to see a Death Cross o"
     },
     {
       "id": "6c8a4f4843109bcc",
@@ -1818,7 +1828,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/21/2026",
-      "summary_zh": "这是截至 2026 年 12 月 21 日星期一 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！重建历史期货佣金 [Handelsmeisterei] 回测需要对每笔交易进行佣金估算"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/21/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Reconstructing Historical Futures Commissions [Handelsmeisterei] A backtest needs a commission estimate for every trade it"
     },
     {
       "id": "39d98350550f204a",
@@ -1834,7 +1844,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/20/2026",
-      "summary_zh": "这是截至 2026 年 12 月 20 日星期日 Quantocracy 上最近推荐的链接的摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！自动执行 (2/3)：Claude 回测错过的 TradeStation 正确之处 [超越被动] 在第一部分中"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Sunday, 12/20/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Automated Execution (2/3): What TradeStation Gets Right That a Claude Backtest Misses [Beyond Passive] In the first part of"
     },
     {
       "id": "701552867526ae5f",
@@ -1850,7 +1860,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/16/2026",
-      "summary_zh": "这是截至 2026 年 12 月 16 日星期三 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！利用 RSI 来对冲股票的时机波动 [Quantpedia] 这项研究调查了基于 RSI 的中期信号是否有效"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Wednesday, 12/16/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Timing Volatility with RSI to Hedge Equities [Quantpedia] This study investigates whether RSI-based signals on mid-term"
     },
     {
       "id": "c9c8e6ef6a1fc81d",
@@ -1866,7 +1876,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Recent Quant Links from Quantocracy as of 12/12/2026",
-      "summary_zh": "这是截至 2026 年 12 月 12 日星期六 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！如何获取我在文章中使用的所有数据 [Vertox Quant] 我写的几乎每篇文章都运行在相同的几个数据集上，"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Saturday, 12/12/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Get All the Data I Use in My Articles [Vertox Quant] Almost every article I write runs on the same few datasets, a"
     }
   ]
 }
