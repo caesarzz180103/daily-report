@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:24:39.549Z",
+  "generated_at": "2027-01-01T03:23:49.801Z",
   "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】Prediction market traders are split on rate outlook for 2027；【FINANCE】Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show；【FINANCE】The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates。",
   "meta": {
     "sources_count": 11,
@@ -298,6 +298,25 @@
       "summary_zh": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
     },
     {
+      "id": "56d6decbbe1367be",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-31T23:49:15.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary_zh": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+    },
+    {
       "id": "043fe619fbf1451c",
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
       "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
@@ -335,24 +354,6 @@
       "summary_zh": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
     },
     {
-      "id": "8b08eea7a7982355",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-31T12:33:17.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary_zh": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-    },
-    {
       "id": "cfdd50061708b3de",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
@@ -369,6 +370,24 @@
       "region": "global",
       "title_zh": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "summary_zh": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+    },
+    {
+      "id": "8b08eea7a7982355",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2026-12-31T12:33:17.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary_zh": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
     },
     {
       "id": "d61ebd1270740c41",
@@ -496,73 +515,94 @@
       "summary_zh": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys."
     },
     {
-      "id": "b2b1b8816b12fced",
-      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-      "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
-      "category": "CRYPTO",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-      "image_url": null,
-      "published_at": "2026-12-30T22:00:42.000Z",
-      "importance_score": 56,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "ethereum"
-      ],
-      "region": "global",
-      "title_zh": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-      "summary_zh": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning."
-    },
-    {
-      "id": "b60a70431a3bcd28",
-      "title": "Trending Crypto: Official Trump (TRUMP)",
-      "summary": "CoinGecko trending rank #124.",
+      "id": "a900dc9168efb87f",
+      "title": "Trending Crypto: Canton (CC)",
+      "summary": "CoinGecko trending rank #21.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/official-trump",
-      "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "published_at": "2026-12-31T22:23:29.394Z",
+      "source_url": "https://www.coingecko.com/en/coins/canton-network",
+      "image_url": "https://coin-images.coingecko.com/coins/images/70468/large/Canton-Ticker_%281%29.png?1762826299",
+      "published_at": "2027-01-01T03:22:39.422Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "trump"
+        "cc"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Official Trump (TRUMP)",
-      "summary_zh": "CoinGecko trending rank #124."
+      "title_zh": "Trending Crypto: Canton (CC)",
+      "summary_zh": "CoinGecko trending rank #21."
     },
     {
-      "id": "9456978b6dcb637b",
-      "title": "Trending Crypto: Solana (SOL)",
-      "summary": "CoinGecko trending rank #7.",
+      "id": "862abb0559c282cd",
+      "title": "Trending Crypto: Bitcoin (BTC)",
+      "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/solana",
-      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "published_at": "2026-12-31T22:23:29.394Z",
+      "source_url": "https://www.coingecko.com/en/coins/bitcoin",
+      "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+      "published_at": "2027-01-01T03:22:39.422Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
         "crypto",
         "trending",
-        "sol"
+        "btc"
       ],
       "region": "global",
-      "title_zh": "Trending Crypto: Solana (SOL)",
-      "summary_zh": "CoinGecko trending rank #7."
+      "title_zh": "Trending Crypto: Bitcoin (BTC)",
+      "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "1275bbd233bd5531",
+      "id": "97d857e3a276fa94",
+      "title": "Trending Crypto: Ethereum (ETH)",
+      "summary": "CoinGecko trending rank #2.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/ethereum",
+      "image_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+      "published_at": "2027-01-01T03:22:39.422Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "eth"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Ethereum (ETH)",
+      "summary_zh": "CoinGecko trending rank #2."
+    },
+    {
+      "id": "aa09114258860b01",
+      "title": "Trending Crypto: Ethena (ENA)",
+      "summary": "CoinGecko trending rank #46.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/ethena",
+      "image_url": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
+      "published_at": "2027-01-01T03:22:39.422Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "ena"
+      ],
+      "region": "global",
+      "title_zh": "Trending Crypto: Ethena (ENA)",
+      "summary_zh": "CoinGecko trending rank #46."
+    },
+    {
+      "id": "dbbc400ce8ac16d5",
       "title": "Trending Crypto: Bittensor (TAO)",
       "summary": "CoinGecko trending rank #42.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bittensor",
       "image_url": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-      "published_at": "2026-12-31T22:23:29.394Z",
+      "published_at": "2027-01-01T03:22:39.422Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -573,46 +613,6 @@
       "region": "global",
       "title_zh": "Trending Crypto: Bittensor (TAO)",
       "summary_zh": "CoinGecko trending rank #42."
-    },
-    {
-      "id": "e1b4b700c5448df6",
-      "title": "Trending Crypto: Starknet (STRK)",
-      "summary": "CoinGecko trending rank #82.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/starknet",
-      "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "published_at": "2026-12-31T22:23:29.394Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "strk"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Starknet (STRK)",
-      "summary_zh": "CoinGecko trending rank #82."
-    },
-    {
-      "id": "c441fcfcb3470d45",
-      "title": "Trending Crypto: Avalanche (AVAX)",
-      "summary": "CoinGecko trending rank #34.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/avalanche-2",
-      "image_url": "https://coin-images.coingecko.com/coins/images/12559/large/Avalanche_Circle_RedWhite_Trans.png?1696512369",
-      "published_at": "2026-12-31T22:23:29.394Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "avax"
-      ],
-      "region": "global",
-      "title_zh": "Trending Crypto: Avalanche (AVAX)",
-      "summary_zh": "CoinGecko trending rank #34."
     },
     {
       "id": "b402fec7340e3b0d",
@@ -1093,20 +1093,56 @@
       "summary_zh": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator."
     },
     {
-      "id": "89cee933b2ccdcc9",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "id": "6e70b64cc5b980ae",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
       "category": "WORLD",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2026-12-31T17:53:40.000Z",
+      "published_at": "2027-01-01T01:43:18.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "At least 60 dead after avalanche buries Kashmir village",
+      "summary_zh": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+    },
+    {
+      "id": "b0c739ad2b2f6acc",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2027-01-01T02:52:11.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary_zh": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+    },
+    {
+      "id": "fed0e0276d5537d6",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2027-01-01T01:08:55.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary_zh": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "title_zh": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary_zh": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
     },
     {
       "id": "7bbbeb0f49c8c2e5",
@@ -1123,56 +1159,6 @@
       "region": "global",
       "title_zh": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "summary_zh": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
-    },
-    {
-      "id": "628c5eb9515c7ec5",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-31T11:08:35.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "summary_zh": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
-    },
-    {
-      "id": "dedd3fad8e60888f",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-31T10:52:37.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary_zh": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    },
-    {
-      "id": "5336326a911dd2f5",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2026-12-31T10:11:44.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "summary_zh": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
     },
     {
       "id": "f2f9071ce94c41d6",
@@ -1344,6 +1330,24 @@
       "region": "global",
       "title_zh": "Crypto's center of gravity moves to New York",
       "summary_zh": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions."
+    },
+    {
+      "id": "dea0b1bc38603936",
+      "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+      "category": "CRYPTO",
+      "source_name": "The Block",
+      "source_url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+      "image_url": null,
+      "published_at": "2026-12-31T22:32:13.000Z",
+      "importance_score": 44,
+      "sentiment": 0,
+      "tags": [
+        "crypto"
+      ],
+      "region": "global",
+      "title_zh": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "summary_zh": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard."
     },
     {
       "id": "eb36f21b71588159",
