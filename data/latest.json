@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T07:28:37.993Z",
+  "generated_at": "2027-01-02T14:56:15.444Z",
   "hourly_summary": "本小时共收录 105 条：AI 40 条、策略交易 10 条、加密货币 25 条、世界事件 20 条、财经 10 条。重点关注：【FINANCE】Prediction market traders are split on rate outlook for 2027；【FINANCE】Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show；【FINANCE】The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates。",
   "meta": {
     "sources_count": 11,
     "feed_ok": 10,
     "feed_failed": 0,
     "failed_sources": [],
-    "translated_items": 103,
+    "translated_items": 99,
     "translation_target": "zh-CN",
     "version": "1.3.0"
   },
@@ -35,7 +35,7 @@
       ],
       "region": "global",
       "title_zh": "Prediction market traders are split on rate outlook for 2027",
-      "summary_zh": "交易员也认为该银行明年加息 25、50 或 75 个基点的可能性类似。"
+      "summary_zh": "交易员也认为该行明年加息 25、50 或 75 个基点的可能性类似。"
     },
     {
       "id": "b50601e269a42f2e",
@@ -92,6 +92,44 @@
       "summary_zh": "专家告诉 CNBC，即使灾难和地缘政治风险持续存在，2027 年亚洲大部分地区的商业保险费率仍可能面临压力。"
     },
     {
+      "id": "341b3c3c3e35802b",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2027-01-02T13:33:15.000Z",
+      "importance_score": 70,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "summary_zh": "美国和以色列重新燃起了对伊朗的战争。但这场冲突的目的是什么？"
+    },
+    {
+      "id": "af76d7db3d9bf5e9",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2027-01-02T06:01:22.000Z",
+      "importance_score": 70,
+      "sentiment": 0,
+      "tags": [
+        "ai",
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "summary_zh": "这位前外交大臣表示，“没有警察的世界是一个非常危险的世界”，他指的是美国对古巴的袭击和俄罗斯对乌克兰的入侵。"
+    },
+    {
       "id": "804fcb293e97376d",
       "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
       "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
@@ -112,26 +150,6 @@
       "summary_zh": "联邦网络官员标记旧的加密工具需要立即更新，包括基于配对的加密技术，这是一种在主要区块链中广泛使用的方法，同时将逐步淘汰的最后期限缩短了数年。"
     },
     {
-      "id": "3c83cbf00b02b993",
-      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-      "summary": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
-      "category": "CRYPTO",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
-      "image_url": null,
-      "published_at": "2026-12-30T19:32:04.000Z",
-      "importance_score": 68,
-      "sentiment": 0,
-      "tags": [
-        "ai",
-        "fed",
-        "policy"
-      ],
-      "region": "global",
-      "title_zh": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-      "summary_zh": "根据联邦公开市场委员会 12 月初的政策会议纪要，“几乎所有”参与者都表示进一步加息是合适的。"
-    },
-    {
       "id": "b75c6abefafc63f5",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
       "summary": "",
@@ -150,24 +168,6 @@
       "summary_zh": ""
     },
     {
-      "id": "ad4d460145e5dde5",
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2027-01-02T03:28:53.000Z",
-      "importance_score": 64,
-      "sentiment": 0,
-      "tags": [
-        "war"
-      ],
-      "region": "global",
-      "title_zh": "分析：特朗普重燃伊朗战争并准备与国会战斗",
-      "summary_zh": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
-    },
-    {
       "id": "3272569d6cd66bb1",
       "title": "Recent Quant Links from Quantocracy as of 12/04/2026",
       "summary": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap",
@@ -182,6 +182,24 @@
       "region": "global",
       "title_zh": "截至 2026 年 12 月 4 日，来自 Quantocracy 的最新量化链接",
       "summary_zh": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tap"
+    },
+    {
+      "id": "82c32012a59e7bc8",
+      "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "summary": "Fresh strikes on Iran have oil perps surging, equity pers and bitcoin sliding and traders bracing for a risk-off Monday.",
+      "category": "CRYPTO",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+      "image_url": null,
+      "published_at": "2027-01-02T13:47:43.000Z",
+      "importance_score": 62,
+      "sentiment": 0,
+      "tags": [
+        "bitcoin"
+      ],
+      "region": "global",
+      "title_zh": "美国、以色列袭击伊朗，油价周末上涨 10%",
+      "summary_zh": "Fresh strikes on Iran have oil perps surging, equity pers and bitcoin sliding and traders bracing for a risk-off Monday."
     },
     {
       "id": "3af367c2cf154094",
@@ -200,7 +218,7 @@
         "fed"
       ],
       "region": "global",
-      "title_zh": "比特币突破 51,000 美元，ZEC 和 DASH 抢尽风头",
+      "title_zh": "比特币跃升至 51,000 美元上方，ZEC 和 DASH 抢尽风头",
       "summary_zh": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
     },
     {
@@ -298,6 +316,24 @@
       "summary_zh": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
     },
     {
+      "id": "af8c17315171fc04",
+      "title": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+      "summary": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+      "image_url": null,
+      "published_at": "2027-01-02T10:00:18.000Z",
+      "importance_score": 58,
+      "sentiment": 0,
+      "tags": [
+        "war"
+      ],
+      "region": "global",
+      "title_zh": "加拿大推动太平洋石油管道建设。沿海社区的抵制。",
+      "summary_zh": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster."
+    },
+    {
       "id": "04db5ecc6e6f45cb",
       "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
       "summary": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
@@ -369,40 +405,6 @@
       "region": "global",
       "title_zh": "袭击将战争带入沙特阿拉伯首都，激起恐惧和决心",
       "summary_zh": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on."
-    },
-    {
-      "id": "b6c86096532b5dcb",
-      "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-      "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-      "image_url": null,
-      "published_at": "2027-01-01T22:47:27.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "随着全球冲突加剧，教皇利奥十四世呼吁和平",
-      "summary_zh": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”"
-    },
-    {
-      "id": "23ceeadd37b0868f",
-      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-      "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-      "image_url": null,
-      "published_at": "2027-01-01T10:02:06.000Z",
-      "importance_score": 58,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "尽管美国发动袭击，许多古巴人仍怀疑他们的领导人是否会屈服于特朗普",
-      "summary_zh": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said."
     },
     {
       "id": "b5dc23ac698e03b1",
@@ -482,74 +484,14 @@
       "summary_zh": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys."
     },
     {
-      "id": "79101e28c76c03e4",
-      "title": "Trending Crypto: Zcash (ZEC)",
-      "summary": "CoinGecko trending rank #11.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/zcash",
-      "image_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-      "published_at": "2027-01-02T07:28:02.237Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "zec"
-      ],
-      "region": "global",
-      "title_zh": "流行加密货币：Zcash (ZEC)",
-      "summary_zh": "CoinGecko trending rank #11."
-    },
-    {
-      "id": "16099aaadedcccd9",
-      "title": "Trending Crypto: Solana (SOL)",
-      "summary": "CoinGecko trending rank #7.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/solana",
-      "image_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "published_at": "2027-01-02T07:28:02.237Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "sol"
-      ],
-      "region": "global",
-      "title_zh": "加密货币趋势：Solana (SOL)",
-      "summary_zh": "CoinGecko trending rank #7."
-    },
-    {
-      "id": "6232ea1e7bd32b3f",
-      "title": "Trending Crypto: Bittensor (TAO)",
-      "summary": "CoinGecko trending rank #43.",
-      "category": "CRYPTO",
-      "source_name": "CoinGecko",
-      "source_url": "https://www.coingecko.com/en/coins/bittensor",
-      "image_url": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-      "published_at": "2027-01-02T07:28:02.237Z",
-      "importance_score": 55,
-      "sentiment": 0,
-      "tags": [
-        "crypto",
-        "trending",
-        "tao"
-      ],
-      "region": "global",
-      "title_zh": "加密货币趋势：Bittensor (TAO)",
-      "summary_zh": "CoinGecko trending rank #43."
-    },
-    {
-      "id": "b9ab66a9fc6eef2a",
+      "id": "5dd2389c9acc5bcc",
       "title": "Trending Crypto: Bitcoin (BTC)",
       "summary": "CoinGecko trending rank #1.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "image_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "published_at": "2027-01-02T07:28:02.237Z",
+      "published_at": "2027-01-02T14:55:20.451Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -558,18 +500,38 @@
         "btc"
       ],
       "region": "global",
-      "title_zh": "流行加密货币：比特币 (BTC)",
+      "title_zh": "趋势加密货币：比特币 (BTC)",
       "summary_zh": "CoinGecko trending rank #1."
     },
     {
-      "id": "b5db1c2d4b502073",
+      "id": "19e6d52c7fc52620",
+      "title": "Trending Crypto: Official Trump (TRUMP)",
+      "summary": "CoinGecko trending rank #127.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/official-trump",
+      "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+      "published_at": "2027-01-02T14:55:20.451Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "trump"
+      ],
+      "region": "global",
+      "title_zh": "加密货币趋势：特朗普官方 (TRUMP)",
+      "summary_zh": "CoinGecko trending rank #127."
+    },
+    {
+      "id": "66a386f75e9b3e20",
       "title": "Trending Crypto: Venice Token (VVV)",
       "summary": "CoinGecko trending rank #42.",
       "category": "CRYPTO",
       "source_name": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/venice-token",
       "image_url": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "published_at": "2027-01-02T07:28:02.237Z",
+      "published_at": "2027-01-02T14:55:20.451Z",
       "importance_score": 55,
       "sentiment": 0,
       "tags": [
@@ -580,6 +542,46 @@
       "region": "global",
       "title_zh": "加密货币趋势：Venice Token (VVV)",
       "summary_zh": "CoinGecko trending rank #42."
+    },
+    {
+      "id": "be8739a3226d6c2c",
+      "title": "Trending Crypto: Bittensor (TAO)",
+      "summary": "CoinGecko trending rank #44.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/bittensor",
+      "image_url": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
+      "published_at": "2027-01-02T14:55:20.451Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "tao"
+      ],
+      "region": "global",
+      "title_zh": "加密货币趋势：Bittensor (TAO)",
+      "summary_zh": "CoinGecko trending rank #44."
+    },
+    {
+      "id": "393f31c1863817f2",
+      "title": "Trending Crypto: Hyperliquid (HYPE)",
+      "summary": "CoinGecko trending rank #10.",
+      "category": "CRYPTO",
+      "source_name": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/hyperliquid",
+      "image_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
+      "published_at": "2027-01-02T14:55:20.451Z",
+      "importance_score": 55,
+      "sentiment": 0,
+      "tags": [
+        "crypto",
+        "trending",
+        "hype"
+      ],
+      "region": "global",
+      "title_zh": "加密货币趋势：Hyperliquid (HYPE)",
+      "summary_zh": "CoinGecko trending rank #10."
     },
     {
       "id": "b402fec7340e3b0d",
@@ -636,22 +638,22 @@
       "summary_zh": "一种名为 AlgoPilot 的新技术将帮助法学硕士解决多方面的任务，例如机器人任务规划或供应链优化。"
     },
     {
-      "id": "40c38b8795eeb306",
-      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "id": "952a998427506f2b",
+      "title": "Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran",
+      "summary": "Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.",
       "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
       "image_url": null,
-      "published_at": "2027-01-02T06:53:12.000Z",
+      "published_at": "2027-01-02T14:50:28.000Z",
       "importance_score": 52,
       "sentiment": 0,
       "tags": [
         "ai"
       ],
       "region": "global",
-      "title_zh": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "summary_zh": "美国和以色列周五晚上对伊朗发动了导弹和无人机袭击。"
+      "title_zh": "Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran",
+      "summary_zh": "三名以色列国防官员表示，以色列评估最高领袖哈梅内伊被暗杀。伊朗外交部长表示，他“相信自己没事”，尽管他们尚未取得联系。"
     },
     {
       "id": "2d6b093ec1ac4754",
@@ -1028,7 +1030,7 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "image_url": null,
-      "published_at": "2027-01-02T07:20:17.000Z",
+      "published_at": "2027-01-02T14:05:09.000Z",
       "importance_score": 46,
       "sentiment": 0,
       "tags": [],
@@ -1037,8 +1039,24 @@
       "summary_zh": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
     },
     {
-      "id": "1c534ebf913e35b3",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "id": "19ab311acb31351f",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2027-01-02T14:34:29.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "什么是“炸弹之母”？这种美国武器的威力有多大？",
+      "summary_zh": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
+    },
+    {
+      "id": "49c626cfc86a497b",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
       "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "category": "WORLD",
       "source_name": "BBC World",
@@ -1051,7 +1069,7 @@
         "ai"
       ],
       "region": "global",
-      "title_zh": "古巴称美国袭击的无人机是用于“防御”用途",
+      "title_zh": "古巴称美国袭击的无人机是用于防御用途",
       "summary_zh": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
     },
     {
@@ -1073,38 +1091,6 @@
       "summary_zh": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
     },
     {
-      "id": "1849431289dfffd1",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2027-01-01T15:21:46.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "“我们采取的每一步都是胜利”：瑞士滑雪胜地致命火灾一年后",
-      "summary_zh": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
-    },
-    {
-      "id": "43616f7cfd1c65db",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2027-01-01T17:37:50.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [],
-      "region": "global",
-      "title_zh": "克什米尔村民告诉 BBC，他们为雪崩幸存者挖掘了数天",
-      "summary_zh": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
-    },
-    {
       "id": "5d9d506244897990",
       "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
       "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
@@ -1123,24 +1109,6 @@
       "summary_zh": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
     },
     {
-      "id": "387b04ee6ba543d0",
-      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
-      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-      "category": "WORLD",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published_at": "2027-01-02T01:47:25.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "“肘部向上”：卡尼领导下的加拿大如何反击特朗普",
-      "summary_zh": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
-    },
-    {
       "id": "0c34e4423f1c80ad",
       "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
       "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
@@ -1155,6 +1123,74 @@
       "region": "global",
       "title_zh": "德克萨斯州新年庆祝活动中发生庆祝枪击事件，造成一人死亡、八人受伤",
       "summary_zh": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
+    },
+    {
+      "id": "5271f91a4a1ce46a",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2027-01-01T20:38:39.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "纽约市卡车爆炸造成八人受伤",
+      "summary_zh": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+    },
+    {
+      "id": "cdd8d67e360e6bd3",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "category": "WORLD",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published_at": "2027-01-01T21:48:47.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "龙卷风和大雨袭击洛杉矶，玫瑰碗比赛首次暂停",
+      "summary_zh": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+    },
+    {
+      "id": "59608b3617cc7c33",
+      "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+      "summary": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+      "image_url": null,
+      "published_at": "2027-01-02T10:00:40.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [
+        "ai"
+      ],
+      "region": "global",
+      "title_zh": "印度大吉岭茶面临不确定的未来",
+      "summary_zh": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output."
+    },
+    {
+      "id": "a5c3f6288e7de6a5",
+      "title": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+      "summary": "Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.",
+      "category": "WORLD",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html",
+      "image_url": null,
+      "published_at": "2027-01-02T10:00:50.000Z",
+      "importance_score": 46,
+      "sentiment": 0,
+      "tags": [],
+      "region": "global",
+      "title_zh": "土耳其投资基金崩溃令埃尔多安头疼",
+      "summary_zh": "Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members."
     },
     {
       "id": "40eb9bf93cc96e33",
@@ -1191,42 +1227,6 @@
       "region": "global",
       "title_zh": "卫生官员称以色列空袭导致加沙 18 人死亡",
       "summary_zh": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants."
-    },
-    {
-      "id": "3c731519a8a90309",
-      "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
-      "summary": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
-      "image_url": null,
-      "published_at": "2027-01-01T09:59:03.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "以色列定居者和足球“极端分子”如何煽动暴力抗议",
-      "summary_zh": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police."
-    },
-    {
-      "id": "a25062a936bbf363",
-      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-      "category": "WORLD",
-      "source_name": "NYT World",
-      "source_url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "image_url": null,
-      "published_at": "2027-01-01T20:11:27.000Z",
-      "importance_score": 46,
-      "sentiment": 0,
-      "tags": [
-        "ai"
-      ],
-      "region": "global",
-      "title_zh": "特朗普考虑发动袭击，伊朗将与地区大国举行会谈",
-      "summary_zh": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate."
     },
     {
       "id": "a69d44ff137ef3df",
@@ -1471,7 +1471,7 @@
         "openai"
       ],
       "region": "global",
-      "title_zh": "下一代游戏开发",
+      "title_zh": "The next generation of game development",
       "summary_zh": "OpenAI 使用 GPT-Ada 在两周内构建了两款游戏。我们与电影制作人一起改编了 CRITTERZ，并从头开始建造了 Bite Size Town。"
     },
     {
@@ -1487,8 +1487,8 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "Hebbia 使用 GPT-6.3 减少了 40% 的步骤即可获得正确答案",
-      "summary_zh": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队花更少的时间拼凑数字，而将更多的时间用于权衡其含义。"
+      "title_zh": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary_zh": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队花更少的时间拼凑数字，而花更多的时间衡量它们的含义。"
     },
     {
       "id": "0857e0e8417afe07",
@@ -1503,7 +1503,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍",
+      "title_zh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "summary_zh": ""
     },
     {
@@ -1535,7 +1535,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
+      "title_zh": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "summary_zh": ""
     },
     {
@@ -1571,7 +1571,7 @@
         "ai"
       ],
       "region": "global",
-      "title_zh": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
+      "title_zh": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "summary_zh": ""
     },
     {
@@ -1603,7 +1603,7 @@
       "sentiment": 0,
       "tags": [],
       "region": "global",
-      "title_zh": "分词器 v1.0.0：更快。正确的。到处。",
+      "title_zh": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "summary_zh": ""
     },
     {
@@ -1623,7 +1623,7 @@
       ],
       "region": "global",
       "title_zh": "通过搜索坚持 2027 年决心的 6 种方法",
-      "summary_zh": "了解 AI 模式、实时搜索、个人智能和 Google Flights 如何帮助您实现 2027 年新年决心。"
+      "summary_zh": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
     },
     {
       "id": "4e1bbd0f6eb95909",
@@ -1642,7 +1642,7 @@
       ],
       "region": "global",
       "title_zh": "2026 年 70 条最有用的提示和提示",
-      "summary_zh": "以下是 2026 年 Google 为 Gemini、Gemini Notebook、搜索中的 AI 模式、Google Photos 等提供的 70 个最有用的 AI 技巧和提示。"
+      "summary_zh": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
     },
     {
       "id": "0fba87a10aa23b42",
@@ -1658,7 +1658,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "生物医学 EmbeddingGemma 简介",
-      "summary_zh": "使用 EmbeddingGemma 为生物医学构建跨文本、图像和单细胞数据的私有多模式搜索和分类。"
+      "summary_zh": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
     },
     {
       "id": "589f7a6ed0ba7395",
@@ -1677,7 +1677,7 @@
       ],
       "region": "global",
       "title_zh": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。",
-      "summary_zh": "新的 Google 财经应用现已在 iOS 上发布。使用实时数据跟踪投资组合并获得即时的人工智能见解。立即下载该应用程序。"
+      "summary_zh": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
     },
     {
       "id": "edf3883f0f4c892d",
@@ -1693,7 +1693,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "2026 年艺术家教给我们哪些创意工具",
-      "summary_zh": "电影制作人、音乐家、设计师和策展人向我们展示了他们对创意工具的需求。以下是 2026 年的 4 个要点。"
+      "summary_zh": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
     },
     {
       "id": "abbef2497890a3a9",
@@ -1712,7 +1712,7 @@
       ],
       "region": "global",
       "title_zh": "Google Flow 中更有用的广告素材代理",
-      "summary_zh": "Google Flow Agent 进入 AI Ultra 实验预览版，帮助在一个工作区中将简报转变为完成的多镜头视频。"
+      "summary_zh": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
     },
     {
       "id": "29a19ddfd233580c",
@@ -1728,7 +1728,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "麻省理工学院在 COP31：谈判桌上的进展",
-      "summary_zh": "从气候金融和碳市场到清洁能源创新，麻省理工学院社区为全球气候讨论带来了视角，从而推动了现实世界的进步。"
+      "summary_zh": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress."
     },
     {
       "id": "c1a95dbff6aeb52c",
@@ -1744,7 +1744,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "麻省理工学院社区成员当选 2026 年国家发明家学院成员",
-      "summary_zh": "胡珏军教授和迪娜·卡塔比教授以及另外 13 名麻省理工学院校友因极具影响力的发明而荣获殊荣。"
+      "summary_zh": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions."
     },
     {
       "id": "63a5cb206f3ba179",
@@ -1762,7 +1762,7 @@
       ],
       "region": "global",
       "title_zh": "麻省理工学院的工程师使用人工智能来减少绿色氢气生产中的磨损",
-      "summary_zh": "一种新系统可以控制波动的条件，以确定氢电解槽应如何升温或降温，从而最大限度地减少材料降解。"
+      "summary_zh": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation."
     },
     {
       "id": "08e20fcda1caca46",
@@ -1778,7 +1778,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "Concerto Biosciences 正在利用微生物群落的力量",
-      "summary_zh": "这家由校友创办的初创公司的手机大小的芯片已经分析了 7500 万种不同的微生物组合，以帮助开发治疗方法和其他产品。"
+      "summary_zh": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
     },
     {
       "id": "c626ee0e2c7c969d",
@@ -1794,7 +1794,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "截至 2026 年 12 月 31 日，来自 Quantocracy 的最新量化链接",
-      "summary_zh": "这是截至 2026 年 12 月 31 日星期四 Quantocracy 上最近推荐的链接的摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！ 2026 年最受欢迎的量化博客文章 [Quantpedia] 又一年即将过去，和往常一样，是时候进行短暂的回顾了"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/31/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Most Popular Quant Blog Posts of 2026 [Quantpedia] Another year is almost behind us, and as usual, its time for a short r"
     },
     {
       "id": "548ca8b01efb8faa",
@@ -1812,7 +1812,7 @@
       ],
       "region": "global",
       "title_zh": "截至 2026 年 12 月 28 日，来自 Quantocracy 的最新量化链接",
-      "summary_zh": "这是截至 2026 年 12 月 28 日星期一 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！标准普尔 500 指数死亡交叉历史：自 1928 年以来 50 只股票中有 37 只上涨 [可量化的优势] 市场已准备好看到死亡交叉"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! S&P 500 Death Cross History: 37 of 50 Saw Gains Since 1928 [Quantifiable Edges] The market is primed to see a Death Cross o"
     },
     {
       "id": "6c8a4f4843109bcc",
@@ -1828,7 +1828,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "截至 2026 年 12 月 21 日，来自 Quantocracy 的最新量化链接",
-      "summary_zh": "这是截至 2026 年 12 月 21 日星期一 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！重建历史期货佣金 [Handelsmeisterei] 回测需要对每笔交易进行佣金估算"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Monday, 12/21/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Reconstructing Historical Futures Commissions [Handelsmeisterei] A backtest needs a commission estimate for every trade it"
     },
     {
       "id": "39d98350550f204a",
@@ -1844,7 +1844,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "截至 2026 年 12 月 20 日，来自 Quantocracy 的最新量化链接",
-      "summary_zh": "这是截至 2026 年 12 月 20 日星期日 Quantocracy 上最近推荐的链接的摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！自动执行 (2/3)：Claude 回测错过的 TradeStation 正确之处 [超越被动] 在第一部分中"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Sunday, 12/20/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Automated Execution (2/3): What TradeStation Gets Right That a Claude Backtest Misses [Beyond Passive] In the first part of"
     },
     {
       "id": "701552867526ae5f",
@@ -1860,7 +1860,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "截至 2026 年 12 月 16 日，来自 Quantocracy 的最新量化链接",
-      "summary_zh": "这是截至 2026 年 12 月 16 日星期三 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！利用 RSI 来对冲股票的时机波动 [Quantpedia] 这项研究调查了基于 RSI 的中期信号是否有效"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Wednesday, 12/16/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Timing Volatility with RSI to Hedge Equities [Quantpedia] This study investigates whether RSI-based signals on mid-term"
     },
     {
       "id": "c9c8e6ef6a1fc81d",
@@ -1876,7 +1876,7 @@
       "tags": [],
       "region": "global",
       "title_zh": "截至 2026 年 12 月 12 日，Quantocracy 的最新量化链接",
-      "summary_zh": "这是截至 2026 年 12 月 12 日星期六 Quantocracy 最近推荐的链接摘要。要查看我们最新的链接，请访问 Quant Mashup。请读者阅读！如何获取我在文章中使用的所有数据 [Vertox Quant] 我写的几乎每篇文章都运行在相同的几个数据集上，"
+      "summary_zh": "This is a summary of links recently featured on Quantocracy as of Saturday, 12/12/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Get All the Data I Use in My Articles [Vertox Quant] Almost every article I write runs on the same few datasets, a"
     }
   ]
 }
